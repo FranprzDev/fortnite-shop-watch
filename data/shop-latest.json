@@ -1,6 +1,6 @@
 {
- "date": "2026-12-01T00:00:00Z",
- "hash": "7813cba417af4fa5",
+ "date": "2026-12-02T00:00:00Z",
+ "hash": "efcd22e071aabc0b",
  "offers": [
   {
    "offerId": "v2:/17fe9b7908485ae800e611cbff3108d419b46d243de656a1678d62ebf1431087",
@@ -119,6 +119,28 @@
    "namedBundle": false
   },
   {
+   "offerId": "v2:/83ab801e1424ede1dbd40b2ac818f9f003fe0950b1013e5bc34d5b3c40d9c8fe",
+   "section": "Iconic Emotes",
+   "name": "360",
+   "devName": "[VIRTUAL]1 x 360 for 500 MtxCurrency",
+   "itemNames": [
+    "360"
+   ],
+   "finalPrice": 500,
+   "regularPrice": 500,
+   "outDate": "2026-12-06T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/bfc14b7b5d9e1234/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "EID_Panoramic",
+     "name": "360",
+     "type": "emote"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
    "offerId": "v2:/f486e37fdc9a28d53aaff194b180ffa7345f4fd20473752ed04b4419282ac4ad",
    "section": "Puss In Boots ",
    "name": "Bounty in Boots",
@@ -141,57 +163,45 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/82268093157f98fe15d76948a190be79853c32b07c6a19714d9c3bbc19f05750",
-   "section": "Daft Punk",
-   "name": "Daft Punk Double-Neck",
-   "devName": "[VIRTUAL]1 x Daft Punk Double-Neck, 1 x Daft Punk Double-Neck, 1 x Daft Punk Double-Neck for 800 MtxCurrency",
+   "offerId": "v2:/3858516c161806a18165dfd3bd737617326207afde54a2a6bd25d6d02036aed3",
+   "section": "PAC-MAN",
+   "name": "PAC-MAN",
+   "devName": "[VIRTUAL]1 x PAC-MAN for 500 MtxCurrency",
    "itemNames": [
-    "Daft Punk Double-Neck",
-    "Daft Punk Double-Neck",
-    "Daft Punk Double-Neck"
+    "PAC-MAN"
    ],
-   "finalPrice": 800,
-   "regularPrice": 800,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f3d146322580c30e/renderimage_0.png",
+   "finalPrice": 500,
+   "regularPrice": 500,
+   "outDate": "2026-12-06T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/3a31b0ab72c50583/renderimage_0.png",
    "currency": "MtxCurrency",
    "items": [
     {
-     "id": "Backpack_StrideMice_Guitar",
-     "name": "Daft Punk Double-Neck",
+     "id": "BID_A_009_Grapefruit",
+     "name": "PAC-MAN",
      "type": "backpack"
-    },
-    {
-     "id": "Pickaxe_StrideMice_Guitar",
-     "name": "Daft Punk Double-Neck",
-     "type": "pickaxe"
-    },
-    {
-     "id": "Sparks_StrideMice_Guitar",
-     "name": "Daft Punk Double-Neck",
-     "type": "instrument"
     }
    ],
    "namedBundle": false
   },
   {
-   "offerId": "v2:/83ab801e1424ede1dbd40b2ac818f9f003fe0950b1013e5bc34d5b3c40d9c8fe",
-   "section": "Iconic Emotes",
-   "name": "360",
-   "devName": "[VIRTUAL]1 x 360 for 500 MtxCurrency",
+   "offerId": "v2:/124d4e4ee611b4682171404790f8740d293d60ed151dc3ccae101779c9f1699c",
+   "section": "alc.0",
+   "name": "Portable Playmaker",
+   "devName": "[VIRTUAL]1 x Portable Playmaker for 400 MtxCurrency",
    "itemNames": [
-    "360"
+    "Portable Playmaker"
    ],
-   "finalPrice": 500,
-   "regularPrice": 500,
-   "outDate": "2026-12-06T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/bfc14b7b5d9e1234/renderimage_0.png",
+   "finalPrice": 400,
+   "regularPrice": 400,
+   "outDate": "2026-12-05T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/backpack_feathermudglance/featured.png",
    "currency": "MtxCurrency",
    "items": [
     {
-     "id": "EID_Panoramic",
-     "name": "360",
-     "type": "emote"
+     "id": "Backpack_FeatherMudGlance",
+     "name": "Portable Playmaker",
+     "type": "backpack"
     }
    ],
    "namedBundle": false
@@ -219,22 +229,44 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/c82a051c97fd5fd7aa4630d31cb28b04e775018fb6430efeb721c1cdbab0480f",
-   "section": "alc.0",
-   "name": "Flurry Flutters",
-   "devName": "[VIRTUAL]1 x Flurry Flutters for 400 MtxCurrency",
+   "offerId": "v2:/8ab2563fa65a60d31f68435f054063bf6b666632da3c342f3e509bba77d0c9e6",
+   "section": "Nick Eh 30",
+   "name": "Eh Crown",
+   "devName": "[VIRTUAL]1 x Eh Crown for 800 MtxCurrency",
    "itemNames": [
-    "Flurry Flutters"
+    "Eh Crown"
    ],
-   "finalPrice": 400,
-   "regularPrice": 400,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/backpack_ballerina/featured.png",
+   "finalPrice": 800,
+   "regularPrice": 800,
+   "outDate": "2026-12-04T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/c437d5811de65700/renderimage_0.png",
    "currency": "MtxCurrency",
    "items": [
     {
-     "id": "Backpack_Ballerina",
-     "name": "Flurry Flutters",
+     "id": "Pickaxe_WeaveHarbor",
+     "name": "Eh Crown",
+     "type": "pickaxe"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/bdb3ed6b2080e85e5d801708676446a35481ee3f7031987633becb19f21d385b",
+   "section": "alc.0",
+   "name": "Double Fang",
+   "devName": "[VIRTUAL]1 x Double Fang for 300 MtxCurrency",
+   "itemNames": [
+    "Double Fang"
+   ],
+   "finalPrice": 300,
+   "regularPrice": 300,
+   "outDate": "2026-12-07T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/bid_540_python/featured.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "BID_540_Python",
+     "name": "Double Fang",
      "type": "backpack"
     }
    ],
@@ -258,28 +290,6 @@
      "id": "Wrap_SleepyDuck",
      "name": "Bedtime Brawl",
      "type": "wrap"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
-   "offerId": "v2:/bdb3ed6b2080e85e5d801708676446a35481ee3f7031987633becb19f21d385b",
-   "section": "alc.0",
-   "name": "Double Fang",
-   "devName": "[VIRTUAL]1 x Double Fang for 300 MtxCurrency",
-   "itemNames": [
-    "Double Fang"
-   ],
-   "finalPrice": 300,
-   "regularPrice": 300,
-   "outDate": "2026-12-07T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/bid_540_python/featured.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "BID_540_Python",
-     "name": "Double Fang",
-     "type": "backpack"
     }
    ],
    "namedBundle": false
@@ -346,28 +356,6 @@
      "id": "Pickaxe_CeleryStitch",
      "name": "Giant Meat on the Bone",
      "type": "pickaxe"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
-   "offerId": "v2:/b50659005ab0bac349b659ffbacd98eefb8f66f88c51dc6eecf9b3b48a2659d5",
-   "section": "Jam Tracks",
-   "name": "Nothing Else Matters - Metallica",
-   "devName": "[VIRTUAL]1 x Nothing Else Matters for 500 MtxCurrency",
-   "itemNames": [
-    "Nothing Else Matters - Metallica"
-   ],
-   "finalPrice": 500,
-   "regularPrice": 500,
-   "outDate": "2026-12-31T23:59:59.999Z",
-   "imageUrl": "https://cdn.fortnite-api.com/tracks/ec70a816344ac34f.jpg",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "sid_placeholder_237",
-     "name": "Nothing Else Matters",
-     "type": "track"
     }
    ],
    "namedBundle": false
@@ -467,6 +455,28 @@
    "namedBundle": true
   },
   {
+   "offerId": "v2:/b50659005ab0bac349b659ffbacd98eefb8f66f88c51dc6eecf9b3b48a2659d5",
+   "section": "Jam Tracks",
+   "name": "Nothing Else Matters - Metallica",
+   "devName": "[VIRTUAL]1 x Nothing Else Matters for 500 MtxCurrency",
+   "itemNames": [
+    "Nothing Else Matters - Metallica"
+   ],
+   "finalPrice": 500,
+   "regularPrice": 500,
+   "outDate": "2026-12-31T23:59:59.999Z",
+   "imageUrl": "https://cdn.fortnite-api.com/tracks/ec70a816344ac34f.jpg",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "sid_placeholder_237",
+     "name": "Nothing Else Matters",
+     "type": "track"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
    "offerId": "v2:/c69de890531529da2b276ef74eb0d9264f795b713f13375e0010065add8f9fe0",
    "section": "Jam Tracks",
    "name": "Sweet Child O' Mine - Guns N' Roses",
@@ -533,6 +543,80 @@
    "namedBundle": false
   },
   {
+   "offerId": "v2:/d3f8c71b8027c0057c586291e303a2277ec5e391e97207e3775539d7bdccc8ec",
+   "section": "PAC-MAN",
+   "name": "PAC-MAN Bundle",
+   "devName": "[VIRTUAL]1 x PAC-MAN, 1 x PAC-Sneaks, 1 x PAC-MAN, 1 x PAC-Brained, 1 x PAC-MAN's Snacks, 1 x PAC-MAN's Gloves for -1 MtxCurrency",
+   "itemNames": [
+    "PAC-MAN",
+    "PAC-Sneaks",
+    "PAC-MAN",
+    "PAC-Brained",
+    "PAC-MAN's Snacks",
+    "PAC-MAN's Gloves"
+   ],
+   "finalPrice": 2200,
+   "regularPrice": 4500,
+   "outDate": "2026-12-06T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/3b2e43c8939b7ede/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Companion_AvenuePole",
+     "name": "PAC-MAN",
+     "type": "sidekick"
+    },
+    {
+     "id": "Shoes_TrikeFunnyLike",
+     "name": "PAC-Sneaks",
+     "type": "shoe"
+    },
+    {
+     "id": "BID_A_009_Grapefruit",
+     "name": "PAC-MAN",
+     "type": "backpack"
+    },
+    {
+     "id": "EID_Grapefruit",
+     "name": "PAC-Brained",
+     "type": "emote"
+    },
+    {
+     "id": "Backpack_AvenuePole",
+     "name": "PAC-MAN's Snacks",
+     "type": "backpack"
+    },
+    {
+     "id": "Pickaxe_AvenuePole",
+     "name": "PAC-MAN's Gloves",
+     "type": "pickaxe"
+    }
+   ],
+   "namedBundle": true
+  },
+  {
+   "offerId": "v2:/be6a56b65bc11e0c62317f5af2bfa7d2e07642af980d6bcb34ea2cf995014a7c",
+   "section": "Main Character Energy ",
+   "name": "Verge",
+   "devName": "[VIRTUAL]1 x Verge for 800 MtxCurrency",
+   "itemNames": [
+    "Verge"
+   ],
+   "finalPrice": 800,
+   "regularPrice": 800,
+   "outDate": "2026-12-02T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/7818c35f5c804731/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "CID_321_Athena_Commando_M_MilitaryFashion1",
+     "name": "Verge",
+     "type": "outfit"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
    "offerId": "v2:/f1ce84a0b71f701caa2950dc4b0dfe1741c19a9b9f6f3dd51e00f6a43f1a4190",
    "section": "Chapter 7 Highlights",
    "name": "Oathbound",
@@ -577,28 +661,6 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/3316cf618e1dc227b5874eb1afdbf16ae6001ee4e0f3f99e033e94463091f7c4",
-   "section": "Jam Tracks",
-   "name": "Ain't No Rest For The Wicked - Cage The Elephant",
-   "devName": "[VIRTUAL]1 x Ain't No Rest For The Wicked for 500 MtxCurrency",
-   "itemNames": [
-    "Ain't No Rest For The Wicked - Cage The Elephant"
-   ],
-   "finalPrice": 500,
-   "regularPrice": 500,
-   "outDate": "2026-12-31T23:59:59.999Z",
-   "imageUrl": "https://cdn.fortnite-api.com/tracks/e07fa254070f4bb7.jpg",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "sid_placeholder_296",
-     "name": "Ain't No Rest For The Wicked",
-     "type": "track"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
    "offerId": "v2:/1c9dcb239e577683f07b3b0413f69299eb04601648186f0e7f40574ccedea9e6",
    "section": "Chapter 7 Highlights",
    "name": "King's Piece",
@@ -616,6 +678,28 @@
      "id": "Backpack_MatteDecoy",
      "name": "King's Piece",
      "type": "backpack"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/3316cf618e1dc227b5874eb1afdbf16ae6001ee4e0f3f99e033e94463091f7c4",
+   "section": "Jam Tracks",
+   "name": "Ain't No Rest For The Wicked - Cage The Elephant",
+   "devName": "[VIRTUAL]1 x Ain't No Rest For The Wicked for 500 MtxCurrency",
+   "itemNames": [
+    "Ain't No Rest For The Wicked - Cage The Elephant"
+   ],
+   "finalPrice": 500,
+   "regularPrice": 500,
+   "outDate": "2026-12-31T23:59:59.999Z",
+   "imageUrl": "https://cdn.fortnite-api.com/tracks/e07fa254070f4bb7.jpg",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "sid_placeholder_296",
+     "name": "Ain't No Rest For The Wicked",
+     "type": "track"
     }
    ],
    "namedBundle": false
@@ -641,6 +725,50 @@
     }
    ],
    "namedBundle": true
+  },
+  {
+   "offerId": "v2:/24517c4660ce0c1963b463839a797f56ed879a8899a989a7556c6062eb6fd594",
+   "section": "Solo Leveling:ARISE",
+   "name": "Kamish's Wrath",
+   "devName": "[VIRTUAL]1 x Kamish's Wrath for 500 MtxCurrency",
+   "itemNames": [
+    "Kamish's Wrath"
+   ],
+   "finalPrice": 500,
+   "regularPrice": 500,
+   "outDate": "2026-12-02T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/fe1ae12d9b65ad6b/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Wrap_RampCanal",
+     "name": "Kamish's Wrath",
+     "type": "wrap"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/35e0e10ce3d36d65fafeac3ba5d61465d73558174de9ced6d21f60a54c8eb162",
+   "section": "Winter Legends",
+   "name": "Snowflakey",
+   "devName": "[VIRTUAL]1 x Snowflakey for 400 MtxCurrency",
+   "itemNames": [
+    "Snowflakey"
+   ],
+   "finalPrice": 400,
+   "regularPrice": 400,
+   "outDate": "2026-12-04T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f57624befb985e27/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "EID_Icicle",
+     "name": "Snowflakey",
+     "type": "emote"
+    }
+   ],
+   "namedBundle": false
   },
   {
    "offerId": "v2:/0223cad967a4d8508bba20000771317102cc0982b062b80bdfb3bc165e4144dc",
@@ -705,28 +833,6 @@
     }
    ],
    "namedBundle": true
-  },
-  {
-   "offerId": "v2:/24517c4660ce0c1963b463839a797f56ed879a8899a989a7556c6062eb6fd594",
-   "section": "Solo Leveling:ARISE",
-   "name": "Kamish's Wrath",
-   "devName": "[VIRTUAL]1 x Kamish's Wrath for 500 MtxCurrency",
-   "itemNames": [
-    "Kamish's Wrath"
-   ],
-   "finalPrice": 500,
-   "regularPrice": 500,
-   "outDate": "2026-12-02T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/fe1ae12d9b65ad6b/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Wrap_RampCanal",
-     "name": "Kamish's Wrath",
-     "type": "wrap"
-    }
-   ],
-   "namedBundle": false
   },
   {
    "offerId": "v2:/6d45f97851e5f89198561fb6a275d9b5b9ccb14a0ad9517c66592fb19a5039ad",
@@ -939,45 +1045,29 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/6b8d77523f5f3ce7072e4b4adab559e6e6ad6c6bde054e5498f25cf66e238c3e",
-   "section": "Solo Leveling:ARISE",
-   "name": "Wings of Light",
-   "devName": "[VIRTUAL]1 x Wings of Light for 400 MtxCurrency",
+   "offerId": "v2:/494a5f82b98e8bc569faebfdf1dc565362b8966745a34bdd71cd1c19ef5d9525",
+   "section": "Winter Legends",
+   "name": "Snow Patroller",
+   "devName": "[VIRTUAL]1 x Snow Patroller, 1 x Cryo Chamber for -1 MtxCurrency",
    "itemNames": [
-    "Wings of Light"
+    "Snow Patroller",
+    "Cryo Chamber"
    ],
-   "finalPrice": 400,
-   "regularPrice": 400,
-   "outDate": "2026-12-02T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/a66b2d562d6d237b/renderimage_0.png",
+   "finalPrice": 1200,
+   "regularPrice": 1200,
+   "outDate": "2026-12-04T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/cd554bb00e57a969/renderimage_0.png",
    "currency": "MtxCurrency",
    "items": [
     {
-     "id": "Backpack_QuirkLuster",
-     "name": "Wings of Light",
+     "id": "CID_659_Athena_Commando_M_MrIceGuy",
+     "name": "Snow Patroller",
+     "type": "outfit"
+    },
+    {
+     "id": "BID_449_MrIceGuy",
+     "name": "Cryo Chamber",
      "type": "backpack"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
-   "offerId": "v2:/a3e8c1f3fac23f3c5f003569caef28d99c10ef6b34782136f666cff1c85d3740",
-   "section": "Jam Tracks",
-   "name": "future base - Kizuna AI",
-   "devName": "[VIRTUAL]1 x TBD (SID_Placeholder_722) for 500 MtxCurrency",
-   "itemNames": [
-    "future base - Kizuna AI"
-   ],
-   "finalPrice": 500,
-   "regularPrice": 500,
-   "outDate": "2026-12-31T23:59:59.999Z",
-   "imageUrl": "https://cdn.fortnite-api.com/tracks/13fe6fb52796cf68.jpg",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "sid_placeholder_722",
-     "name": "future base",
-     "type": "track"
     }
    ],
    "namedBundle": false
@@ -1005,6 +1095,50 @@
    "namedBundle": false
   },
   {
+   "offerId": "v2:/a3e8c1f3fac23f3c5f003569caef28d99c10ef6b34782136f666cff1c85d3740",
+   "section": "Jam Tracks",
+   "name": "future base - Kizuna AI",
+   "devName": "[VIRTUAL]1 x TBD (SID_Placeholder_722) for 500 MtxCurrency",
+   "itemNames": [
+    "future base - Kizuna AI"
+   ],
+   "finalPrice": 500,
+   "regularPrice": 500,
+   "outDate": "2026-12-31T23:59:59.999Z",
+   "imageUrl": "https://cdn.fortnite-api.com/tracks/13fe6fb52796cf68.jpg",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "sid_placeholder_722",
+     "name": "future base",
+     "type": "track"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/6b8d77523f5f3ce7072e4b4adab559e6e6ad6c6bde054e5498f25cf66e238c3e",
+   "section": "Solo Leveling:ARISE",
+   "name": "Wings of Light",
+   "devName": "[VIRTUAL]1 x Wings of Light for 400 MtxCurrency",
+   "itemNames": [
+    "Wings of Light"
+   ],
+   "finalPrice": 400,
+   "regularPrice": 400,
+   "outDate": "2026-12-02T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/a66b2d562d6d237b/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Backpack_QuirkLuster",
+     "name": "Wings of Light",
+     "type": "backpack"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
    "offerId": "v2:/db62392219c0ec45922ba4b4d3b291b9c60515460371f8f2db0db4604c5171f8",
    "section": "Jam Tracks",
    "name": "Toxic - Britney Spears",
@@ -1022,6 +1156,28 @@
      "id": "sid_placeholder_340",
      "name": "Toxic",
      "type": "track"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/2754055fe1ece51afd9edc6716d7cf72a7a4e37d25dca72af34a8cfdf01f598e",
+   "section": "Main Character Energy ",
+   "name": "Prickly Patroller",
+   "devName": "[VIRTUAL]1 x Prickly Patroller for 800 MtxCurrency",
+   "itemNames": [
+    "Prickly Patroller"
+   ],
+   "finalPrice": 800,
+   "regularPrice": 800,
+   "outDate": "2026-12-03T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ed54290d54192d56/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "CID_383_Athena_Commando_F_Cacti",
+     "name": "Prickly Patroller",
+     "type": "outfit"
     }
    ],
    "namedBundle": false
@@ -1071,6 +1227,34 @@
    "namedBundle": false
   },
   {
+   "offerId": "v2:/049bd6c8524a0b65c82ca5d10a9d759f6d6df41d4403e44887f09a8a968c7a93",
+   "section": "Winter Legends",
+   "name": "Karve",
+   "devName": "[VIRTUAL]1 x Karve, 1 x Merry Mountaineer for -1 MtxCurrency",
+   "itemNames": [
+    "Karve",
+    "Merry Mountaineer"
+   ],
+   "finalPrice": 1200,
+   "regularPrice": 1200,
+   "outDate": "2026-12-04T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/b3d9098e706725e2/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "CID_979_Athena_Commando_M_Snowboarder",
+     "name": "Karve",
+     "type": "outfit"
+    },
+    {
+     "id": "BID_674_SnowboarderMale",
+     "name": "Merry Mountaineer",
+     "type": "backpack"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
    "offerId": "v2:/18618f1cf35d9423365fcaaa39cdc76f01eabd169359162f3d295f894365ff43",
    "section": "Get Your Kicks",
    "name": "Air Jordan 3 'Black Cement-Gray'",
@@ -1088,28 +1272,6 @@
      "id": "Shoes_BreathTaleCrocus",
      "name": "Air Jordan 3 'Black Cement-Gray'",
      "type": "shoe"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
-   "offerId": "v2:/cf6e7f4b538a97e1386fa49674e7b62fa0e19f0ace9ecfc5adc3d018a8067030",
-   "section": "Daft Punk",
-   "name": "Around the World",
-   "devName": "[VIRTUAL]1 x Around the World for 500 MtxCurrency",
-   "itemNames": [
-    "Around the World"
-   ],
-   "finalPrice": 500,
-   "regularPrice": 500,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/e82d179394b8cd04/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "EID_StrideMiceGiant",
-     "name": "Around the World",
-     "type": "emote"
     }
    ],
    "namedBundle": false
@@ -1251,6 +1413,28 @@
    "namedBundle": false
   },
   {
+   "offerId": "v2:/884d63dc9dbf99dff2125e0dc9dbee2bbee1e81823503e738caa8b025d8a440c",
+   "section": "alc.0",
+   "name": "Never Back Down",
+   "devName": "[VIRTUAL]1 x Never Back Down for 300 MtxCurrency",
+   "itemNames": [
+    "Never Back Down"
+   ],
+   "finalPrice": 300,
+   "regularPrice": 300,
+   "outDate": "2026-12-04T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/backpack_weaveharbor/featured.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Backpack_WeaveHarbor",
+     "name": "Never Back Down",
+     "type": "backpack"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
    "offerId": "v2:/e268419825ec3d39703fecb6fcfafae6e438f32c0a5bb9943fceaa38f2d9ab3a",
    "section": "Overwatch",
    "name": "Mark of Mercy",
@@ -1273,28 +1457,6 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/06c178d0e8d6800b53773e5925a70f54b3421754859040788bbeedc9abec84c9",
-   "section": "Chapter 7 Highlights",
-   "name": "Rose Step",
-   "devName": "[VIRTUAL]1 x Rose Step for 400 MtxCurrency",
-   "itemNames": [
-    "Rose Step"
-   ],
-   "finalPrice": 400,
-   "regularPrice": 400,
-   "outDate": "2026-12-02T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/65ab886a3418bafc/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "EID_BudBlossom",
-     "name": "Rose Step",
-     "type": "emote"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
    "offerId": "v2:/7436217f93cfeaf2e84354132dc5020da27db75af3d3502604c9ee5a581407e0",
    "section": "Iconic Emotes",
    "name": "Classy",
@@ -1311,6 +1473,28 @@
     {
      "id": "EID_Whisk",
      "name": "Classy",
+     "type": "emote"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/06c178d0e8d6800b53773e5925a70f54b3421754859040788bbeedc9abec84c9",
+   "section": "Chapter 7 Highlights",
+   "name": "Rose Step",
+   "devName": "[VIRTUAL]1 x Rose Step for 400 MtxCurrency",
+   "itemNames": [
+    "Rose Step"
+   ],
+   "finalPrice": 400,
+   "regularPrice": 400,
+   "outDate": "2026-12-02T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/65ab886a3418bafc/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "EID_BudBlossom",
+     "name": "Rose Step",
      "type": "emote"
     }
    ],
@@ -1419,22 +1603,22 @@
    "namedBundle": true
   },
   {
-   "offerId": "v2:/0eb108e920c591fe4c66a3d8ed5a905a92cdb4c39bc0c40c2e38fcb9f4c9d90f",
-   "section": "WWE",
-   "name": "WOOOAAHH!",
-   "devName": "[VIRTUAL]1 x WOOOAAHH! for 300 MtxCurrency",
+   "offerId": "v2:/dde3ff5f7fd6738306cc0ecb25a60433892f86be917d504773161627f9d09377",
+   "section": "Messi",
+   "name": "#1 Fan Llama",
+   "devName": "[VIRTUAL]1 x #1 Fan Llama for 400 MtxCurrency",
    "itemNames": [
-    "WOOOAAHH!"
+    "#1 Fan Llama"
    ],
-   "finalPrice": 300,
-   "regularPrice": 300,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ea959052d113a037/renderimage_0.png",
+   "finalPrice": 400,
+   "regularPrice": 400,
+   "outDate": "2026-12-05T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/8089736a6fd6d1b0/renderimage_0.png",
    "currency": "MtxCurrency",
    "items": [
     {
-     "id": "EID_ButtonCase",
-     "name": "WOOOAAHH!",
+     "id": "EID_FeatherMud",
+     "name": "#1 Fan Llama",
      "type": "emote"
     }
    ],
@@ -1485,6 +1669,34 @@
    "namedBundle": false
   },
   {
+   "offerId": "v2:/17a0a57fe48db0f83068be3ba654d9e82b28c1c1cf26fb52f80a1864f52791a2",
+   "section": "Messi",
+   "name": "Lionel Messi",
+   "devName": "[VIRTUAL]1 x Lionel Messi, 1 x Number 10 for -1 MtxCurrency",
+   "itemNames": [
+    "Lionel Messi",
+    "Number 10"
+   ],
+   "finalPrice": 1800,
+   "regularPrice": 1800,
+   "outDate": "2026-12-05T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/e26a411306e50efe/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Character_FeatherMudLounge",
+     "name": "Lionel Messi",
+     "type": "outfit"
+    },
+    {
+     "id": "Backpack_FeatherMudLounge",
+     "name": "Number 10",
+     "type": "backpack"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
    "offerId": "v2:/6f2ddd3ca34a0ae64536c4280bf7100ad4b8b78262ca11186f849142207b35f9",
    "section": "One Piece ",
    "name": "5 Ton Hammer",
@@ -1501,6 +1713,28 @@
     {
      "id": "Pickaxe_LoomRise",
      "name": "5 Ton Hammer",
+     "type": "pickaxe"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/25727ebceebed07d57d341a6a9e9bf9b77538f09c872293130edcbb154f46e40",
+   "section": "Messi",
+   "name": "GOATed Glaive",
+   "devName": "[VIRTUAL]1 x GOATed Glaive for 800 MtxCurrency",
+   "itemNames": [
+    "GOATed Glaive"
+   ],
+   "finalPrice": 800,
+   "regularPrice": 800,
+   "outDate": "2026-12-05T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/81a30a308d93dca5/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Pickaxe_FeatherMudGlance",
+     "name": "GOATed Glaive",
      "type": "pickaxe"
     }
    ],
@@ -1563,6 +1797,28 @@
    "namedBundle": false
   },
   {
+   "offerId": "v2:/eb764902e658869083a2d992ebd6615316faa66e4f547efd241fde61a607daa8",
+   "section": "Jam Tracks",
+   "name": "My Songs Know What You Did In The Dark (Light Em Up) - Fall Out Boy",
+   "devName": "[VIRTUAL]1 x My Songs Know What You Did In The Dark (Light Em Up) for 500 MtxCurrency",
+   "itemNames": [
+    "My Songs Know What You Did In The Dark (Light Em Up) - Fall Out Boy"
+   ],
+   "finalPrice": 500,
+   "regularPrice": 500,
+   "outDate": "2026-12-31T23:59:59.999Z",
+   "imageUrl": "https://cdn.fortnite-api.com/tracks/18550066baae87f2.jpg",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "sid_placeholder_90",
+     "name": "My Songs Know What You Did In The Dark (Light Em Up)",
+     "type": "track"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
    "offerId": "v2:/62f9be716589267bac1ba73ea74c6e666cf9b16da9f17245b9eb385f89a90b77",
    "section": "Jam Tracks",
    "name": "Party Rock Anthem - LMFAO ft. Lauren Bennett & GoonRock",
@@ -1601,28 +1857,6 @@
     {
      "id": "sid_placeholder_595",
      "name": "Smells Like Teen Spirit",
-     "type": "track"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
-   "offerId": "v2:/eb764902e658869083a2d992ebd6615316faa66e4f547efd241fde61a607daa8",
-   "section": "Jam Tracks",
-   "name": "My Songs Know What You Did In The Dark (Light Em Up) - Fall Out Boy",
-   "devName": "[VIRTUAL]1 x My Songs Know What You Did In The Dark (Light Em Up) for 500 MtxCurrency",
-   "itemNames": [
-    "My Songs Know What You Did In The Dark (Light Em Up) - Fall Out Boy"
-   ],
-   "finalPrice": 500,
-   "regularPrice": 500,
-   "outDate": "2026-12-31T23:59:59.999Z",
-   "imageUrl": "https://cdn.fortnite-api.com/tracks/18550066baae87f2.jpg",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "sid_placeholder_90",
-     "name": "My Songs Know What You Did In The Dark (Light Em Up)",
      "type": "track"
     }
    ],
@@ -1723,32 +1957,26 @@
    "namedBundle": true
   },
   {
-   "offerId": "v2:/869cdeea75810de090d0c3038410610ddbbfeff29ac0a838c5e44cd5d11325c4",
-   "section": "WWE",
-   "name": "Liv Morgan",
-   "devName": "[VIRTUAL]1 x Liv Morgan, 1 x Liv's Eye for -1 MtxCurrency",
+   "offerId": "v2:/0e6bbd884ad0e8ba4af2923f80ceee1256c6895a14757256415bd94c77919dff",
+   "section": "Olivia Rodrigo",
+   "name": "vampire - Olivia Rodrigo",
+   "devName": "[VIRTUAL]1 x vampire for 500 MtxCurrency",
    "itemNames": [
-    "Liv Morgan",
-    "Liv's Eye"
+    "vampire - Olivia Rodrigo"
    ],
-   "finalPrice": 1500,
-   "regularPrice": 1500,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/0b94af2fe52df82f/renderimage_0.png",
+   "finalPrice": 500,
+   "regularPrice": 500,
+   "outDate": "2026-12-06T23:59:59.999Z",
+   "imageUrl": "https://cdn.fortnite-api.com/tracks/0c786931b7cdd03e.jpg",
    "currency": "MtxCurrency",
    "items": [
     {
-     "id": "Character_ToothGreek",
-     "name": "Liv Morgan",
-     "type": "outfit"
-    },
-    {
-     "id": "Backpack_ToothGreek",
-     "name": "Liv's Eye",
-     "type": "backpack"
+     "id": "sid_placeholder_57",
+     "name": "vampire",
+     "type": "track"
     }
    ],
-   "namedBundle": true
+   "namedBundle": false
   },
   {
    "offerId": "v2:/74e0b2774edf1e9c1fe9c16b72591fc902003482dadb50a4b588c8f440b603b1",
@@ -1917,6 +2145,28 @@
    "namedBundle": false
   },
   {
+   "offerId": "v2:/fd03ec8d04b5880f5863f750761550a2b0457c80f955da39932581faf2655ca7",
+   "section": "Main Character Energy ",
+   "name": "Nyte Knives",
+   "devName": "[VIRTUAL]1 x Nyte Knives for 500 MtxCurrency",
+   "itemNames": [
+    "Nyte Knives"
+   ],
+   "finalPrice": 500,
+   "regularPrice": 500,
+   "outDate": "2026-12-02T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/2c9a341b6bc815ad/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Pickaxe_NobleSpear",
+     "name": "Nyte Knives",
+     "type": "pickaxe"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
    "offerId": "v2:/9f0c6bf859be8244a1632bf98f2eb4bf95135481d56b2099cd279a7d79c3670e",
    "section": "Winter Legends",
    "name": "Nardo the Narwhal",
@@ -1961,28 +2211,6 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/8c53693fb5e392afa0b7a2fbbf835ed4bfa8e1a90a822e3f56e592a011fac749",
-   "section": "Overwatch",
-   "name": "Tracer's Pulse Bomb",
-   "devName": "[VIRTUAL]1 x Tracer's Pulse Bomb for 300 MtxCurrency",
-   "itemNames": [
-    "Tracer's Pulse Bomb"
-   ],
-   "finalPrice": 300,
-   "regularPrice": 300,
-   "outDate": "2026-12-04T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ade0840038fb94fe/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Backpack_LooseCreep",
-     "name": "Tracer's Pulse Bomb",
-     "type": "backpack"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
    "offerId": "v2:/4627e54c9b2b74a33ceb53475755c1541dac02d4065a3db78288f8d834586d56",
    "section": "Jam Tracks",
    "name": "Pompeii - Bastille",
@@ -2005,23 +2233,23 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/60b63cca00d9431028cac6ab34212d69eb108a82752e210d195b340691f1ca49",
-   "section": "Main Character Energy ",
-   "name": "Mecha Strike Defender",
-   "devName": "[VIRTUAL]1 x Mecha Strike Defender for 1400 MtxCurrency",
+   "offerId": "v2:/8c53693fb5e392afa0b7a2fbbf835ed4bfa8e1a90a822e3f56e592a011fac749",
+   "section": "Overwatch",
+   "name": "Tracer's Pulse Bomb",
+   "devName": "[VIRTUAL]1 x Tracer's Pulse Bomb for 300 MtxCurrency",
    "itemNames": [
-    "Mecha Strike Defender"
+    "Tracer's Pulse Bomb"
    ],
-   "finalPrice": 1400,
-   "regularPrice": 1400,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/904f6174d3c646a9/renderimage_0.png",
+   "finalPrice": 300,
+   "regularPrice": 300,
+   "outDate": "2026-12-04T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ade0840038fb94fe/renderimage_0.png",
    "currency": "MtxCurrency",
    "items": [
     {
-     "id": "CID_A_417_Athena_Commando_F_Armadillo",
-     "name": "Mecha Strike Defender",
-     "type": "outfit"
+     "id": "Backpack_LooseCreep",
+     "name": "Tracer's Pulse Bomb",
+     "type": "backpack"
     }
    ],
    "namedBundle": false
@@ -2401,6 +2629,28 @@
    "namedBundle": false
   },
   {
+   "offerId": "v2:/15d8472d709f4472a692b0ad5c46b2b04bde12c4f4c1c5dbbcc8b436babe981a",
+   "section": "PAC-MAN",
+   "name": "PAC-Sneaks",
+   "devName": "[VIRTUAL]1 x PAC-Sneaks for 1000 MtxCurrency",
+   "itemNames": [
+    "PAC-Sneaks"
+   ],
+   "finalPrice": 1000,
+   "regularPrice": 1000,
+   "outDate": "2026-12-06T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ab29c5d9fddcedaa/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Shoes_TrikeFunnyLike",
+     "name": "PAC-Sneaks",
+     "type": "shoe"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
    "offerId": "v2:/c15d11e8f12bd70aa199371a0a28e6e69a6405c74a64b4c52187578b6a9c728e",
    "section": "Ironmouse",
    "name": "Bubi",
@@ -2539,6 +2789,28 @@
     {
      "id": "sid_placeholder_775",
      "name": "A Thousand Miles",
+     "type": "track"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/e902a567db73d0c786d53f1560f7356d2cdbd71818f7c947d557bee133b79676",
+   "section": "Olivia Rodrigo",
+   "name": "maggots for brains - Olivia Rodrigo",
+   "devName": "[VIRTUAL]1 x TBD (SID_Placeholder_808) for 500 MtxCurrency",
+   "itemNames": [
+    "maggots for brains - Olivia Rodrigo"
+   ],
+   "finalPrice": 500,
+   "regularPrice": 500,
+   "outDate": "2026-12-06T23:59:59.999Z",
+   "imageUrl": "https://cdn.fortnite-api.com/tracks/81b96835d18e25cd.jpg",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "sid_placeholder_808",
+     "name": "maggots for brains",
      "type": "track"
     }
    ],
@@ -2695,22 +2967,96 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/4dde073797c44eb03444a57964fe0b39aa22a1ed4147afa47ccae2eb9fd5d671",
-   "section": "WWE",
-   "name": "Stone Cold Skull",
-   "devName": "[VIRTUAL]1 x Stone Cold Skull for 400 MtxCurrency",
+   "offerId": "v2:/2aa6896a894dd6c73c06ba1e61604c4cdff2a0ddbe637e3661638014bb668e97",
+   "section": "Nick Eh 30",
+   "name": "Nick Eh 30 Bundle",
+   "devName": "[VIRTUAL]1 x Nick Eh 30, 1 x Never Back Down, 1 x You Think You're The King?, 1 x Eh Crown, 1 x Eh Theme, 1 x Never Back Down for -1 MtxCurrency",
    "itemNames": [
-    "Stone Cold Skull"
+    "Nick Eh 30",
+    "Never Back Down",
+    "You Think You're The King?",
+    "Eh Crown",
+    "Eh Theme",
+    "Never Back Down - NickEh30"
    ],
-   "finalPrice": 400,
-   "regularPrice": 400,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f50524e5e8a64995/renderimage_0.png",
+   "finalPrice": 2400,
+   "regularPrice": 3600,
+   "outDate": "2026-12-04T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/9b0eaf1a7089c6d4/renderimage_0.png",
    "currency": "MtxCurrency",
    "items": [
     {
-     "id": "Backpack_CrossWiper",
-     "name": "Stone Cold Skull",
+     "id": "Character_WeaveHarbor",
+     "name": "Nick Eh 30",
+     "type": "outfit"
+    },
+    {
+     "id": "Backpack_WeaveHarbor",
+     "name": "Never Back Down",
+     "type": "backpack"
+    },
+    {
+     "id": "EID_WeaveHarbor",
+     "name": "You Think You're The King?",
+     "type": "emote"
+    },
+    {
+     "id": "Pickaxe_WeaveHarbor",
+     "name": "Eh Crown",
+     "type": "pickaxe"
+    },
+    {
+     "id": "Wrap_WeaveHarbor",
+     "name": "Eh Theme",
+     "type": "wrap"
+    },
+    {
+     "id": "sid_placeholder_252",
+     "name": "Never Back Down",
+     "type": "track"
+    }
+   ],
+   "namedBundle": true
+  },
+  {
+   "offerId": "v2:/7dc7d645966165830b78b09b259e15ddce6bdbeeae724e5992abad9bb3ea973f",
+   "section": "Main Character Energy ",
+   "name": "Spiky Slippies",
+   "devName": "[VIRTUAL]1 x Spiky Slippies for 600 MtxCurrency",
+   "itemNames": [
+    "Spiky Slippies"
+   ],
+   "finalPrice": 600,
+   "regularPrice": 600,
+   "outDate": "2026-12-03T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/71d33ba76dbb93cd/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Shoes_WesternBarb",
+     "name": "Spiky Slippies",
+     "type": "shoe"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/1127eac3e9a6e1ab9ce770103052aef00107f30e71c5700cc4bbabafa231ffa0",
+   "section": "Chapter 7 Highlights",
+   "name": "Justice",
+   "devName": "[VIRTUAL]1 x Justice for 300 MtxCurrency",
+   "itemNames": [
+    "Justice"
+   ],
+   "finalPrice": 300,
+   "regularPrice": 300,
+   "outDate": "2026-12-02T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/91d70ba2efd0e155/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Backpack_VeiledSeer",
+     "name": "Justice",
      "type": "backpack"
     }
    ],
@@ -2767,22 +3113,28 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/1127eac3e9a6e1ab9ce770103052aef00107f30e71c5700cc4bbabafa231ffa0",
-   "section": "Chapter 7 Highlights",
-   "name": "Justice",
-   "devName": "[VIRTUAL]1 x Justice for 300 MtxCurrency",
+   "offerId": "v2:/dfe2eb2914caa60957bff928331d8cfb5db34006bbf479daabae571538a78cda",
+   "section": "Nick Eh 30",
+   "name": "Nick Eh 30",
+   "devName": "[VIRTUAL]1 x Nick Eh 30, 1 x Never Back Down for -1 MtxCurrency",
    "itemNames": [
-    "Justice"
+    "Nick Eh 30",
+    "Never Back Down"
    ],
-   "finalPrice": 300,
-   "regularPrice": 300,
-   "outDate": "2026-12-02T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/91d70ba2efd0e155/renderimage_0.png",
+   "finalPrice": 1500,
+   "regularPrice": 1500,
+   "outDate": "2026-12-04T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/6eda1a2f6fa5ec6b/renderimage_0.png",
    "currency": "MtxCurrency",
    "items": [
     {
-     "id": "Backpack_VeiledSeer",
-     "name": "Justice",
+     "id": "Character_WeaveHarbor",
+     "name": "Nick Eh 30",
+     "type": "outfit"
+    },
+    {
+     "id": "Backpack_WeaveHarbor",
+     "name": "Never Back Down",
      "type": "backpack"
     }
    ],
@@ -2867,28 +3219,6 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/e7fd8511eec72dfe186bcd1b22310d3de2ed493fc2f6fc36bb95d75175ec6dcb",
-   "section": "WWE",
-   "name": "Liv's Eye",
-   "devName": "[VIRTUAL]1 x Liv's Eye for 300 MtxCurrency",
-   "itemNames": [
-    "Liv's Eye"
-   ],
-   "finalPrice": 300,
-   "regularPrice": 300,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/95c8a5018c5dc13e/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Backpack_ToothGreek",
-     "name": "Liv's Eye",
-     "type": "backpack"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
    "offerId": "v2:/152cd99b628f9728843eece3509ce87ba7709eeba9791ba8e3a03dcf1e5cc5c6",
    "section": "Solo Leveling:ARISE",
    "name": "Cha Hae-In",
@@ -2965,6 +3295,40 @@
     }
    ],
    "namedBundle": false
+  },
+  {
+   "offerId": "v2:/6008e967b3cdc2ad5461c6bed87e2fc5bd9629825a38357be46178d8e44d3b16",
+   "section": "Main Character Energy ",
+   "name": "Punk is Dead Bundle",
+   "devName": "[VIRTUAL]1 x Bonejamin, 1 x End Game, 1 x Screamo Scythe for -1 MtxCurrency",
+   "itemNames": [
+    "Bonejamin",
+    "End Game",
+    "Screamo Scythe"
+   ],
+   "finalPrice": 1500,
+   "regularPrice": 2000,
+   "outDate": "2026-12-03T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f0c82ad87318245a/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Character_HumanBeing",
+     "name": "Bonejamin",
+     "type": "outfit"
+    },
+    {
+     "id": "Backpack_HumanBeing",
+     "name": "End Game",
+     "type": "backpack"
+    },
+    {
+     "id": "Pickaxe_HumanBeing",
+     "name": "Screamo Scythe",
+     "type": "pickaxe"
+    }
+   ],
+   "namedBundle": true
   },
   {
    "offerId": "v2:/c6cd869fa886afd050b683cbcd7d5a92d17067422ce96ba3183d8139ef62ad8a",
@@ -3109,23 +3473,23 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/1b24e68804871a81b87fbbfb6063ce990735ff9ddae3d1dcd7866642918010d1",
-   "section": "Winter Legends",
-   "name": "Silver Sleet",
-   "devName": "[VIRTUAL]1 x Silver Sleet for 800 MtxCurrency",
+   "offerId": "v2:/ae7e38600f5a4402e4c568c00ed054567293633d33c60fcade94efd080ee456b",
+   "section": "alc.0",
+   "name": "Battle Shroud",
+   "devName": "[VIRTUAL]1 x Battle Shroud for 800 MtxCurrency",
    "itemNames": [
-    "Silver Sleet"
+    "Battle Shroud"
    ],
    "finalPrice": 800,
    "regularPrice": 800,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/2d624ac2827ff877/renderimage_0.png",
+   "outDate": "2026-12-02T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/bid_058_darkeagle/featured.png",
    "currency": "MtxCurrency",
    "items": [
     {
-     "id": "Pickaxe_Ballerina",
-     "name": "Silver Sleet",
-     "type": "pickaxe"
+     "id": "BID_058_DarkEagle",
+     "name": "Battle Shroud",
+     "type": "backpack"
     }
    ],
    "namedBundle": false
@@ -3170,6 +3534,28 @@
      "id": "CID_706_Athena_Commando_M_HenchmanBad_34LVU",
      "name": "SHADOW Enforcer",
      "type": "outfit"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/0f0270afac3eef42016382f26a999bd35c1ea68b0df4bb0ee108fb8101f984ad",
+   "section": "PAC-MAN",
+   "name": "PAC-MAN's Snacks",
+   "devName": "[VIRTUAL]1 x PAC-MAN's Snacks for 400 MtxCurrency",
+   "itemNames": [
+    "PAC-MAN's Snacks"
+   ],
+   "finalPrice": 400,
+   "regularPrice": 400,
+   "outDate": "2026-12-06T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/698cfec950051c09/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Backpack_AvenuePole",
+     "name": "PAC-MAN's Snacks",
+     "type": "backpack"
     }
    ],
    "namedBundle": false
@@ -3241,6 +3627,28 @@
    "namedBundle": false
   },
   {
+   "offerId": "v2:/62954bd7dcd42b0091e7e7808b67a27922abc8abec297c0fe103a7183cf08f4a",
+   "section": "Olivia Rodrigo",
+   "name": "drop dead - Olivia Rodrigo",
+   "devName": "[VIRTUAL]1 x TBD (SID_Placeholder_807) for 500 MtxCurrency",
+   "itemNames": [
+    "drop dead - Olivia Rodrigo"
+   ],
+   "finalPrice": 500,
+   "regularPrice": 500,
+   "outDate": "2026-12-06T23:59:59.999Z",
+   "imageUrl": "https://cdn.fortnite-api.com/tracks/70bdc600a5bffe34.jpg",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "sid_placeholder_807",
+     "name": "drop dead",
+     "type": "track"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
    "offerId": "v2:/86829c10b736b3570cbe01afe70a6817ace2d7e3d6e591398b4e7d3e786c62ba",
    "section": "Black Clover ",
    "name": "Anti-Magic",
@@ -3258,6 +3666,40 @@
      "id": "Wrap_MimicGlean",
      "name": "Anti-Magic",
      "type": "wrap"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/d31fad90630e577e04d28d4b0163303862a70338cc2e0fd65886ba2752e7874b",
+   "section": "Olivia Rodrigo",
+   "name": "OR's Guitar",
+   "devName": "[VIRTUAL]1 x OR's Guitar, 1 x OR's Guitar, 1 x OR's Guitar for 800 MtxCurrency",
+   "itemNames": [
+    "OR's Guitar",
+    "OR's Guitar",
+    "OR's Guitar"
+   ],
+   "finalPrice": 800,
+   "regularPrice": 800,
+   "outDate": "2026-12-06T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/618f6b5e89ec95c8/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Backpack_PearlTaffy_Guitar",
+     "name": "OR's Guitar",
+     "type": "backpack"
+    },
+    {
+     "id": "Pickaxe_PearlTaffy_Guitar",
+     "name": "OR's Guitar",
+     "type": "pickaxe"
+    },
+    {
+     "id": "Sparks_PearlTaffy_Guitar",
+     "name": "OR's Guitar",
+     "type": "instrument"
     }
    ],
    "namedBundle": false
@@ -3316,7 +3758,7 @@
    ],
    "finalPrice": 1200,
    "regularPrice": 1200,
-   "outDate": "2026-12-04T23:59:59.999Z",
+   "outDate": "2026-12-09T23:59:59.999Z",
    "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/a0badc7591bf237e/renderimage_0.png",
    "currency": "MtxCurrency",
    "items": [
@@ -3324,28 +3766,6 @@
      "id": "Character_MileAhoy",
      "name": "Sayori",
      "type": "outfit"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
-   "offerId": "v2:/30329ef3ff31b3cda37d23ef2328e1311b2f00e6daa29bf058cde84ba704b708",
-   "section": "Main Character Energy ",
-   "name": "Crystaline Battle Wand",
-   "devName": "[VIRTUAL]1 x Crystaline Battle Wand for 800 MtxCurrency",
-   "itemNames": [
-    "Crystaline Battle Wand"
-   ],
-   "finalPrice": 800,
-   "regularPrice": 800,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/04d8e7d124bf5724/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Pickaxe_ID_600_DarkElfFemale",
-     "name": "Crystaline Battle Wand",
-     "type": "pickaxe"
     }
    ],
    "namedBundle": false
@@ -3417,52 +3837,6 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/0516e7be53e03c3f3183e838e2c87551cabfad184438bb39577078221e3771a0",
-   "section": "Main Character Energy ",
-   "name": "Big Chuggus Bundle",
-   "devName": "[VIRTUAL]1 x Big Chuggus, 1 x Juggus, 1 x Double Tap, 1 x Party Animal, 1 x Slurp for -1 MtxCurrency",
-   "itemNames": [
-    "Big Chuggus",
-    "Juggus",
-    "Double Tap",
-    "Party Animal",
-    "Slurp"
-   ],
-   "finalPrice": 2000,
-   "regularPrice": 4500,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/81ea1594db2208f9/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "CID_620_Athena_Commando_L_BigChuggus",
-     "name": "Big Chuggus",
-     "type": "outfit"
-    },
-    {
-     "id": "BID_416_BigChuggus",
-     "name": "Juggus",
-     "type": "backpack"
-    },
-    {
-     "id": "Pickaxe_ID_316_BigChuggus",
-     "name": "Double Tap",
-     "type": "pickaxe"
-    },
-    {
-     "id": "Pickaxe_ID_020_Keg",
-     "name": "Party Animal",
-     "type": "pickaxe"
-    },
-    {
-     "id": "Wrap_175_Slurp",
-     "name": "Slurp",
-     "type": "wrap"
-    }
-   ],
-   "namedBundle": true
-  },
-  {
    "offerId": "v2:/49fed5a1231e767454fec4af3143559dafa2811fa355d7a0166ffb1c66a5b85f",
    "section": "Ironmouse",
    "name": "Ironmouse's Blade of Love",
@@ -3479,28 +3853,6 @@
     {
      "id": "Pickaxe_FeelUnionSki",
      "name": "Ironmouse's Blade of Love",
-     "type": "pickaxe"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
-   "offerId": "v2:/d7bc9dfe3ec91084471945e086ec1184fbb14920e2df897d607712d81160122f",
-   "section": "WWE",
-   "name": "Skull Slurp Club",
-   "devName": "[VIRTUAL]1 x Skull Slurp Club for 800 MtxCurrency",
-   "itemNames": [
-    "Skull Slurp Club"
-   ],
-   "finalPrice": 800,
-   "regularPrice": 800,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/4762ab42b33c638e/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Pickaxe_CrossWiper",
-     "name": "Skull Slurp Club",
      "type": "pickaxe"
     }
    ],
@@ -3637,23 +3989,23 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/74230c9a1fe6f59c079ace6db36020a5d169bed014b2a0cfccd03973a01c9711",
-   "section": "Daft Punk",
-   "name": "Daft Punk",
-   "devName": "[VIRTUAL]1 x Daft Punk for 500 MtxCurrency",
+   "offerId": "v2:/410c4615f116381bb7911e5cc50038ccfb953573a23966e49471ce9901f4baa3",
+   "section": "alc.0",
+   "name": "Number 10",
+   "devName": "[VIRTUAL]1 x Number 10 for 400 MtxCurrency",
    "itemNames": [
-    "Daft Punk"
+    "Number 10"
    ],
-   "finalPrice": 500,
-   "regularPrice": 500,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/e18e4a21dc5a512a/renderimage_0.png",
+   "finalPrice": 400,
+   "regularPrice": 400,
+   "outDate": "2026-12-05T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/backpack_feathermudlounge/featured.png",
    "currency": "MtxCurrency",
    "items": [
     {
-     "id": "Wrap_StrideMiceDeep",
-     "name": "Daft Punk",
-     "type": "wrap"
+     "id": "Backpack_FeatherMudLounge",
+     "name": "Number 10",
+     "type": "backpack"
     }
    ],
    "namedBundle": false
@@ -3841,34 +4193,6 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/2416a815eced49b8c3e615556558eb25eb057ead1fa80adee396f7254acd1ea9",
-   "section": "Main Character Energy ",
-   "name": "Professor Slurpo",
-   "devName": "[VIRTUAL]1 x Professor Slurpo, 1 x Slurp Jet for -1 MtxCurrency",
-   "itemNames": [
-    "Professor Slurpo",
-    "Slurp Jet"
-   ],
-   "finalPrice": 1500,
-   "regularPrice": 1500,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/9216d272efb76ae3/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "CID_716_Athena_Commando_M_BlueFlames",
-     "name": "Professor Slurpo",
-     "type": "outfit"
-    },
-    {
-     "id": "BID_492_BlueFlames",
-     "name": "Slurp Jet",
-     "type": "backpack"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
    "offerId": "v2:/6fbe8c063789ef94a4ee5f62c5777baed5fab3c76069e59c3245d5739dbcd71a",
    "section": "Jam Tracks",
    "name": "Bling-Bang-Bang-Born - Creepy Nuts",
@@ -4045,28 +4369,6 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/9b288b8e699aefd56f8c6402a382a51c2b31b614535e0347305fdb0063a3e888",
-   "section": "Winter Legends",
-   "name": "Frostwing",
-   "devName": "[VIRTUAL]1 x Frostwing for 1500 MtxCurrency",
-   "itemNames": [
-    "Frostwing"
-   ],
-   "finalPrice": 1500,
-   "regularPrice": 1500,
-   "outDate": "2026-12-03T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/aecfd771f371921b/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Glider_ID_070_DarkViking",
-     "name": "Frostwing",
-     "type": "glider"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
    "offerId": "v2:/290fc1fa3d80d109c3d0fd533a00b1b6d5d5c8ca340a1b14731a50bccd386859",
    "section": "alc.0",
    "name": "Jet Set",
@@ -4089,6 +4391,28 @@
    "namedBundle": false
   },
   {
+   "offerId": "v2:/9b288b8e699aefd56f8c6402a382a51c2b31b614535e0347305fdb0063a3e888",
+   "section": "Winter Legends",
+   "name": "Frostwing",
+   "devName": "[VIRTUAL]1 x Frostwing for 1500 MtxCurrency",
+   "itemNames": [
+    "Frostwing"
+   ],
+   "finalPrice": 1500,
+   "regularPrice": 1500,
+   "outDate": "2026-12-03T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/aecfd771f371921b/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Glider_ID_070_DarkViking",
+     "name": "Frostwing",
+     "type": "glider"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
    "offerId": "v2:/99be616980b8412a65521c891cea01bf0ac0b5709bb19db554d51d7e76c8ee80",
    "section": "Jam Tracks",
    "name": "Party Like A Rock Star - Shop Boyz",
@@ -4106,6 +4430,28 @@
      "id": "sid_placeholder_490",
      "name": "Party Like A Rock Star",
      "type": "track"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/8500dd9df36acc12fe444e76e70a338de004420a7464126c38f67bc4fffdad60",
+   "section": "Nick Eh 30",
+   "name": "Eh Theme",
+   "devName": "[VIRTUAL]1 x Eh Theme for 500 MtxCurrency",
+   "itemNames": [
+    "Eh Theme"
+   ],
+   "finalPrice": 500,
+   "regularPrice": 500,
+   "outDate": "2026-12-04T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/60f6455bcf745a0b/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Wrap_WeaveHarbor",
+     "name": "Eh Theme",
+     "type": "wrap"
     }
    ],
    "namedBundle": false
@@ -4321,28 +4667,6 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/5d1bc00c174db23f2e0d773021c0bf8b0bde0298f6f9ac723e6c47a1d5b20a59",
-   "section": "Black Clover ",
-   "name": "Anti-Magic Trail",
-   "devName": "[VIRTUAL]1 x Anti-Magic for -1 MtxCurrency",
-   "itemNames": [
-    "Anti-Magic"
-   ],
-   "finalPrice": 300,
-   "regularPrice": 300,
-   "outDate": "2026-12-03T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/de1ad598039757d1/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "ID_DriftTrail_LuckyOnyx01",
-     "name": "Anti-Magic",
-     "type": "car"
-    }
-   ],
-   "namedBundle": true
-  },
-  {
    "offerId": "v2:/5ea51a4ed7e22ba02c8c0417c9bfde7a0feeff7a96711171f8dc1e4660641288",
    "section": "Hatsune Miku",
    "name": "Cap'n Hatsune Miku",
@@ -4393,6 +4717,28 @@
    "namedBundle": false
   },
   {
+   "offerId": "v2:/5d1bc00c174db23f2e0d773021c0bf8b0bde0298f6f9ac723e6c47a1d5b20a59",
+   "section": "Black Clover ",
+   "name": "Anti-Magic Trail",
+   "devName": "[VIRTUAL]1 x Anti-Magic for -1 MtxCurrency",
+   "itemNames": [
+    "Anti-Magic"
+   ],
+   "finalPrice": 300,
+   "regularPrice": 300,
+   "outDate": "2026-12-03T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/de1ad598039757d1/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "ID_DriftTrail_LuckyOnyx01",
+     "name": "Anti-Magic",
+     "type": "car"
+    }
+   ],
+   "namedBundle": true
+  },
+  {
    "offerId": "v2:/0f86e2111464cc4f2b77bacc14bc03b417173fb1929f3ad065270f0793af132c",
    "section": "Jam Tracks",
    "name": "Cradles - Sub Urban",
@@ -4432,56 +4778,6 @@
      "id": "sid_placeholder_266",
      "name": "Unsainted",
      "type": "track"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
-   "offerId": "v2:/eccfc323e16eb83a2b8624f6cb300d27810692ba29cfb24bff44eaeb7a239af2",
-   "section": "WWE",
-   "name": "Cody's Cutlass",
-   "devName": "[VIRTUAL]1 x Cody's Cutlass for 800 MtxCurrency",
-   "itemNames": [
-    "Cody's Cutlass"
-   ],
-   "finalPrice": 800,
-   "regularPrice": 800,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/7f2c4d10cc1dae6c/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Pickaxe_ButtonCase",
-     "name": "Cody's Cutlass",
-     "type": "pickaxe"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
-   "offerId": "v2:/ca00a9bb1ac1f8f86ec806431f236a978d9fface47f59d2c31f91624b7ed8537",
-   "section": "Winter Legends",
-   "name": "Snowdancer",
-   "devName": "[VIRTUAL]1 x Snowdancer, 1 x Flurry Flutters for -1 MtxCurrency",
-   "itemNames": [
-    "Snowdancer",
-    "Flurry Flutters"
-   ],
-   "finalPrice": 1200,
-   "regularPrice": 1200,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d2e35ea803964a95/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Character_Ballerina",
-     "name": "Snowdancer",
-     "type": "outfit"
-    },
-    {
-     "id": "Backpack_Ballerina",
-     "name": "Flurry Flutters",
-     "type": "backpack"
     }
    ],
    "namedBundle": false
@@ -4531,80 +4827,6 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/1ee8d422e6eaa047fa2ae6c59a8740a5a5c18f57c3c67d6bedc11105f7032f74",
-   "section": "Endo",
-   "name": "Endo",
-   "devName": "[VIRTUAL]1 x Stripes, 1 x Endo, 1 x Endo, 1 x Endo, 1 x Endo, 1 x Endo, 1 x Endo, 1 x Endo, 1 x Endo, 1 x Endo, 1 x Endo, 1 x Endo, 1 x Endo, 1 x Endo, 1 x Endo, 1 x Circuit Pro, 1 x Cupcake, 1 x Cyrus, 1 x Dyno, 1 x Wings for -1 MtxCurrency",
-   "itemNames": [
-    "Stripes",
-    "Circuit Pro",
-    "Cupcake",
-    "Cyrus",
-    "Dyno",
-    "Wings"
-   ],
-   "finalPrice": 1500,
-   "regularPrice": 1500,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/889d909dd28f82e3/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "CarSkin_EndoStripes",
-     "name": "Stripes",
-     "type": "car"
-    },
-    {
-     "id": "CarSkin_EndoLivery",
-     "name": "Circuit Pro",
-     "type": "car"
-    },
-    {
-     "id": "CarSkin_EndoCupcake",
-     "name": "Cupcake",
-     "type": "car"
-    },
-    {
-     "id": "CarSkin_EndoGraphic",
-     "name": "Cyrus",
-     "type": "car"
-    },
-    {
-     "id": "CarSkin_EndoSkinOne",
-     "name": "Dyno",
-     "type": "car"
-    },
-    {
-     "id": "CarSkin_EndoWings",
-     "name": "Wings",
-     "type": "car"
-    }
-   ],
-   "namedBundle": true
-  },
-  {
-   "offerId": "v2:/dbbfeb2024e8071dc0c296ad28ff87fb6e15a2428c07a55f4d010af4e2a7279e",
-   "section": "Jam Tracks",
-   "name": "Rocket Man - Elton John",
-   "devName": "[VIRTUAL]1 x TBD (SID_Placeholder_650) for 500 MtxCurrency",
-   "itemNames": [
-    "Rocket Man - Elton John"
-   ],
-   "finalPrice": 500,
-   "regularPrice": 500,
-   "outDate": "2026-12-31T23:59:59.999Z",
-   "imageUrl": "https://cdn.fortnite-api.com/tracks/7848337dad20d097.jpg",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "sid_placeholder_650",
-     "name": "Rocket Man",
-     "type": "track"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
    "offerId": "v2:/4b7d9d4b0b9aab249b714b495651f1d42201fd9077b1933a168d5a94a4c03256",
    "section": "Chapter 7 Highlights",
    "name": "Knight Fall",
@@ -4639,6 +4861,28 @@
    "namedBundle": false
   },
   {
+   "offerId": "v2:/dbbfeb2024e8071dc0c296ad28ff87fb6e15a2428c07a55f4d010af4e2a7279e",
+   "section": "Jam Tracks",
+   "name": "Rocket Man - Elton John",
+   "devName": "[VIRTUAL]1 x TBD (SID_Placeholder_650) for 500 MtxCurrency",
+   "itemNames": [
+    "Rocket Man - Elton John"
+   ],
+   "finalPrice": 500,
+   "regularPrice": 500,
+   "outDate": "2026-12-31T23:59:59.999Z",
+   "imageUrl": "https://cdn.fortnite-api.com/tracks/7848337dad20d097.jpg",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "sid_placeholder_650",
+     "name": "Rocket Man",
+     "type": "track"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
    "offerId": "v2:/7686a034a3b3e8f2781fc53260692e1ae770b0285f14ce2090185e88b26d1cc7",
    "section": "Puss In Boots ",
    "name": "Puss in Slippers",
@@ -4656,28 +4900,6 @@
      "id": "Shoes_MarlinYeast",
      "name": "Puss in Slippers",
      "type": "shoe"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
-   "offerId": "v2:/d78d1d06e70590e9cb3692c4115bcbcfeef56e0d81578bf7a382b35123ef909f",
-   "section": "Ninja",
-   "name": "Ninja Style",
-   "devName": "[VIRTUAL]1 x Ninja Style for 300 MtxCurrency",
-   "itemNames": [
-    "Ninja Style"
-   ],
-   "finalPrice": 300,
-   "regularPrice": 300,
-   "outDate": "2026-12-03T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/c0bafb4990339078/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "EID_TourBus",
-     "name": "Ninja Style",
-     "type": "emote"
     }
    ],
    "namedBundle": false
@@ -4705,6 +4927,28 @@
    "namedBundle": false
   },
   {
+   "offerId": "v2:/d78d1d06e70590e9cb3692c4115bcbcfeef56e0d81578bf7a382b35123ef909f",
+   "section": "Ninja",
+   "name": "Ninja Style",
+   "devName": "[VIRTUAL]1 x Ninja Style for 300 MtxCurrency",
+   "itemNames": [
+    "Ninja Style"
+   ],
+   "finalPrice": 300,
+   "regularPrice": 300,
+   "outDate": "2026-12-03T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/c0bafb4990339078/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "EID_TourBus",
+     "name": "Ninja Style",
+     "type": "emote"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
    "offerId": "v2:/7e724e53134ca21eb2fb8870c7bf8a024264de832f9bc32dd30be81e0fb1a085",
    "section": "Jam Tracks",
    "name": "Taxes - Geese",
@@ -4722,6 +4966,28 @@
      "id": "sid_placeholder_787",
      "name": "Taxes",
      "type": "track"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/62b9c7f4d3965d214a722c3eb4fa1921c89d8e7155feb9a237cfba9375ac2bca",
+   "section": "alc.0",
+   "name": "Cryo Chamber",
+   "devName": "[VIRTUAL]1 x Cryo Chamber for 300 MtxCurrency",
+   "itemNames": [
+    "Cryo Chamber"
+   ],
+   "finalPrice": 300,
+   "regularPrice": 300,
+   "outDate": "2026-12-04T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/bid_449_mriceguy/featured.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "BID_449_MrIceGuy",
+     "name": "Cryo Chamber",
+     "type": "backpack"
     }
    ],
    "namedBundle": false
@@ -4883,28 +5149,6 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/5ed94352fc9359c6ffecac3ccbcd4b0974711311257a26925b329aa904a6a7f3",
-   "section": "Puss In Boots ",
-   "name": "Death's Sickles",
-   "devName": "[VIRTUAL]1 x Death's Sickles for 500 MtxCurrency",
-   "itemNames": [
-    "Death's Sickles"
-   ],
-   "finalPrice": 500,
-   "regularPrice": 500,
-   "outDate": "2026-12-03T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/94d3b1112cb538e2/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Pickaxe_ToteYurt",
-     "name": "Death's Sickles",
-     "type": "pickaxe"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
    "offerId": "v2:/fc91ef64bfd099a1c3954c78e4475d6ef03faae63619c7712ca46e8b95349420",
    "section": "Jam Tracks",
    "name": "Dream On - Aerosmith",
@@ -4922,6 +5166,28 @@
      "id": "sid_placeholder_587",
      "name": "Dream On",
      "type": "track"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/5ed94352fc9359c6ffecac3ccbcd4b0974711311257a26925b329aa904a6a7f3",
+   "section": "Puss In Boots ",
+   "name": "Death's Sickles",
+   "devName": "[VIRTUAL]1 x Death's Sickles for 500 MtxCurrency",
+   "itemNames": [
+    "Death's Sickles"
+   ],
+   "finalPrice": 500,
+   "regularPrice": 500,
+   "outDate": "2026-12-03T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/94d3b1112cb538e2/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Pickaxe_ToteYurt",
+     "name": "Death's Sickles",
+     "type": "pickaxe"
     }
    ],
    "namedBundle": false
@@ -4993,28 +5259,6 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/8029ad6094b775cf63456b3384feccb51110c8c4f782330f9f719b5d718c6e77",
-   "section": "The Sidekick Squad",
-   "name": "Teacup Chi-Pup",
-   "devName": "[VIRTUAL]1 x Teacup Chi-Pup for 1200 MtxCurrency",
-   "itemNames": [
-    "Teacup Chi-Pup"
-   ],
-   "finalPrice": 1200,
-   "regularPrice": 1200,
-   "outDate": "2026-12-07T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/2fba023ce8b7ddb9/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Companion_TeaPup",
-     "name": "Teacup Chi-Pup",
-     "type": "sidekick"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
    "offerId": "v2:/b2e01c6cca5253b6972fa295c58296d53d93bc9d9c0c214d292bc0d756ff4bd1",
    "section": "Jam Tracks",
    "name": "SexyBack - Justin Timberlake ft. Timbaland",
@@ -5037,6 +5281,28 @@
    "namedBundle": false
   },
   {
+   "offerId": "v2:/8029ad6094b775cf63456b3384feccb51110c8c4f782330f9f719b5d718c6e77",
+   "section": "The Sidekick Squad",
+   "name": "Teacup Chi-Pup",
+   "devName": "[VIRTUAL]1 x Teacup Chi-Pup for 1200 MtxCurrency",
+   "itemNames": [
+    "Teacup Chi-Pup"
+   ],
+   "finalPrice": 1200,
+   "regularPrice": 1200,
+   "outDate": "2026-12-07T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/2fba023ce8b7ddb9/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Companion_TeaPup",
+     "name": "Teacup Chi-Pup",
+     "type": "sidekick"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
    "offerId": "v2:/ab6bc85111219bf8b4afc3ad344342e759c5ef8312c6a065cfd98a08f36eb9de",
    "section": "Get Your Kicks",
    "name": "Nike Mercurial Superfly 10 Elite 'Mad Voltage'",
@@ -5054,28 +5320,6 @@
      "id": "Shoes_StrandModeGuava",
      "name": "Nike Mercurial Superfly 10 Elite 'Mad Voltage'",
      "type": "shoe"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
-   "offerId": "v2:/0872e4707311e468802c78098fbdc51b5fe0231278e6a65bc10b66104f3f538f",
-   "section": "Daft Punk",
-   "name": "Get Lucky - Daft Punk ft. Pharrell Williams and Nile Rodgers",
-   "devName": "[VIRTUAL]1 x TBD (SID_Placeholder_665) for 500 MtxCurrency",
-   "itemNames": [
-    "Get Lucky - Daft Punk ft. Pharrell Williams and Nile Rodgers"
-   ],
-   "finalPrice": 500,
-   "regularPrice": 500,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://cdn.fortnite-api.com/tracks/b20aba41b71ef0ec.jpg",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "sid_placeholder_665",
-     "name": "Get Lucky",
-     "type": "track"
     }
    ],
    "namedBundle": false
@@ -5273,44 +5517,26 @@
    "namedBundle": true
   },
   {
-   "offerId": "v2:/b1757e6cd036b44055cb437ee17825d68d01f89b667471e3816af615d257c08c",
-   "section": "Winter Legends",
-   "name": "Fae Ballet Bundle",
-   "devName": "[VIRTUAL]1 x Snowdancer, 1 x Flurry Flutters, 1 x Silver Sleet, 1 x Balletic for -1 MtxCurrency",
+   "offerId": "v2:/d0ebbbb8c6eb0ddd9393379ce103bcdeb8ae773af3796b0b3061d9e96afdc068",
+   "section": "Jam Tracks",
+   "name": "Numb - Linkin Park",
+   "devName": "[VIRTUAL]1 x Numb for 500 MtxCurrency",
    "itemNames": [
-    "Snowdancer",
-    "Flurry Flutters",
-    "Silver Sleet",
-    "Balletic"
+    "Numb - Linkin Park"
    ],
-   "finalPrice": 1700,
-   "regularPrice": 2500,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/949d23ec69fbf2f4/renderimage_0.png",
+   "finalPrice": 500,
+   "regularPrice": 500,
+   "outDate": "2026-12-03T23:59:59.999Z",
+   "imageUrl": "https://cdn.fortnite-api.com/tracks/5a6b447f41afebda.jpg",
    "currency": "MtxCurrency",
    "items": [
     {
-     "id": "Character_Ballerina",
-     "name": "Snowdancer",
-     "type": "outfit"
-    },
-    {
-     "id": "Backpack_Ballerina",
-     "name": "Flurry Flutters",
-     "type": "backpack"
-    },
-    {
-     "id": "Pickaxe_Ballerina",
-     "name": "Silver Sleet",
-     "type": "pickaxe"
-    },
-    {
-     "id": "EID_BalletJumps",
-     "name": "Balletic",
-     "type": "emote"
+     "id": "sid_placeholder_18",
+     "name": "Numb",
+     "type": "track"
     }
    ],
-   "namedBundle": true
+   "namedBundle": false
   },
   {
    "offerId": "v2:/08eac204f8b877f5bf5990e64d69df663ef64f7db9aeea30a2ffa7a31bfb73da",
@@ -5330,28 +5556,6 @@
      "id": "Companion_HoneySting",
      "name": "Beebo",
      "type": "sidekick"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
-   "offerId": "v2:/d0ebbbb8c6eb0ddd9393379ce103bcdeb8ae773af3796b0b3061d9e96afdc068",
-   "section": "Jam Tracks",
-   "name": "Numb - Linkin Park",
-   "devName": "[VIRTUAL]1 x Numb for 500 MtxCurrency",
-   "itemNames": [
-    "Numb - Linkin Park"
-   ],
-   "finalPrice": 500,
-   "regularPrice": 500,
-   "outDate": "2026-12-03T23:59:59.999Z",
-   "imageUrl": "https://cdn.fortnite-api.com/tracks/5a6b447f41afebda.jpg",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "sid_placeholder_18",
-     "name": "Numb",
-     "type": "track"
     }
    ],
    "namedBundle": false
@@ -5451,6 +5655,28 @@
    "namedBundle": false
   },
   {
+   "offerId": "v2:/6b626ad23561d0d35649ae6f2a4876d952156ad228bf5fb6c0ee41be8f7cb07d",
+   "section": "Main Character Energy ",
+   "name": "Diverge",
+   "devName": "[VIRTUAL]1 x Diverge for 800 MtxCurrency",
+   "itemNames": [
+    "Diverge"
+   ],
+   "finalPrice": 800,
+   "regularPrice": 800,
+   "outDate": "2026-12-02T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/cd719fed85e65b10/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Glider_ID_111_MilitaryFashion",
+     "name": "Diverge",
+     "type": "glider"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
    "offerId": "v2:/898794529f21e186d754678b154a8a91b534caf7c80af82669e3f5e3c68ff111",
    "section": "Jam Tracks",
    "name": "Just Pretend - Bad Omens",
@@ -5468,28 +5694,6 @@
      "id": "sid_placeholder_744",
      "name": "Just Pretend",
      "type": "track"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
-   "offerId": "v2:/0a0fb605d9330ad6458d05396e302754a8b46edd08c923bb3e87bec18c921456",
-   "section": "Daft Punk",
-   "name": "GM08",
-   "devName": "[VIRTUAL]1 x GM08 for 1500 MtxCurrency",
-   "itemNames": [
-    "GM08"
-   ],
-   "finalPrice": 1500,
-   "regularPrice": 1500,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/645ddb17e8743348/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Character_StrideMiceDeep",
-     "name": "GM08",
-     "type": "outfit"
     }
    ],
    "namedBundle": false
@@ -5571,6 +5775,64 @@
     }
    ],
    "namedBundle": false
+  },
+  {
+   "offerId": "v2:/e1f8f2cb806cb44c55cfdb4d3d053af499913571e52e23498316078b02ae093f",
+   "section": "Messi",
+   "name": "Messi Bundle",
+   "devName": "[VIRTUAL]1 x Lionel Messi, 1 x Streetwear Spark Messi, 1 x Fancy Futbol, 1 x GOATed Glaive, 1 x #1 Fan Llama, 1 x Number 10, 1 x Portable Playmaker for -1 MtxCurrency",
+   "itemNames": [
+    "Lionel Messi",
+    "Streetwear Spark Messi",
+    "Fancy Futbol",
+    "GOATed Glaive",
+    "#1 Fan Llama",
+    "Number 10",
+    "Portable Playmaker"
+   ],
+   "finalPrice": 2800,
+   "regularPrice": 5300,
+   "outDate": "2026-12-05T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/b396d9603b839d3f/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Character_FeatherMudLounge",
+     "name": "Lionel Messi",
+     "type": "outfit"
+    },
+    {
+     "id": "Character_FeatherMudGlance",
+     "name": "Streetwear Spark Messi",
+     "type": "outfit"
+    },
+    {
+     "id": "Pickaxe_FeatherMudLounge",
+     "name": "Fancy Futbol",
+     "type": "pickaxe"
+    },
+    {
+     "id": "Pickaxe_FeatherMudGlance",
+     "name": "GOATed Glaive",
+     "type": "pickaxe"
+    },
+    {
+     "id": "EID_FeatherMud",
+     "name": "#1 Fan Llama",
+     "type": "emote"
+    },
+    {
+     "id": "Backpack_FeatherMudLounge",
+     "name": "Number 10",
+     "type": "backpack"
+    },
+    {
+     "id": "Backpack_FeatherMudGlance",
+     "name": "Portable Playmaker",
+     "type": "backpack"
+    }
+   ],
+   "namedBundle": true
   },
   {
    "offerId": "v2:/bdd380e835d53168f061e6d4147429b4e3eef623ed6d700b2658c68821ce91fb",
@@ -5656,28 +5918,6 @@
      "id": "sid_placeholder_858",
      "name": "Cry For Me (Wa Wa Wa)",
      "type": "track"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
-   "offerId": "v2:/8fb985b3244a94e8b0cf79e8bade91f25f23a580e1350dca4b881339d334faec",
-   "section": "Daft Punk",
-   "name": "Get Lucky",
-   "devName": "[VIRTUAL]1 x Get Lucky for 500 MtxCurrency",
-   "itemNames": [
-    "Get Lucky"
-   ],
-   "finalPrice": 500,
-   "regularPrice": 500,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ff20e1b02534920e/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "EID_StrideMiceDeep",
-     "name": "Get Lucky",
-     "type": "emote"
     }
    ],
    "namedBundle": false
@@ -6239,38 +6479,26 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/8bdce4fdcc390b54ef3f3c5105f53c0c5d9143e4eefe714744b8edc51b133adf",
-   "section": "WWE",
-   "name": "Liv Morgan Bundle",
-   "devName": "[VIRTUAL]1 x Liv Morgan, 1 x Liv's Eye, 1 x Watch Me Staff for -1 MtxCurrency",
+   "offerId": "v2:/6a21e959f24d6345ed094b722d3ffe18e331ebc45ea94b0408f3ca2c58244181",
+   "section": "PAC-MAN",
+   "name": "PAC-MAN's Gloves",
+   "devName": "[VIRTUAL]1 x PAC-MAN's Gloves for 800 MtxCurrency",
    "itemNames": [
-    "Liv Morgan",
-    "Liv's Eye",
-    "Watch Me Staff"
+    "PAC-MAN's Gloves"
    ],
-   "finalPrice": 1800,
-   "regularPrice": 2300,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/9ae5e2687fd9634e/renderimage_0.png",
+   "finalPrice": 800,
+   "regularPrice": 800,
+   "outDate": "2026-12-06T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/8bec436d065482ab/renderimage_0.png",
    "currency": "MtxCurrency",
    "items": [
     {
-     "id": "Character_ToothGreek",
-     "name": "Liv Morgan",
-     "type": "outfit"
-    },
-    {
-     "id": "Backpack_ToothGreek",
-     "name": "Liv's Eye",
-     "type": "backpack"
-    },
-    {
-     "id": "Pickaxe_ToothGreek",
-     "name": "Watch Me Staff",
+     "id": "Pickaxe_AvenuePole",
+     "name": "PAC-MAN's Gloves",
      "type": "pickaxe"
     }
    ],
-   "namedBundle": true
+   "namedBundle": false
   },
   {
    "offerId": "v2:/cd96c7736e81214ac40f1e7faef5d5b4b754be7061d56b064ec261249992d20c",
@@ -6396,6 +6624,28 @@
      "id": "Wrap_VeiledSeer",
      "name": "Fated Arcana",
      "type": "wrap"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/055caef73908759fd4f71b72c03d5744366a1f2b6727b5b79f22e6c3eadbf577",
+   "section": "Messi",
+   "name": "Fancy Futbol",
+   "devName": "[VIRTUAL]1 x Fancy Futbol for 800 MtxCurrency",
+   "itemNames": [
+    "Fancy Futbol"
+   ],
+   "finalPrice": 800,
+   "regularPrice": 800,
+   "outDate": "2026-12-05T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f0e0edea5029cfcb/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Pickaxe_FeatherMudLounge",
+     "name": "Fancy Futbol",
+     "type": "pickaxe"
     }
    ],
    "namedBundle": false
@@ -6611,28 +6861,6 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/3e52998eae0e4650e1c285a51da9a05c1f2054dc89664bc957a53c4436040239",
-   "section": "Daft Punk",
-   "name": "Silver Battery",
-   "devName": "[VIRTUAL]1 x Silver Battery for 300 MtxCurrency",
-   "itemNames": [
-    "Silver Battery"
-   ],
-   "finalPrice": 300,
-   "regularPrice": 300,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5d7f991d82698161/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Backpack_StrideMiceGiant",
-     "name": "Silver Battery",
-     "type": "backpack"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
    "offerId": "v2:/dfa02af4a8833ba090e43096d5d91a27fb2a099b74f4ebbba9f6b8bcfe9c1377",
    "section": "Get Your Kicks",
    "name": "Air Jordan 4 Retro 'Iced Carmine'",
@@ -6650,6 +6878,50 @@
      "id": "Shoes_JuiceMediumNap",
      "name": "Air Jordan 4 Retro 'Iced Carmine'",
      "type": "shoe"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/0cabca8e28d102579c6cc5369a9b5fadfacdbc2dcc5f117461b89cfd37626b97",
+   "section": "alc.0",
+   "name": "Merry Mountaineer",
+   "devName": "[VIRTUAL]1 x Merry Mountaineer for 200 MtxCurrency",
+   "itemNames": [
+    "Merry Mountaineer"
+   ],
+   "finalPrice": 200,
+   "regularPrice": 200,
+   "outDate": "2026-12-04T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/bid_674_snowboardermale/featured.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "BID_674_SnowboarderMale",
+     "name": "Merry Mountaineer",
+     "type": "backpack"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/7c25dc4654c0934d58f016b9af127363eede89f1d8e0de22bf7418c87b9394cd",
+   "section": "Jam Tracks",
+   "name": "Industry Baby - Lil Nas X ft. Jack Harlow",
+   "devName": "[VIRTUAL]1 x Industry Baby for 500 MtxCurrency",
+   "itemNames": [
+    "Industry Baby - Lil Nas X ft. Jack Harlow"
+   ],
+   "finalPrice": 500,
+   "regularPrice": 500,
+   "outDate": "2026-12-31T23:59:59.999Z",
+   "imageUrl": "https://cdn.fortnite-api.com/tracks/3678021d7024f882.jpg",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "sid_placeholder_09",
+     "name": "Industry Baby",
+     "type": "track"
     }
    ],
    "namedBundle": false
@@ -6683,23 +6955,23 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/7c25dc4654c0934d58f016b9af127363eede89f1d8e0de22bf7418c87b9394cd",
-   "section": "Jam Tracks",
-   "name": "Industry Baby - Lil Nas X ft. Jack Harlow",
-   "devName": "[VIRTUAL]1 x Industry Baby for 500 MtxCurrency",
+   "offerId": "v2:/deee94cbcfd3599bb9cd070b4dc0979c8554ad6e870cb498503e75db4d25fc97",
+   "section": "Black Clover ",
+   "name": "Yuno's Grimoire",
+   "devName": "[VIRTUAL]1 x Yuno's Grimoire for 300 MtxCurrency",
    "itemNames": [
-    "Industry Baby - Lil Nas X ft. Jack Harlow"
+    "Yuno's Grimoire"
    ],
-   "finalPrice": 500,
-   "regularPrice": 500,
-   "outDate": "2026-12-31T23:59:59.999Z",
-   "imageUrl": "https://cdn.fortnite-api.com/tracks/3678021d7024f882.jpg",
+   "finalPrice": 300,
+   "regularPrice": 300,
+   "outDate": "2026-12-03T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/8e64f64f002f8701/renderimage_0.png",
    "currency": "MtxCurrency",
    "items": [
     {
-     "id": "sid_placeholder_09",
-     "name": "Industry Baby",
-     "type": "track"
+     "id": "Backpack_SwornSnout",
+     "name": "Yuno's Grimoire",
+     "type": "backpack"
     }
    ],
    "namedBundle": false
@@ -6727,50 +6999,6 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/deee94cbcfd3599bb9cd070b4dc0979c8554ad6e870cb498503e75db4d25fc97",
-   "section": "Black Clover ",
-   "name": "Yuno's Grimoire",
-   "devName": "[VIRTUAL]1 x Yuno's Grimoire for 300 MtxCurrency",
-   "itemNames": [
-    "Yuno's Grimoire"
-   ],
-   "finalPrice": 300,
-   "regularPrice": 300,
-   "outDate": "2026-12-03T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/8e64f64f002f8701/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Backpack_SwornSnout",
-     "name": "Yuno's Grimoire",
-     "type": "backpack"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
-   "offerId": "v2:/d1e8cb5a2c7a669f81a0af684b199c15c8f8de17952eafa081200bd96d8addaf",
-   "section": "Daft Punk",
-   "name": "TB3",
-   "devName": "[VIRTUAL]1 x TB3 for 1500 MtxCurrency",
-   "itemNames": [
-    "TB3"
-   ],
-   "finalPrice": 1500,
-   "regularPrice": 1500,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/c9e10c727b30e6c9/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Character_StrideMiceGiant",
-     "name": "TB3",
-     "type": "outfit"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
    "offerId": "v2:/db625bf68a112826e23c535c913b082ef4dcdeee922820cafe3b9c1a5de7a6ea",
    "section": "Jam Tracks",
    "name": "EVIL J0RDAN - Playboi Carti",
@@ -6787,28 +7015,6 @@
     {
      "id": "sid_placeholder_706",
      "name": "EVIL J0RDAN",
-     "type": "track"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
-   "offerId": "v2:/c33d716f8169dd3716449aeccf60302418fd48e3603820edeb50070a0ec85327",
-   "section": "Jam Tracks",
-   "name": "All Eyez On Me - 2Pac ft. Big Syke",
-   "devName": "[VIRTUAL]1 x All Eyez On Me for 500 MtxCurrency",
-   "itemNames": [
-    "All Eyez On Me - 2Pac ft. Big Syke"
-   ],
-   "finalPrice": 500,
-   "regularPrice": 500,
-   "outDate": "2026-12-31T23:59:59.999Z",
-   "imageUrl": "https://cdn.fortnite-api.com/tracks/47768b546bc25500.jpg",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "sid_placeholder_419",
-     "name": "All Eyez On Me",
      "type": "track"
     }
    ],
@@ -6873,6 +7079,50 @@
    "namedBundle": true
   },
   {
+   "offerId": "v2:/c33d716f8169dd3716449aeccf60302418fd48e3603820edeb50070a0ec85327",
+   "section": "Jam Tracks",
+   "name": "All Eyez On Me - 2Pac ft. Big Syke",
+   "devName": "[VIRTUAL]1 x All Eyez On Me for 500 MtxCurrency",
+   "itemNames": [
+    "All Eyez On Me - 2Pac ft. Big Syke"
+   ],
+   "finalPrice": 500,
+   "regularPrice": 500,
+   "outDate": "2026-12-31T23:59:59.999Z",
+   "imageUrl": "https://cdn.fortnite-api.com/tracks/47768b546bc25500.jpg",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "sid_placeholder_419",
+     "name": "All Eyez On Me",
+     "type": "track"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/f32ef981ee1d1f11ba24fa429439505fc7f23564c7ee9297ca0e7729f55f7269",
+   "section": "Main Character Energy ",
+   "name": "Screamo Scythe",
+   "devName": "[VIRTUAL]1 x Screamo Scythe for 800 MtxCurrency",
+   "itemNames": [
+    "Screamo Scythe"
+   ],
+   "finalPrice": 800,
+   "regularPrice": 800,
+   "outDate": "2026-12-03T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/54ecd30f4323abe3/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Pickaxe_HumanBeing",
+     "name": "Screamo Scythe",
+     "type": "pickaxe"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
    "offerId": "v2:/aea34867a7b388edbc8dcddc0c6118fa5cea810a4cd0dea332c681d271183d15",
    "section": "One Piece ",
    "name": "Tony Tony Chopper",
@@ -6917,6 +7167,28 @@
    "namedBundle": false
   },
   {
+   "offerId": "v2:/b6aa25e49292aa4d5877aae99b557242100a201c95cb8b673aa8f8d9d4ab35bc",
+   "section": "Jam Tracks",
+   "name": "El Sonidito - Hechizeros Band",
+   "devName": "[VIRTUAL]1 x TBD (SID_Placeholder_879) for 500 MtxCurrency",
+   "itemNames": [
+    "El Sonidito - Hechizeros Band"
+   ],
+   "finalPrice": 500,
+   "regularPrice": 500,
+   "outDate": "2026-12-03T23:59:59.999Z",
+   "imageUrl": "https://cdn.fortnite-api.com/tracks/3a55dd21fd1d7a0f.jpg",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "sid_placeholder_879",
+     "name": "El Sonidito",
+     "type": "track"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
    "offerId": "v2:/94bc1a544a3b797700d9fb260ac539ab59e4f066fc43e687bb65be9e7f2d3d0b",
    "section": "Overwatch",
    "name": "Widowmaker's Fang",
@@ -6940,28 +7212,6 @@
      "id": "Backpack_ShoneStays",
      "name": "Widow's Kiss",
      "type": "backpack"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
-   "offerId": "v2:/b6aa25e49292aa4d5877aae99b557242100a201c95cb8b673aa8f8d9d4ab35bc",
-   "section": "Jam Tracks",
-   "name": "El Sonidito - Hechizeros Band",
-   "devName": "[VIRTUAL]1 x TBD (SID_Placeholder_879) for 500 MtxCurrency",
-   "itemNames": [
-    "El Sonidito - Hechizeros Band"
-   ],
-   "finalPrice": 500,
-   "regularPrice": 500,
-   "outDate": "2026-12-03T23:59:59.999Z",
-   "imageUrl": "https://cdn.fortnite-api.com/tracks/3a55dd21fd1d7a0f.jpg",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "sid_placeholder_879",
-     "name": "El Sonidito",
-     "type": "track"
     }
    ],
    "namedBundle": false
@@ -7077,6 +7327,34 @@
    "namedBundle": false
   },
   {
+   "offerId": "v2:/5ab50e4c829acf89029e71b6e6c9f4b74ce210129aec75f05123be6d83a10255",
+   "section": "Olivia Rodrigo",
+   "name": "Lover Girl Olivia Rodrigo",
+   "devName": "[VIRTUAL]1 x Lover Girl Olivia Rodrigo, 1 x Olivia's Butterfly Wings for -1 MtxCurrency",
+   "itemNames": [
+    "Lover Girl Olivia Rodrigo",
+    "Olivia's Butterfly Wings"
+   ],
+   "finalPrice": 1500,
+   "regularPrice": 1500,
+   "outDate": "2026-12-06T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/35ca5dc88f9fa16d/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Character_PearlTaffyVista",
+     "name": "Lover Girl Olivia Rodrigo",
+     "type": "outfit"
+    },
+    {
+     "id": "Backpack_PearlTaffyVista",
+     "name": "Olivia's Butterfly Wings",
+     "type": "backpack"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
    "offerId": "v2:/08c8b77fb6690dfcd4921327b4264fdbbb1cf306ca6f6b227d3529c1a3ab8c26",
    "section": "Jam Tracks",
    "name": "Just Dance - Lady Gaga ft. Colby O'Donis",
@@ -7165,28 +7443,6 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/49ab7201b6991a4d7ed3887f2c009f5f74428bf4e84155a56d6298fc60476e9f",
-   "section": "WWE",
-   "name": "Urn'd Respect",
-   "devName": "[VIRTUAL]1 x Urn'd Respect for 300 MtxCurrency",
-   "itemNames": [
-    "Urn'd Respect"
-   ],
-   "finalPrice": 300,
-   "regularPrice": 300,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/a0f83bddd3ae3b01/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "EID_CombCrater",
-     "name": "Urn'd Respect",
-     "type": "emote"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
    "offerId": "v2:/26f08b744f58ef13c0939c11f467de60498f568986a42b59eb7fcc02b8f17e34",
    "section": "Lil Uzi Vert ",
    "name": "Pink Star Lil Uzi Vert",
@@ -7210,28 +7466,6 @@
      "id": "Backpack_RookGeckoRye",
      "name": "Lil Uzi Star",
      "type": "backpack"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
-   "offerId": "v2:/b1071e5b04754bc983c3ed1ebcf04fe9680d9917c0139ee8211fc1e5e7a5fb36",
-   "section": "Main Character Energy ",
-   "name": "Ella Slurp",
-   "devName": "[VIRTUAL]1 x Ella Slurp for 800 MtxCurrency",
-   "itemNames": [
-    "Ella Slurp"
-   ],
-   "finalPrice": 800,
-   "regularPrice": 800,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/bfa29662de602bf4/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Character_StrikinglyBright",
-     "name": "Ella Slurp",
-     "type": "outfit"
     }
    ],
    "namedBundle": false
@@ -7387,6 +7621,28 @@
    "namedBundle": false
   },
   {
+   "offerId": "v2:/9ce0dc0695947430918333a0eb4378ea0d78c04dd284b2aa14fff264bd94b573",
+   "section": "Chapter 7 Highlights",
+   "name": "Ivory Chessboard",
+   "devName": "[VIRTUAL]1 x Ivory Chessboard for 500 MtxCurrency",
+   "itemNames": [
+    "Ivory Chessboard"
+   ],
+   "finalPrice": 500,
+   "regularPrice": 500,
+   "outDate": "2026-12-02T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/b4dd7d931b096fb6/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Wrap_CreamDecoy",
+     "name": "Ivory Chessboard",
+     "type": "wrap"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
    "offerId": "v2:/abccc285ade9ab1037453b49ec5bd59ccc00c5c7c6dd90daf56763ce285509ba",
    "section": "Jam Tracks",
    "name": "Walk Em Down - NLE Choppa ft. Roddy Ricch",
@@ -7409,23 +7665,29 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/9ce0dc0695947430918333a0eb4378ea0d78c04dd284b2aa14fff264bd94b573",
-   "section": "Chapter 7 Highlights",
-   "name": "Ivory Chessboard",
-   "devName": "[VIRTUAL]1 x Ivory Chessboard for 500 MtxCurrency",
+   "offerId": "v2:/9dca5e4ba4d7f6caccd222840972a75cf72a0e4629b6f3d428d5f7de9e441f0e",
+   "section": "Main Character Energy ",
+   "name": "Omen",
+   "devName": "[VIRTUAL]1 x Omen, 1 x Battle Shroud for -1 MtxCurrency",
    "itemNames": [
-    "Ivory Chessboard"
+    "Omen",
+    "Battle Shroud"
    ],
-   "finalPrice": 500,
-   "regularPrice": 500,
+   "finalPrice": 2000,
+   "regularPrice": 2000,
    "outDate": "2026-12-02T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/b4dd7d931b096fb6/renderimage_0.png",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/7aacc41de9735769/renderimage_0.png",
    "currency": "MtxCurrency",
    "items": [
     {
-     "id": "Wrap_CreamDecoy",
-     "name": "Ivory Chessboard",
-     "type": "wrap"
+     "id": "CID_141_Athena_Commando_M_DarkEagle",
+     "name": "Omen",
+     "type": "outfit"
+    },
+    {
+     "id": "BID_058_DarkEagle",
+     "name": "Battle Shroud",
+     "type": "backpack"
     }
    ],
    "namedBundle": false
@@ -7671,118 +7933,26 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/2706299b4b357c26b61ad3488906f6318c6ea1e29f54795906c4585f851b90ea",
-   "section": "Main Character Energy ",
-   "name": "Salty Glow",
-   "devName": "[VIRTUAL]1 x Salty Glow for 500 MtxCurrency",
+   "offerId": "v2:/894ccfcfa0230aa70a86210b480a1a9079fc56099bf27c8092e44c3d1cf463c6",
+   "section": "A$AP Rocky",
+   "name": "A$AP ROCKY X PUMA Suede 94 ‘Black/White’",
+   "devName": "[VIRTUAL]1 x A$AP ROCKY X PUMA Suede 94 ‘Black/White’ for 1000 MtxCurrency",
    "itemNames": [
-    "Salty Glow"
+    "A$AP ROCKY X PUMA Suede 94 ‘Black/White’"
    ],
-   "finalPrice": 500,
-   "regularPrice": 500,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/df0bd5d6e2077b12/renderimage_0.png",
+   "finalPrice": 1000,
+   "regularPrice": 1000,
+   "outDate": "2026-12-06T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/288672a44f912b6c/renderimage_0.png",
    "currency": "MtxCurrency",
    "items": [
     {
-     "id": "Wrap_262_Angler",
-     "name": "Salty Glow",
-     "type": "wrap"
+     "id": "Shoes_TonicMailNote",
+     "name": "A$AP ROCKY X PUMA Suede 94 ‘Black/White’",
+     "type": "shoe"
     }
    ],
    "namedBundle": false
-  },
-  {
-   "offerId": "v2:/1f80440386db19394614d4da756bbac6f9c92cd957f7deaeaf2223be780d4b9d",
-   "section": "Main Character Energy ",
-   "name": "Double Tap",
-   "devName": "[VIRTUAL]1 x Double Tap for 1200 MtxCurrency",
-   "itemNames": [
-    "Double Tap"
-   ],
-   "finalPrice": 1200,
-   "regularPrice": 1200,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/8f8f072d0d58805a/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Pickaxe_ID_316_BigChuggus",
-     "name": "Double Tap",
-     "type": "pickaxe"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
-   "offerId": "v2:/89e67d6967321fae9bff1f8c144b74067b2eae25b522e300e28eb550c0b0f31a",
-   "section": "WWE",
-   "name": "Undertaker & Cody Rhodes Bundle",
-   "devName": "[VIRTUAL]1 x Cody Rhodes, 1 x Undertaker, 1 x Cody's Cutlass, 1 x Taker's Shovel, 1 x Nightmare Mantle, 1 x The Urn, 1 x WOOOAAHH!, 1 x Urn'd Respect, 1 x American Nightmare for -1 MtxCurrency",
-   "itemNames": [
-    "Cody Rhodes",
-    "Undertaker",
-    "Cody's Cutlass",
-    "Taker's Shovel",
-    "Nightmare Mantle",
-    "The Urn",
-    "WOOOAAHH!",
-    "Urn'd Respect",
-    "American Nightmare"
-   ],
-   "finalPrice": 2800,
-   "regularPrice": 6300,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/3e280a5fd0c20467/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Character_ButtonCase",
-     "name": "Cody Rhodes",
-     "type": "outfit"
-    },
-    {
-     "id": "Character_CombCrater",
-     "name": "Undertaker",
-     "type": "outfit"
-    },
-    {
-     "id": "Pickaxe_ButtonCase",
-     "name": "Cody's Cutlass",
-     "type": "pickaxe"
-    },
-    {
-     "id": "Pickaxe_CombCrater",
-     "name": "Taker's Shovel",
-     "type": "pickaxe"
-    },
-    {
-     "id": "Backpack_ButtonCase",
-     "name": "Nightmare Mantle",
-     "type": "backpack"
-    },
-    {
-     "id": "Backpack_CombCrater",
-     "name": "The Urn",
-     "type": "backpack"
-    },
-    {
-     "id": "EID_ButtonCase",
-     "name": "WOOOAAHH!",
-     "type": "emote"
-    },
-    {
-     "id": "EID_CombCrater",
-     "name": "Urn'd Respect",
-     "type": "emote"
-    },
-    {
-     "id": "Wrap_ButtonCase",
-     "name": "American Nightmare",
-     "type": "wrap"
-    }
-   ],
-   "namedBundle": true
   },
   {
    "offerId": "v2:/18cfa0e0c0644cc122000eb1e77809938c264d0cf84f785a8e8d42d1296c4de8",
@@ -7835,23 +8005,23 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/894ccfcfa0230aa70a86210b480a1a9079fc56099bf27c8092e44c3d1cf463c6",
-   "section": "A$AP Rocky",
-   "name": "A$AP ROCKY X PUMA Suede 94 ‘Black/White’",
-   "devName": "[VIRTUAL]1 x A$AP ROCKY X PUMA Suede 94 ‘Black/White’ for 1000 MtxCurrency",
+   "offerId": "v2:/82a8bd27fdf2ccecf78ae95cafe39d39776493e10d4b27b76d714c3fd424b0de",
+   "section": "Chapter 7 Highlights",
+   "name": "Queen's Piece",
+   "devName": "[VIRTUAL]1 x Queen's Piece for 300 MtxCurrency",
    "itemNames": [
-    "A$AP ROCKY X PUMA Suede 94 ‘Black/White’"
+    "Queen's Piece"
    ],
-   "finalPrice": 1000,
-   "regularPrice": 1000,
-   "outDate": "2026-12-06T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/288672a44f912b6c/renderimage_0.png",
+   "finalPrice": 300,
+   "regularPrice": 300,
+   "outDate": "2026-12-02T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/36cd0f86fc174e72/renderimage_0.png",
    "currency": "MtxCurrency",
    "items": [
     {
-     "id": "Shoes_TonicMailNote",
-     "name": "A$AP ROCKY X PUMA Suede 94 ‘Black/White’",
-     "type": "shoe"
+     "id": "Backpack_CreamDecoy",
+     "name": "Queen's Piece",
+     "type": "backpack"
     }
    ],
    "namedBundle": false
@@ -7927,28 +8097,6 @@
    "namedBundle": true
   },
   {
-   "offerId": "v2:/82a8bd27fdf2ccecf78ae95cafe39d39776493e10d4b27b76d714c3fd424b0de",
-   "section": "Chapter 7 Highlights",
-   "name": "Queen's Piece",
-   "devName": "[VIRTUAL]1 x Queen's Piece for 300 MtxCurrency",
-   "itemNames": [
-    "Queen's Piece"
-   ],
-   "finalPrice": 300,
-   "regularPrice": 300,
-   "outDate": "2026-12-02T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/36cd0f86fc174e72/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Backpack_CreamDecoy",
-     "name": "Queen's Piece",
-     "type": "backpack"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
    "offerId": "v2:/a748febd6fe2b529360c26945fa2605b953b89aac80319fe40c4ca8ab5a8c138",
    "section": "Doki Doki Literature Club! ",
    "name": "Monika",
@@ -7958,7 +8106,7 @@
    ],
    "finalPrice": 1200,
    "regularPrice": 1200,
-   "outDate": "2026-12-04T23:59:59.999Z",
+   "outDate": "2026-12-09T23:59:59.999Z",
    "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/6155f112bdef1f2a/renderimage_0.png",
    "currency": "MtxCurrency",
    "items": [
@@ -8022,6 +8170,28 @@
      "id": "Backpack_InsightBawl",
      "name": "Sanji's Utensils",
      "type": "backpack"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/dc792b2acc8349bb2ea3883c2a5431023d9ec501a781673ca2536eea2874da8c",
+   "section": "Olivia Rodrigo",
+   "name": "deja vu - Olivia Rodrigo",
+   "devName": "[VIRTUAL]1 x TBD (SID_Placeholder_806) for 500 MtxCurrency",
+   "itemNames": [
+    "deja vu - Olivia Rodrigo"
+   ],
+   "finalPrice": 500,
+   "regularPrice": 500,
+   "outDate": "2026-12-06T23:59:59.999Z",
+   "imageUrl": "https://cdn.fortnite-api.com/tracks/ddf094dd778a3303.jpg",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "sid_placeholder_806",
+     "name": "deja vu",
+     "type": "track"
     }
    ],
    "namedBundle": false
@@ -8179,56 +8349,6 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/9ed77478b563984ae0493041f6225359b2d5617084a2e3b468e3c12389e94e08",
-   "section": "Main Character Energy ",
-   "name": "Big Chuggus",
-   "devName": "[VIRTUAL]1 x Big Chuggus, 1 x Juggus for -1 MtxCurrency",
-   "itemNames": [
-    "Big Chuggus",
-    "Juggus"
-   ],
-   "finalPrice": 1500,
-   "regularPrice": 1500,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/0b55c1ddaaf6cb26/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "CID_620_Athena_Commando_L_BigChuggus",
-     "name": "Big Chuggus",
-     "type": "outfit"
-    },
-    {
-     "id": "BID_416_BigChuggus",
-     "name": "Juggus",
-     "type": "backpack"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
-   "offerId": "v2:/f5b89afa192eebb273c2d3c46008e705935e0f9152be8ec2862f4de697f2aeea",
-   "section": "WWE",
-   "name": "The Urn",
-   "devName": "[VIRTUAL]1 x The Urn for 300 MtxCurrency",
-   "itemNames": [
-    "The Urn"
-   ],
-   "finalPrice": 300,
-   "regularPrice": 300,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/6e1ba29a361b5be9/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Backpack_CombCrater",
-     "name": "The Urn",
-     "type": "backpack"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
    "offerId": "v2:/d6c2f3bed9d261e88a5f52d73a38c47dbd5a75f3809fc22fa0ffa28f7438d0bf",
    "section": "Overwatch",
    "name": "Kiriko",
@@ -8285,28 +8405,6 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/0c1d94932b461c04951366b3ead999ed16a8d825c1389cdf2b262121393537a5",
-   "section": "Jam Tracks",
-   "name": "MONTERO (Call Me By Your Name) - Lil Nas X",
-   "devName": "[VIRTUAL]1 x MONTERO (Call Me By Your Name) for 500 MtxCurrency",
-   "itemNames": [
-    "MONTERO (Call Me By Your Name) - Lil Nas X"
-   ],
-   "finalPrice": 500,
-   "regularPrice": 500,
-   "outDate": "2026-12-31T23:59:59.999Z",
-   "imageUrl": "https://cdn.fortnite-api.com/tracks/adea29b0b3499fef.jpg",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "sid_placeholder_286",
-     "name": "MONTERO (Call Me By Your Name)",
-     "type": "track"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
    "offerId": "v2:/150826fa010de998ab6aac756b1ab918db51e08019c679b6bb1613a6c533f3ed",
    "section": "Chapter 7 Highlights",
    "name": "The Final Thorn",
@@ -8324,6 +8422,28 @@
      "id": "Pickaxe_ThornyPoint",
      "name": "The Final Thorn",
      "type": "pickaxe"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/0c1d94932b461c04951366b3ead999ed16a8d825c1389cdf2b262121393537a5",
+   "section": "Jam Tracks",
+   "name": "MONTERO (Call Me By Your Name) - Lil Nas X",
+   "devName": "[VIRTUAL]1 x MONTERO (Call Me By Your Name) for 500 MtxCurrency",
+   "itemNames": [
+    "MONTERO (Call Me By Your Name) - Lil Nas X"
+   ],
+   "finalPrice": 500,
+   "regularPrice": 500,
+   "outDate": "2026-12-31T23:59:59.999Z",
+   "imageUrl": "https://cdn.fortnite-api.com/tracks/adea29b0b3499fef.jpg",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "sid_placeholder_286",
+     "name": "MONTERO (Call Me By Your Name)",
+     "type": "track"
     }
    ],
    "namedBundle": false
@@ -8667,28 +8787,6 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/dcc65539e9937ed9d6ff5ea02a0a5dacf5aafe5f8844b1292b6c5f360967a07d",
-   "section": "The Sidekick Squad",
-   "name": "Bobomi",
-   "devName": "[VIRTUAL]1 x Bobomi for 1200 MtxCurrency",
-   "itemNames": [
-    "Bobomi"
-   ],
-   "finalPrice": 1200,
-   "regularPrice": 1200,
-   "outDate": "2026-12-07T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/7b609ffdc6a33a21/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Companion_TapiTime",
-     "name": "Bobomi",
-     "type": "sidekick"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
    "offerId": "v2:/95fc32b65727dca17b8ac6ae1eb5a3009ac3b5e61bb7f9af1382979a6095624d",
    "section": "Ironmouse",
    "name": "Ironmouse Worm",
@@ -8706,6 +8804,28 @@
      "id": "Backpack_FeelUnionMoo",
      "name": "Ironmouse Worm",
      "type": "backpack"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/dcc65539e9937ed9d6ff5ea02a0a5dacf5aafe5f8844b1292b6c5f360967a07d",
+   "section": "The Sidekick Squad",
+   "name": "Bobomi",
+   "devName": "[VIRTUAL]1 x Bobomi for 1200 MtxCurrency",
+   "itemNames": [
+    "Bobomi"
+   ],
+   "finalPrice": 1200,
+   "regularPrice": 1200,
+   "outDate": "2026-12-07T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/7b609ffdc6a33a21/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Companion_TapiTime",
+     "name": "Bobomi",
+     "type": "sidekick"
     }
    ],
    "namedBundle": false
@@ -8733,23 +8853,45 @@
    "namedBundle": true
   },
   {
-   "offerId": "v2:/49e697a7f52e6f7681fdeb1b0c920d9ef3e2c779382f27446c2c4a78d82f4c23",
-   "section": "WWE",
-   "name": "Undertaker",
-   "devName": "[VIRTUAL]1 x Undertaker for 1500 MtxCurrency",
+   "offerId": "v2:/27cca73e8ef93a192b8a0b1c568e1c274539909658843e6d2f5dd67fe5c4e09d",
+   "section": "Olivia Rodrigo",
+   "name": "Olivia's Butterfly Wings",
+   "devName": "[VIRTUAL]1 x Olivia's Butterfly Wings for 400 MtxCurrency",
    "itemNames": [
-    "Undertaker"
+    "Olivia's Butterfly Wings"
    ],
-   "finalPrice": 1500,
-   "regularPrice": 1500,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ace3b19d9eab93df/renderimage_0.png",
+   "finalPrice": 400,
+   "regularPrice": 400,
+   "outDate": "2026-12-06T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/15e80a3774d6074a/renderimage_0.png",
    "currency": "MtxCurrency",
    "items": [
     {
-     "id": "Character_CombCrater",
-     "name": "Undertaker",
-     "type": "outfit"
+     "id": "Backpack_PearlTaffyVista",
+     "name": "Olivia's Butterfly Wings",
+     "type": "backpack"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/cd21e90bc39ea17994d276c37f26cc2a5d6aba1da300c5eb99cd2a9f10f5c3fe",
+   "section": "Nick Eh 30",
+   "name": "You Think You're The King?",
+   "devName": "[VIRTUAL]1 x You Think You're The King? for 300 MtxCurrency",
+   "itemNames": [
+    "You Think You're The King?"
+   ],
+   "finalPrice": 300,
+   "regularPrice": 300,
+   "outDate": "2026-12-04T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/334a08d753d9c084/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "EID_WeaveHarbor",
+     "name": "You Think You're The King?",
+     "type": "emote"
     }
    ],
    "namedBundle": false
@@ -8777,23 +8919,23 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/3c68c6bc4cef4f65d4c0282e278da2acc0eac66b07bdf113da9690d144d008bc",
-   "section": "WWE",
-   "name": "Nightmare Mantle",
-   "devName": "[VIRTUAL]1 x Nightmare Mantle for 300 MtxCurrency",
+   "offerId": "v2:/06ace09470da63b7f287452f0b9db534889d28015e3a6567cca6c72e41f6ec34",
+   "section": "Winter Legends",
+   "name": "Tundra Blades",
+   "devName": "[VIRTUAL]1 x Tundra Blades for 500 MtxCurrency",
    "itemNames": [
-    "Nightmare Mantle"
+    "Tundra Blades"
    ],
-   "finalPrice": 300,
-   "regularPrice": 300,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/22c068076bdbad01/renderimage_0.png",
+   "finalPrice": 500,
+   "regularPrice": 500,
+   "outDate": "2026-12-04T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/707fca81a2a73040/renderimage_0.png",
    "currency": "MtxCurrency",
    "items": [
     {
-     "id": "Backpack_ButtonCase",
-     "name": "Nightmare Mantle",
-     "type": "backpack"
+     "id": "Pickaxe_ID_526_SnowboarderMale1H",
+     "name": "Tundra Blades",
+     "type": "pickaxe"
     }
    ],
    "namedBundle": false
@@ -8970,6 +9112,28 @@
      "id": "Pickaxe_ID_302_TourBus1H",
      "name": "Dual Katanas",
      "type": "pickaxe"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/c8cd0b448977efed1c78d0bebd11f5c50de9b540080fe800bee3da68dc98e152",
+   "section": "Nick Eh 30",
+   "name": "Never Back Down - NickEh30",
+   "devName": "[VIRTUAL]1 x Never Back Down for 500 MtxCurrency",
+   "itemNames": [
+    "Never Back Down - NickEh30"
+   ],
+   "finalPrice": 500,
+   "regularPrice": 500,
+   "outDate": "2026-12-04T23:59:59.999Z",
+   "imageUrl": "https://cdn.fortnite-api.com/tracks/5118aab9c5606449.jpg",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "sid_placeholder_252",
+     "name": "Never Back Down",
+     "type": "track"
     }
    ],
    "namedBundle": false
@@ -9265,28 +9429,6 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/56e460a2b566d1aa865555f3ff1036e05cb3fcdf23a77dbd69698d989f0e5217",
-   "section": "Winter Legends",
-   "name": "Balletic",
-   "devName": "[VIRTUAL]1 x Balletic for 500 MtxCurrency",
-   "itemNames": [
-    "Balletic"
-   ],
-   "finalPrice": 500,
-   "regularPrice": 500,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/3dd47d3ee0ede3e8/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "EID_BalletJumps",
-     "name": "Balletic",
-     "type": "emote"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
    "offerId": "v2:/fde00f2833cf8077b7f7ee2d2f86a04a36daeebe65811f5a76cfeb8ff9dfe40b",
    "section": "A$AP Rocky",
    "name": "Helicopter",
@@ -9304,6 +9446,34 @@
      "id": "EID_TonicMailWeb",
      "name": "Helicopter",
      "type": "emote"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/0263faa1ef6e9e40aad5eebf9f47b418f35065c734d0551c1a7e85508ccfb71b",
+   "section": "Messi",
+   "name": "Streetwear Spark Messi",
+   "devName": "[VIRTUAL]1 x Streetwear Spark Messi, 1 x Portable Playmaker for -1 MtxCurrency",
+   "itemNames": [
+    "Streetwear Spark Messi",
+    "Portable Playmaker"
+   ],
+   "finalPrice": 1500,
+   "regularPrice": 1500,
+   "outDate": "2026-12-05T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/33b696189eb8c505/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Character_FeatherMudGlance",
+     "name": "Streetwear Spark Messi",
+     "type": "outfit"
+    },
+    {
+     "id": "Backpack_FeatherMudGlance",
+     "name": "Portable Playmaker",
+     "type": "backpack"
     }
    ],
    "namedBundle": false
@@ -9531,28 +9701,6 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/0c31ba045bcf50ea3789ba48bc59080cdcdfac6fae4eec4067bddec94b8d5c93",
-   "section": "WWE",
-   "name": "Watch Me Staff",
-   "devName": "[VIRTUAL]1 x Watch Me Staff for 800 MtxCurrency",
-   "itemNames": [
-    "Watch Me Staff"
-   ],
-   "finalPrice": 800,
-   "regularPrice": 800,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/6921c93d93d803d9/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Pickaxe_ToothGreek",
-     "name": "Watch Me Staff",
-     "type": "pickaxe"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
    "offerId": "v2:/66dde7526492d31c9886dd3afb84b4ed5c88cc6bd3b7c4f64d3522da7149d607",
    "section": "One Piece ",
    "name": "Sanji's Utensils",
@@ -9725,6 +9873,50 @@
    "namedBundle": true
   },
   {
+   "offerId": "v2:/aadc0594fa9c3af48921e905c15c03b08710488175733ef1101e5e5f2ee29bf4",
+   "section": "Olivia Rodrigo",
+   "name": "good 4 u",
+   "devName": "[VIRTUAL]1 x good 4 u for 500 MtxCurrency",
+   "itemNames": [
+    "good 4 u"
+   ],
+   "finalPrice": 500,
+   "regularPrice": 500,
+   "outDate": "2026-12-06T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d7cbcd68fedf671a/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "EID_pearltaffyvista",
+     "name": "good 4 u",
+     "type": "emote"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/b9b9d9c1884b02f215b432f1d793b5829831d6725e2d1b52e7a73aa3aff3eb0d",
+   "section": "Messi",
+   "name": "adidas F50 Limited Collection",
+   "devName": "[VIRTUAL]1 x adidas F50 Limited Collection for 1000 MtxCurrency",
+   "itemNames": [
+    "adidas F50 Limited Collection"
+   ],
+   "finalPrice": 1000,
+   "regularPrice": 1000,
+   "outDate": "2026-12-05T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/038ffc3e8576d548/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Shoes_DragonBulbRouge",
+     "name": "adidas F50 Limited Collection",
+     "type": "shoe"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
    "offerId": "v2:/c99c1e15e842d265cf6859e844b8d6fe64eb3244ce9d6383df18a36a6d3cea43",
    "section": "Overwatch",
    "name": "Kiriko's Kitsune",
@@ -9775,23 +9967,51 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/0f42dc1dc1ef9c05be8e22fb5fd8135483a80753290f5f67b4df4f9f0f63aef1",
-   "section": "Main Character Energy ",
-   "name": "SHADOW Merc",
-   "devName": "[VIRTUAL]1 x SHADOW Merc for 800 MtxCurrency",
+   "offerId": "v2:/45fcbd34eee3ec82296d36c4578c976f134adc1868ecf68ea59ca8b89d282e3c",
+   "section": "Messi",
+   "name": "F50 Messi Prestig10",
+   "devName": "[VIRTUAL]1 x F50 Messi Prestig10 for 1000 MtxCurrency",
    "itemNames": [
-    "SHADOW Merc"
+    "F50 Messi Prestig10"
    ],
-   "finalPrice": 800,
-   "regularPrice": 800,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/2e6c696569dba9c0/renderimage_0.png",
+   "finalPrice": 1000,
+   "regularPrice": 1000,
+   "outDate": "2026-12-05T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/4a0ee4726446af23/renderimage_0.png",
    "currency": "MtxCurrency",
    "items": [
     {
-     "id": "Character_FirthAngelShadow",
-     "name": "SHADOW Merc",
+     "id": "Shoes_DragonBulbBlush",
+     "name": "F50 Messi Prestig10",
+     "type": "shoe"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/23d2f2550009098e405ad831fc1d3f4e626a61dacfcb3b29251986e9154afba8",
+   "section": "Main Character Energy ",
+   "name": "Bonejamin",
+   "devName": "[VIRTUAL]1 x Bonejamin, 1 x End Game for -1 MtxCurrency",
+   "itemNames": [
+    "Bonejamin",
+    "End Game"
+   ],
+   "finalPrice": 1200,
+   "regularPrice": 1200,
+   "outDate": "2026-12-03T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/1355e4d463340ec6/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Character_HumanBeing",
+     "name": "Bonejamin",
      "type": "outfit"
+    },
+    {
+     "id": "Backpack_HumanBeing",
+     "name": "End Game",
+     "type": "backpack"
     }
    ],
    "namedBundle": false
@@ -9931,23 +10151,23 @@
    "namedBundle": true
   },
   {
-   "offerId": "v2:/47c060f2f027d98c015da836ac57006c6572ebe141721d420ff82e1881f3662a",
-   "section": "alc.0",
-   "name": "Slurp Jet",
-   "devName": "[VIRTUAL]1 x Slurp Jet for 300 MtxCurrency",
+   "offerId": "v2:/b47caad172eb77b8d458017e0b5ad4b5dcfab00735e9f6a2b178ad0c11a1a87e",
+   "section": "Get Your Kicks",
+   "name": "adidas Superstar OG 'Black'",
+   "devName": "[VIRTUAL]1 x adidas Superstar OG 'Black' for 800 MtxCurrency",
    "itemNames": [
-    "Slurp Jet"
+    "adidas Superstar OG 'Black'"
    ],
-   "finalPrice": 300,
-   "regularPrice": 300,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/bid_492_blueflames/featured.png",
+   "finalPrice": 800,
+   "regularPrice": 800,
+   "outDate": "2026-12-02T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/102302158bb92fa0/renderimage_0.png",
    "currency": "MtxCurrency",
    "items": [
     {
-     "id": "BID_492_BlueFlames",
-     "name": "Slurp Jet",
-     "type": "backpack"
+     "id": "Shoes_CoinCoachTax",
+     "name": "adidas Superstar OG 'Black'",
+     "type": "shoe"
     }
    ],
    "namedBundle": false
@@ -9970,28 +10190,6 @@
      "id": "BID_113_DarkVikingFemale",
      "name": "Valkyrie Wings",
      "type": "backpack"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
-   "offerId": "v2:/b47caad172eb77b8d458017e0b5ad4b5dcfab00735e9f6a2b178ad0c11a1a87e",
-   "section": "Get Your Kicks",
-   "name": "adidas Superstar OG 'Black'",
-   "devName": "[VIRTUAL]1 x adidas Superstar OG 'Black' for 800 MtxCurrency",
-   "itemNames": [
-    "adidas Superstar OG 'Black'"
-   ],
-   "finalPrice": 800,
-   "regularPrice": 800,
-   "outDate": "2026-12-02T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/102302158bb92fa0/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Shoes_CoinCoachTax",
-     "name": "adidas Superstar OG 'Black'",
-     "type": "shoe"
     }
    ],
    "namedBundle": false
@@ -10201,6 +10399,50 @@
    "namedBundle": false
   },
   {
+   "offerId": "v2:/4a4b8d23155a9cada9dfcb3ba8a97df786c09b57bb29aba0ffe22e2c5d5d9e02",
+   "section": "PAC-MAN",
+   "name": "PAC-Brained",
+   "devName": "[VIRTUAL]1 x PAC-Brained for 300 MtxCurrency",
+   "itemNames": [
+    "PAC-Brained"
+   ],
+   "finalPrice": 300,
+   "regularPrice": 300,
+   "outDate": "2026-12-06T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/aa69767c339cb83c/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "EID_Grapefruit",
+     "name": "PAC-Brained",
+     "type": "emote"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/2d1faec1729b5f55d01496bc10a7f5993c5c974953045f943575f2dd4d3a6281",
+   "section": "PAC-MAN",
+   "name": "PAC-MAN",
+   "devName": "[VIRTUAL]1 x PAC-MAN for 1500 MtxCurrency",
+   "itemNames": [
+    "PAC-MAN"
+   ],
+   "finalPrice": 1500,
+   "regularPrice": 1500,
+   "outDate": "2026-12-06T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/2920d7cffd65f650/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Companion_AvenuePole",
+     "name": "PAC-MAN",
+     "type": "sidekick"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
    "offerId": "v2:/62d00fbc973a39eb39538791ff7600a829f2af60cb950865b76ce16d6759f79d",
    "section": "Ironmouse",
    "name": "Mouse Mode",
@@ -10221,46 +10463,6 @@
     }
    ],
    "namedBundle": false
-  },
-  {
-   "offerId": "v2:/c740c67006f6e4c5c2c9498b67528c1511c47ab3a7163e6de21aed4e72506884",
-   "section": "WWE",
-   "name": "Stone Cold Steve Austin Bundle",
-   "devName": "[VIRTUAL]1 x Stone Cold Steve Austin, 1 x Stone Cold Skull, 1 x Stone Cold Celebration, 1 x Skull Slurp Club for -1 MtxCurrency",
-   "itemNames": [
-    "Stone Cold Steve Austin",
-    "Stone Cold Skull",
-    "Stone Cold Celebration",
-    "Skull Slurp Club"
-   ],
-   "finalPrice": 2000,
-   "regularPrice": 2700,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/af824a67b039e169/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Character_CrossWiper",
-     "name": "Stone Cold Steve Austin",
-     "type": "outfit"
-    },
-    {
-     "id": "Backpack_CrossWiper",
-     "name": "Stone Cold Skull",
-     "type": "backpack"
-    },
-    {
-     "id": "EID_CrossWiper",
-     "name": "Stone Cold Celebration",
-     "type": "emote"
-    },
-    {
-     "id": "Pickaxe_CrossWiper",
-     "name": "Skull Slurp Club",
-     "type": "pickaxe"
-    }
-   ],
-   "namedBundle": true
   },
   {
    "offerId": "v2:/3bf917722a6c72749dfc2add1c7675faf97c950fbceea366431e3c6556b21ba2",
@@ -10285,28 +10487,6 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/c7c9addb9024faf715e76addf87ecbf68a80d0aaf63bf828204074ee84757109",
-   "section": "Doki Doki Literature Club! ",
-   "name": "Natsuki",
-   "devName": "[VIRTUAL]1 x Natsuki for 1200 MtxCurrency",
-   "itemNames": [
-    "Natsuki"
-   ],
-   "finalPrice": 1200,
-   "regularPrice": 1200,
-   "outDate": "2026-12-04T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/154c45fe7fc74948/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Character_SolveBade",
-     "name": "Natsuki",
-     "type": "outfit"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
    "offerId": "v2:/90ed2fd08a06294dac3bd953464ee9ea7b4cc0395bd6815d65390906bce4c36f",
    "section": "Overwatch",
    "name": "Travel Tokki Model",
@@ -10324,6 +10504,28 @@
      "id": "Backpack_SkiffGrind",
      "name": "Travel Tokki Model",
      "type": "backpack"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/c7c9addb9024faf715e76addf87ecbf68a80d0aaf63bf828204074ee84757109",
+   "section": "Doki Doki Literature Club! ",
+   "name": "Natsuki",
+   "devName": "[VIRTUAL]1 x Natsuki for 1200 MtxCurrency",
+   "itemNames": [
+    "Natsuki"
+   ],
+   "finalPrice": 1200,
+   "regularPrice": 1200,
+   "outDate": "2026-12-09T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/154c45fe7fc74948/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Character_SolveBade",
+     "name": "Natsuki",
+     "type": "outfit"
     }
    ],
    "namedBundle": false
@@ -10379,26 +10581,98 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/ab5c1223843c14c5a1909a202c350c686bdc90123e37099dae47f6f7cec05416",
-   "section": "Jam Tracks",
-   "name": "Decade - Dixie Flatline ft. Hatsune Miku",
-   "devName": "[VIRTUAL]1 x TBD (SID_Placeholder_541) for 500 MtxCurrency",
+   "offerId": "v2:/5b747ceeba774547080ae45389087eb1f8faac4966a397909ddef3715383c4d7",
+   "section": "Olivia Rodrigo",
+   "name": "Olivia Rodrigo Bundle",
+   "devName": "[VIRTUAL]1 x SOUR Olivia Rodrigo, 1 x Flammable Sticker Collection, 1 x Lover Girl Olivia Rodrigo, 1 x Olivia's Butterfly Wings, 1 x OR's Guitar, 1 x OR's Guitar, 1 x OR's Guitar, 1 x Olivia's Mic, 1 x Olivia's Mic, 1 x Olivia's Mic, 1 x maggots for brains, 1 x good 4 u, 1 x TBD (SID_Placeholder_808) for -1 MtxCurrency",
    "itemNames": [
-    "Decade - Dixie Flatline ft. Hatsune Miku"
+    "SOUR Olivia Rodrigo",
+    "Flammable Sticker Collection",
+    "Lover Girl Olivia Rodrigo",
+    "Olivia's Butterfly Wings",
+    "OR's Guitar",
+    "OR's Guitar",
+    "Olivia's Mic",
+    "Olivia's Mic",
+    "maggots for brains",
+    "good 4 u",
+    "maggots for brains - Olivia Rodrigo",
+    "OR's Guitar",
+    "Olivia's Mic"
    ],
-   "finalPrice": 500,
-   "regularPrice": 500,
-   "outDate": "2026-12-31T23:59:59.999Z",
-   "imageUrl": "https://cdn.fortnite-api.com/tracks/10e32c187517e51c.jpg",
+   "finalPrice": 3200,
+   "regularPrice": 6100,
+   "outDate": "2026-12-06T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/e5d85ae1a91463b7/renderimage_0.png",
    "currency": "MtxCurrency",
    "items": [
     {
-     "id": "sid_placeholder_541",
-     "name": "Decade",
+     "id": "Character_PearlTaffyOpera",
+     "name": "SOUR Olivia Rodrigo",
+     "type": "outfit"
+    },
+    {
+     "id": "Backpack_PearlTaffyOpera",
+     "name": "Flammable Sticker Collection",
+     "type": "backpack"
+    },
+    {
+     "id": "Character_PearlTaffyVista",
+     "name": "Lover Girl Olivia Rodrigo",
+     "type": "outfit"
+    },
+    {
+     "id": "Backpack_PearlTaffyVista",
+     "name": "Olivia's Butterfly Wings",
+     "type": "backpack"
+    },
+    {
+     "id": "Backpack_PearlTaffy_Guitar",
+     "name": "OR's Guitar",
+     "type": "backpack"
+    },
+    {
+     "id": "Pickaxe_PearlTaffy_Guitar",
+     "name": "OR's Guitar",
+     "type": "pickaxe"
+    },
+    {
+     "id": "Backpack_PearlTaffy_Mic",
+     "name": "Olivia's Mic",
+     "type": "backpack"
+    },
+    {
+     "id": "Pickaxe_PearlTaffy_Mic",
+     "name": "Olivia's Mic",
+     "type": "pickaxe"
+    },
+    {
+     "id": "EID_PearlTaffyOpera",
+     "name": "maggots for brains",
+     "type": "emote"
+    },
+    {
+     "id": "EID_pearltaffyvista",
+     "name": "good 4 u",
+     "type": "emote"
+    },
+    {
+     "id": "sid_placeholder_808",
+     "name": "maggots for brains",
      "type": "track"
+    },
+    {
+     "id": "Sparks_PearlTaffy_Guitar",
+     "name": "OR's Guitar",
+     "type": "instrument"
+    },
+    {
+     "id": "Sparks_PearlTaffy_Mic",
+     "name": "Olivia's Mic",
+     "type": "instrument"
     }
    ],
-   "namedBundle": false
+   "namedBundle": true
   },
   {
    "offerId": "v2:/c26db3a9628cf202077167112a74182184d33f89a38d0a5832badae2a09d773f",
@@ -10417,6 +10691,28 @@
     {
      "id": "sid_placeholder_950",
      "name": "Lord Pretty Flacko Jodye 2 (LPFJ2)",
+     "type": "track"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/ab5c1223843c14c5a1909a202c350c686bdc90123e37099dae47f6f7cec05416",
+   "section": "Jam Tracks",
+   "name": "Decade - Dixie Flatline ft. Hatsune Miku",
+   "devName": "[VIRTUAL]1 x TBD (SID_Placeholder_541) for 500 MtxCurrency",
+   "itemNames": [
+    "Decade - Dixie Flatline ft. Hatsune Miku"
+   ],
+   "finalPrice": 500,
+   "regularPrice": 500,
+   "outDate": "2026-12-31T23:59:59.999Z",
+   "imageUrl": "https://cdn.fortnite-api.com/tracks/10e32c187517e51c.jpg",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "sid_placeholder_541",
+     "name": "Decade",
      "type": "track"
     }
    ],
@@ -10445,6 +10741,40 @@
    "namedBundle": false
   },
   {
+   "offerId": "v2:/1c456eb3498632ed2f2e9e9ec128c5f131f8e39cb020158e481f73b64cc779dc",
+   "section": "Olivia Rodrigo",
+   "name": "Olivia's Mic",
+   "devName": "[VIRTUAL]1 x Olivia's Mic, 1 x Olivia's Mic, 1 x Olivia's Mic for 800 MtxCurrency",
+   "itemNames": [
+    "Olivia's Mic",
+    "Olivia's Mic",
+    "Olivia's Mic"
+   ],
+   "finalPrice": 800,
+   "regularPrice": 800,
+   "outDate": "2026-12-06T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/0bb0dabdd35511cd/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Backpack_PearlTaffy_Mic",
+     "name": "Olivia's Mic",
+     "type": "backpack"
+    },
+    {
+     "id": "Pickaxe_PearlTaffy_Mic",
+     "name": "Olivia's Mic",
+     "type": "pickaxe"
+    },
+    {
+     "id": "Sparks_PearlTaffy_Mic",
+     "name": "Olivia's Mic",
+     "type": "instrument"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
    "offerId": "v2:/9b68dcbfcb8d3d9b6399a24ac9a575b4eb72bdbce9539c0ce5dce561e4b8b504",
    "section": "Winter Legends",
    "name": "REM Raider",
@@ -10467,40 +10797,6 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/6c6bb1095cd86edd2d3baf29f5ff6816e8b8f0546d5f5cc8c228ce906bb9896c",
-   "section": "Daft Punk",
-   "name": "Take Five Bass",
-   "devName": "[VIRTUAL]1 x Take Five Bass, 1 x Take Five Bass, 1 x Take Five Bass for 800 MtxCurrency",
-   "itemNames": [
-    "Take Five Bass",
-    "Take Five Bass",
-    "Take Five Bass"
-   ],
-   "finalPrice": 800,
-   "regularPrice": 800,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/2aeb64334943e487/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Backpack_StrideMice_Bass",
-     "name": "Take Five Bass",
-     "type": "backpack"
-    },
-    {
-     "id": "Pickaxe_StrideMice_Bass",
-     "name": "Take Five Bass",
-     "type": "pickaxe"
-    },
-    {
-     "id": "Sparks_StrideMice_Bass",
-     "name": "Take Five Bass",
-     "type": "instrument"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
    "offerId": "v2:/88807f9f8b0f08f456423d69bbbbefad47011c42be4009df36ab335fc09a633a",
    "section": "Doki Doki Literature Club! ",
    "name": "Yuri",
@@ -10510,7 +10806,7 @@
    ],
    "finalPrice": 1200,
    "regularPrice": 1200,
-   "outDate": "2026-12-04T23:59:59.999Z",
+   "outDate": "2026-12-09T23:59:59.999Z",
    "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/9c5ddd0e4df3328a/renderimage_0.png",
    "currency": "MtxCurrency",
    "items": [
@@ -10567,6 +10863,50 @@
    "namedBundle": false
   },
   {
+   "offerId": "v2:/dd8cbc36b4ff525754aae49f7e7749872b4678cbc7a90c7b8978c7821e4739b1",
+   "section": "Olivia Rodrigo",
+   "name": "Flammable Sticker Collection",
+   "devName": "[VIRTUAL]1 x Flammable Sticker Collection for 400 MtxCurrency",
+   "itemNames": [
+    "Flammable Sticker Collection"
+   ],
+   "finalPrice": 400,
+   "regularPrice": 400,
+   "outDate": "2026-12-06T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/a80505198fd70a19/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Backpack_PearlTaffyOpera",
+     "name": "Flammable Sticker Collection",
+     "type": "backpack"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/828fcb0dfc801f3ff6c9e843d2eb60d6f13af76bd2d5ce29aa96bb9407c31d75",
+   "section": "Iconic Emotes",
+   "name": "I Like To Move It",
+   "devName": "[VIRTUAL]1 x I Like To Move It for 500 MtxCurrency",
+   "itemNames": [
+    "I Like To Move It"
+   ],
+   "finalPrice": 500,
+   "regularPrice": 500,
+   "outDate": "2026-12-04T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/555717db2e5b65a6/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "EID_JumpingJoy_WKPG4",
+     "name": "I Like To Move It",
+     "type": "emote"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
    "offerId": "v2:/8b0ebc377f4948e6130a1864ecb419eb96082ce65495302a5b2399315e5f6825",
    "section": "Ninja",
    "name": "Ninja Bundle",
@@ -10605,28 +10945,6 @@
     }
    ],
    "namedBundle": true
-  },
-  {
-   "offerId": "v2:/828fcb0dfc801f3ff6c9e843d2eb60d6f13af76bd2d5ce29aa96bb9407c31d75",
-   "section": "Iconic Emotes",
-   "name": "I Like To Move It",
-   "devName": "[VIRTUAL]1 x I Like To Move It for 500 MtxCurrency",
-   "itemNames": [
-    "I Like To Move It"
-   ],
-   "finalPrice": 500,
-   "regularPrice": 500,
-   "outDate": "2026-12-04T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/555717db2e5b65a6/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "EID_JumpingJoy_WKPG4",
-     "name": "I Like To Move It",
-     "type": "emote"
-    }
-   ],
-   "namedBundle": false
   },
   {
    "offerId": "v2:/cb2cb9ccc5170bde4ea0d76287bf7fb5e10147d57881530b2850c0883620c217",
@@ -10699,6 +11017,34 @@
    "namedBundle": true
   },
   {
+   "offerId": "v2:/1c66b2e1a4bef949c9721816ccf8765892fd67b29964f58e38b1367d7876a2fc",
+   "section": "Main Character Energy ",
+   "name": "Stay Prickly Bundle",
+   "devName": "[VIRTUAL]1 x Prickly Patroller, 1 x Spiky Slippies for -1 MtxCurrency",
+   "itemNames": [
+    "Prickly Patroller",
+    "Spiky Slippies"
+   ],
+   "finalPrice": 1200,
+   "regularPrice": 1400,
+   "outDate": "2026-12-03T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/7d3f4992fca9bd70/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "CID_383_Athena_Commando_F_Cacti",
+     "name": "Prickly Patroller",
+     "type": "outfit"
+    },
+    {
+     "id": "Shoes_WesternBarb",
+     "name": "Spiky Slippies",
+     "type": "shoe"
+    }
+   ],
+   "namedBundle": true
+  },
+  {
    "offerId": "v2:/37f4f2a0e94201b9caf8b7dc2dcb5db7743f5005a5fd64ef5dc3d8e2ffc4041d",
    "section": "Jam Tracks",
    "name": "He Gets Me So High - beabadoobee",
@@ -10765,112 +11111,6 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/ae5ce48da5125eb7bf80cd7f47a28770a1c3982f6379ebfee39cec09e99f8bc6",
-   "section": "Daft Punk",
-   "name": "Daft Punk Bundle",
-   "devName": "[VIRTUAL]1 x GM08, 1 x TB3, 1 x Get Lucky, 1 x Around the World, 1 x Take Five Bass, 1 x Daft Punk Double-Neck, 1 x Take Five Bass, 1 x Daft Punk Double-Neck, 1 x Take Five Bass, 1 x Daft Punk Double-Neck, 1 x TBD (SID_Placeholder_665), 1 x Gold Battery, 1 x Silver Battery, 1 x Daft Punk, 1 x Daft Punk Future for -1 MtxCurrency",
-   "itemNames": [
-    "GM08",
-    "TB3",
-    "Get Lucky",
-    "Around the World",
-    "Take Five Bass",
-    "Daft Punk Double-Neck",
-    "Take Five Bass",
-    "Daft Punk Double-Neck",
-    "Gold Battery",
-    "Silver Battery",
-    "Daft Punk",
-    "Daft Punk Future",
-    "Get Lucky - Daft Punk ft. Pharrell Williams and Nile Rodgers",
-    "Take Five Bass",
-    "Daft Punk Double-Neck"
-   ],
-   "finalPrice": 3200,
-   "regularPrice": 7700,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/deef762216711187/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Character_StrideMiceDeep",
-     "name": "GM08",
-     "type": "outfit"
-    },
-    {
-     "id": "Character_StrideMiceGiant",
-     "name": "TB3",
-     "type": "outfit"
-    },
-    {
-     "id": "EID_StrideMiceDeep",
-     "name": "Get Lucky",
-     "type": "emote"
-    },
-    {
-     "id": "EID_StrideMiceGiant",
-     "name": "Around the World",
-     "type": "emote"
-    },
-    {
-     "id": "Backpack_StrideMice_Bass",
-     "name": "Take Five Bass",
-     "type": "backpack"
-    },
-    {
-     "id": "Backpack_StrideMice_Guitar",
-     "name": "Daft Punk Double-Neck",
-     "type": "backpack"
-    },
-    {
-     "id": "Pickaxe_StrideMice_Bass",
-     "name": "Take Five Bass",
-     "type": "pickaxe"
-    },
-    {
-     "id": "Pickaxe_StrideMice_Guitar",
-     "name": "Daft Punk Double-Neck",
-     "type": "pickaxe"
-    },
-    {
-     "id": "Backpack_StrideMiceDeep",
-     "name": "Gold Battery",
-     "type": "backpack"
-    },
-    {
-     "id": "Backpack_StrideMiceGiant",
-     "name": "Silver Battery",
-     "type": "backpack"
-    },
-    {
-     "id": "Wrap_StrideMiceDeep",
-     "name": "Daft Punk",
-     "type": "wrap"
-    },
-    {
-     "id": "Wrap_StrideMiceGiant",
-     "name": "Daft Punk Future",
-     "type": "wrap"
-    },
-    {
-     "id": "sid_placeholder_665",
-     "name": "Get Lucky",
-     "type": "track"
-    },
-    {
-     "id": "Sparks_StrideMice_Bass",
-     "name": "Take Five Bass",
-     "type": "instrument"
-    },
-    {
-     "id": "Sparks_StrideMice_Guitar",
-     "name": "Daft Punk Double-Neck",
-     "type": "instrument"
-    }
-   ],
-   "namedBundle": true
-  },
-  {
    "offerId": "v2:/c75218ac40c50bfd30eafaef6e94df890f8234dd42c709a1120401e2bbad2655",
    "section": "A$AP Rocky",
    "name": "Helicopter Flacko",
@@ -10905,23 +11145,23 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/43d42bf8ee1ffb2949c09051dc20c9406863692cd206b5403537295296b77ddc",
-   "section": "WWE",
-   "name": "Cody Rhodes",
-   "devName": "[VIRTUAL]1 x Cody Rhodes for 1500 MtxCurrency",
+   "offerId": "v2:/a0168af9d04d1801d8e6e73737f4332bef36ce3de661ee8c147daeec4f84e91e",
+   "section": "Overwatch",
+   "name": "Kiriko's Kunai",
+   "devName": "[VIRTUAL]1 x Kiriko's Kunai for 500 MtxCurrency",
    "itemNames": [
-    "Cody Rhodes"
+    "Kiriko's Kunai"
    ],
-   "finalPrice": 1500,
-   "regularPrice": 1500,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f83ca4b884fb3fc1/renderimage_0.png",
+   "finalPrice": 500,
+   "regularPrice": 500,
+   "outDate": "2026-12-04T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/20a24ee32b540f91/renderimage_0.png",
    "currency": "MtxCurrency",
    "items": [
     {
-     "id": "Character_ButtonCase",
-     "name": "Cody Rhodes",
-     "type": "outfit"
+     "id": "Pickaxe_DanderClay",
+     "name": "Kiriko's Kunai",
+     "type": "pickaxe"
     }
    ],
    "namedBundle": false
@@ -10949,23 +11189,29 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/a0168af9d04d1801d8e6e73737f4332bef36ce3de661ee8c147daeec4f84e91e",
-   "section": "Overwatch",
-   "name": "Kiriko's Kunai",
-   "devName": "[VIRTUAL]1 x Kiriko's Kunai for 500 MtxCurrency",
+   "offerId": "v2:/9356affd4b77b9f082947dcaaac671b47c923a0a5ecab2145e43083e3fa0776f",
+   "section": "Olivia Rodrigo",
+   "name": "SOUR Olivia Rodrigo",
+   "devName": "[VIRTUAL]1 x SOUR Olivia Rodrigo, 1 x Flammable Sticker Collection for -1 MtxCurrency",
    "itemNames": [
-    "Kiriko's Kunai"
+    "SOUR Olivia Rodrigo",
+    "Flammable Sticker Collection"
    ],
-   "finalPrice": 500,
-   "regularPrice": 500,
-   "outDate": "2026-12-04T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/20a24ee32b540f91/renderimage_0.png",
+   "finalPrice": 1500,
+   "regularPrice": 1500,
+   "outDate": "2026-12-06T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/99550bffe38a0045/renderimage_0.png",
    "currency": "MtxCurrency",
    "items": [
     {
-     "id": "Pickaxe_DanderClay",
-     "name": "Kiriko's Kunai",
-     "type": "pickaxe"
+     "id": "Character_PearlTaffyOpera",
+     "name": "SOUR Olivia Rodrigo",
+     "type": "outfit"
+    },
+    {
+     "id": "Backpack_PearlTaffyOpera",
+     "name": "Flammable Sticker Collection",
+     "type": "backpack"
     }
    ],
    "namedBundle": false
@@ -10988,6 +11234,40 @@
      "id": "sid_placeholder_439",
      "name": "My House",
      "type": "track"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/52078d8c222347df807e4693dd6b492ea1594e80ff080fa01eec6e9a210ea8b1",
+   "section": "Ironmouse",
+   "name": "Ironmouse's Bubi Mic",
+   "devName": "[VIRTUAL]1 x Ironmouse's Bubi Mic, 1 x Ironmouse's Bubi Mic, 1 x Ironmouse's Bubi Mic for 800 MtxCurrency",
+   "itemNames": [
+    "Ironmouse's Bubi Mic",
+    "Ironmouse's Bubi Mic",
+    "Ironmouse's Bubi Mic"
+   ],
+   "finalPrice": 800,
+   "regularPrice": 800,
+   "outDate": "2026-12-05T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/b328e86dec5ae0d4/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Backpack_FeelUnionMoo_Mic",
+     "name": "Ironmouse's Bubi Mic",
+     "type": "backpack"
+    },
+    {
+     "id": "Pickaxe_FeelUnionMoo_Mic",
+     "name": "Ironmouse's Bubi Mic",
+     "type": "pickaxe"
+    },
+    {
+     "id": "Sparks_FeelUnionMoo_Mic",
+     "name": "Ironmouse's Bubi Mic",
+     "type": "instrument"
     }
    ],
    "namedBundle": false
@@ -11037,40 +11317,6 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/52078d8c222347df807e4693dd6b492ea1594e80ff080fa01eec6e9a210ea8b1",
-   "section": "Ironmouse",
-   "name": "Ironmouse's Bubi Mic",
-   "devName": "[VIRTUAL]1 x Ironmouse's Bubi Mic, 1 x Ironmouse's Bubi Mic, 1 x Ironmouse's Bubi Mic for 800 MtxCurrency",
-   "itemNames": [
-    "Ironmouse's Bubi Mic",
-    "Ironmouse's Bubi Mic",
-    "Ironmouse's Bubi Mic"
-   ],
-   "finalPrice": 800,
-   "regularPrice": 800,
-   "outDate": "2026-12-05T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/b328e86dec5ae0d4/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Backpack_FeelUnionMoo_Mic",
-     "name": "Ironmouse's Bubi Mic",
-     "type": "backpack"
-    },
-    {
-     "id": "Pickaxe_FeelUnionMoo_Mic",
-     "name": "Ironmouse's Bubi Mic",
-     "type": "pickaxe"
-    },
-    {
-     "id": "Sparks_FeelUnionMoo_Mic",
-     "name": "Ironmouse's Bubi Mic",
-     "type": "instrument"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
    "offerId": "v2:/58772f33d10da1ceca6e15eed94e5420455ffb77f112e0cb1ad67794b2a55b69",
    "section": "One Piece ",
    "name": "Going Merry",
@@ -11110,28 +11356,6 @@
      "id": "Backpack_TonicMailWeb",
      "name": "Hi-Fi Jets",
      "type": "backpack"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
-   "offerId": "v2:/26067aa78c8b8e1b6a9d92b217b4844df230726acbe06d54eec69502561f9f3e",
-   "section": "WWE",
-   "name": "Stone Cold Celebration",
-   "devName": "[VIRTUAL]1 x Stone Cold Celebration for 400 MtxCurrency",
-   "itemNames": [
-    "Stone Cold Celebration"
-   ],
-   "finalPrice": 400,
-   "regularPrice": 400,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/eea68da781338302/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "EID_CrossWiper",
-     "name": "Stone Cold Celebration",
-     "type": "emote"
     }
    ],
    "namedBundle": false
@@ -11275,72 +11499,6 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/9305453c2dde0ba294c2a8496c2cc9dff455d70b0639b455559ece9db5ff68f7",
-   "section": "alc.0",
-   "name": "Juggus",
-   "devName": "[VIRTUAL]1 x Juggus for 400 MtxCurrency",
-   "itemNames": [
-    "Juggus"
-   ],
-   "finalPrice": 400,
-   "regularPrice": 400,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/bid_416_bigchuggus/featured.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "BID_416_BigChuggus",
-     "name": "Juggus",
-     "type": "backpack"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
-   "offerId": "v2:/2463016fb4285d6d31892d5f555c28eda396204c906f48a52417df4decd105b4",
-   "section": "WWE",
-   "name": "Taker's Shovel",
-   "devName": "[VIRTUAL]1 x Taker's Shovel for 800 MtxCurrency",
-   "itemNames": [
-    "Taker's Shovel"
-   ],
-   "finalPrice": 800,
-   "regularPrice": 800,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/bd7d6e54cb0498a7/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Pickaxe_CombCrater",
-     "name": "Taker's Shovel",
-     "type": "pickaxe"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
-   "offerId": "v2:/e0e6861df2f6cd76b31b4ddc07bb4c629ecb0f1a9e4ad30ae02e80fff4d6b13c",
-   "section": "WWE",
-   "name": "American Nightmare",
-   "devName": "[VIRTUAL]1 x American Nightmare for 500 MtxCurrency",
-   "itemNames": [
-    "American Nightmare"
-   ],
-   "finalPrice": 500,
-   "regularPrice": 500,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d114abba83f586c9/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Wrap_ButtonCase",
-     "name": "American Nightmare",
-     "type": "wrap"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
    "offerId": "v2:/4a4d0da0e71153905296d79a332ed2f9a36fdf29adb7044b4af3643dd257434b",
    "section": "BMW 1 Series ",
    "name": "BMW 1 Series",
@@ -11417,6 +11575,28 @@
    "namedBundle": true
   },
   {
+   "offerId": "v2:/258ba340d5e739870f1a1d13a32c276c87ea0dc477bab16e62aa5b6025ce18ae",
+   "section": "Chapter 7 Highlights",
+   "name": "Sanni's Ops Kit",
+   "devName": "[VIRTUAL]1 x Sanni's Ops Kit for 300 MtxCurrency",
+   "itemNames": [
+    "Sanni's Ops Kit"
+   ],
+   "finalPrice": 300,
+   "regularPrice": 300,
+   "outDate": "2026-12-02T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ff55cae17c5e807f/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Backpack_RoseJewel",
+     "name": "Sanni's Ops Kit",
+     "type": "backpack"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
    "offerId": "v2:/670f9eb7cb8880cee3e90edde741ee93974666c03f872e5dabc89b2b92175178",
    "section": "Main Character Energy ",
    "name": "Jellie Bundle",
@@ -11461,28 +11641,6 @@
     }
    ],
    "namedBundle": true
-  },
-  {
-   "offerId": "v2:/258ba340d5e739870f1a1d13a32c276c87ea0dc477bab16e62aa5b6025ce18ae",
-   "section": "Chapter 7 Highlights",
-   "name": "Sanni's Ops Kit",
-   "devName": "[VIRTUAL]1 x Sanni's Ops Kit for 300 MtxCurrency",
-   "itemNames": [
-    "Sanni's Ops Kit"
-   ],
-   "finalPrice": 300,
-   "regularPrice": 300,
-   "outDate": "2026-12-02T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ff55cae17c5e807f/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Backpack_RoseJewel",
-     "name": "Sanni's Ops Kit",
-     "type": "backpack"
-    }
-   ],
-   "namedBundle": false
   },
   {
    "offerId": "v2:/5be50aa477a06b6deca309c6eca789ed62f93ee9d57791ba10df63cb424c2709",
@@ -11551,34 +11709,6 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/1dbdf3b40248c60bd18c175b86bea1e1e0ac595182f3ce2512ec4ba40f499e04",
-   "section": "WWE",
-   "name": "Stone Cold Steve Austin",
-   "devName": "[VIRTUAL]1 x Stone Cold Steve Austin, 1 x Stone Cold Skull for -1 MtxCurrency",
-   "itemNames": [
-    "Stone Cold Steve Austin",
-    "Stone Cold Skull"
-   ],
-   "finalPrice": 1500,
-   "regularPrice": 1500,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/8a6bb61e36d55b57/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Character_CrossWiper",
-     "name": "Stone Cold Steve Austin",
-     "type": "outfit"
-    },
-    {
-     "id": "Backpack_CrossWiper",
-     "name": "Stone Cold Skull",
-     "type": "backpack"
-    }
-   ],
-   "namedBundle": true
-  },
-  {
    "offerId": "v2:/46d61024dfcd397d8c93346b687fe90ea65a60840987895498a6176c79002f70",
    "section": "Jam Tracks",
    "name": "Move (Adapted) - 1K Phew, Lecrae",
@@ -11601,48 +11731,68 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/6d5d409b0803e4ecae4309c1f029cabcb268848d758ddc882a0d841d3d2670ab",
-   "section": "Main Character Energy ",
-   "name": "Party Animal",
-   "devName": "[VIRTUAL]1 x Party Animal for 1500 MtxCurrency",
+   "offerId": "v2:/2073c5fc8e0ec9202efc4eb8151db122bd2e74b1c7c1ed9f8d2fbd1004f0de1b",
+   "section": "Takumi",
+   "name": "Takumi Bundle",
+   "devName": "[VIRTUAL]1 x Takumi, 1 x Takumi, 1 x Takumi, 1 x Takumi, 1 x Takumi, 1 x Takumi, 1 x Takumi, 1 x Takumi, 1 x Takumi, 1 x Takumi, 1 x Takumi, 1 x Takumi, 1 x Takumi, 1 x Takumi, 1 x Chaser, 1 x Whizzle, 1 x Copycat, 1 x Reiko, 1 x Gaki, 1 x Stripes, 1 x Crazy-8, 1 x Combo for -1 MtxCurrency",
    "itemNames": [
-    "Party Animal"
+    "Chaser",
+    "Whizzle",
+    "Copycat",
+    "Reiko",
+    "Gaki",
+    "Stripes",
+    "Crazy-8",
+    "Combo"
    ],
    "finalPrice": 1500,
    "regularPrice": 1500,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/a18f901ffdf866b0/renderimage_0.png",
+   "outDate": "2026-12-08T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/acbf5f967ff0b1ea/renderimage_0.png",
    "currency": "MtxCurrency",
    "items": [
     {
-     "id": "Pickaxe_ID_020_Keg",
-     "name": "Party Animal",
-     "type": "pickaxe"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
-   "offerId": "v2:/ab0ece62d408c4fce38f1452611eedb95f57c0d716e11b7d6f4f232c78ec4e4c",
-   "section": "Jam Tracks",
-   "name": "Liar - Jelly Roll",
-   "devName": "[VIRTUAL]1 x TBD (SID_Placeholder_581) for 500 MtxCurrency",
-   "itemNames": [
-    "Liar - Jelly Roll"
-   ],
-   "finalPrice": 500,
-   "regularPrice": 500,
-   "outDate": "2026-12-03T23:59:59.999Z",
-   "imageUrl": "https://cdn.fortnite-api.com/tracks/65cc80168bc65305.jpg",
-   "currency": "MtxCurrency",
-   "items": [
+     "id": "CarSkin_ImportWisp",
+     "name": "Chaser",
+     "type": "car"
+    },
     {
-     "id": "sid_placeholder_581",
-     "name": "Liar",
-     "type": "track"
+     "id": "CarSkin_ImportSugarwizzle",
+     "name": "Whizzle",
+     "type": "car"
+    },
+    {
+     "id": "CarSkin_ImportGato",
+     "name": "Copycat",
+     "type": "car"
+    },
+    {
+     "id": "CarSkin_ImportNitrous",
+     "name": "Reiko",
+     "type": "car"
+    },
+    {
+     "id": "CarSkin_ImportOhai",
+     "name": "Gaki",
+     "type": "car"
+    },
+    {
+     "id": "CarSkin_ImportStripes",
+     "name": "Stripes",
+     "type": "car"
+    },
+    {
+     "id": "CarSkin_ImportTechnologic",
+     "name": "Crazy-8",
+     "type": "car"
+    },
+    {
+     "id": "CarSkin_ImportCombo",
+     "name": "Combo",
+     "type": "car"
     }
    ],
-   "namedBundle": false
+   "namedBundle": true
   },
   {
    "offerId": "v2:/ef25b8d30b44047dc179ca96cbe1bda3f75b04eda2571788e635479e725c6d25",
@@ -11680,6 +11830,28 @@
      "id": "EID_BrandCreed",
      "name": "Test of Will",
      "type": "emote"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/ab0ece62d408c4fce38f1452611eedb95f57c0d716e11b7d6f4f232c78ec4e4c",
+   "section": "Jam Tracks",
+   "name": "Liar - Jelly Roll",
+   "devName": "[VIRTUAL]1 x TBD (SID_Placeholder_581) for 500 MtxCurrency",
+   "itemNames": [
+    "Liar - Jelly Roll"
+   ],
+   "finalPrice": 500,
+   "regularPrice": 500,
+   "outDate": "2026-12-03T23:59:59.999Z",
+   "imageUrl": "https://cdn.fortnite-api.com/tracks/65cc80168bc65305.jpg",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "sid_placeholder_581",
+     "name": "Liar",
+     "type": "track"
     }
    ],
    "namedBundle": false
@@ -11925,6 +12097,50 @@
    "namedBundle": false
   },
   {
+   "offerId": "v2:/1f7fed8e0d5b8e5021c52f3cc824c7b563b04a101d406be56a9d09b258f390f7",
+   "section": "Olivia Rodrigo",
+   "name": "maggots for brains",
+   "devName": "[VIRTUAL]1 x maggots for brains for 500 MtxCurrency",
+   "itemNames": [
+    "maggots for brains"
+   ],
+   "finalPrice": 500,
+   "regularPrice": 500,
+   "outDate": "2026-12-06T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/b22b9d600fe072f1/renderimage_0.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "EID_PearlTaffyOpera",
+     "name": "maggots for brains",
+     "type": "emote"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
+   "offerId": "v2:/9b25ba4fdc87e6ad097e43e850ab73e6c872b08a1ad5bf591ae6b20a976d7430",
+   "section": "Jam Tracks",
+   "name": "Big Feeling - BKtherula",
+   "devName": "[VIRTUAL]1 x TBD (SID_Placeholder_825) for 500 MtxCurrency",
+   "itemNames": [
+    "Big Feeling - BKtherula"
+   ],
+   "finalPrice": 500,
+   "regularPrice": 500,
+   "outDate": "2026-12-31T23:59:59.999Z",
+   "imageUrl": "https://cdn.fortnite-api.com/tracks/af934cc867c3b53a.jpg",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "sid_placeholder_825",
+     "name": "Big Feeling",
+     "type": "track"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
    "offerId": "v2:/9f6a377d23acb2797ea9ac460b435d9d75f4fad044ea15aeb68c257a7c719960",
    "section": "Ninja",
    "name": "Ninja",
@@ -11948,28 +12164,6 @@
      "id": "BID_402_TourBus",
      "name": "Ninja's Edge",
      "type": "backpack"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
-   "offerId": "v2:/9b25ba4fdc87e6ad097e43e850ab73e6c872b08a1ad5bf591ae6b20a976d7430",
-   "section": "Jam Tracks",
-   "name": "Big Feeling - BKtherula",
-   "devName": "[VIRTUAL]1 x TBD (SID_Placeholder_825) for 500 MtxCurrency",
-   "itemNames": [
-    "Big Feeling - BKtherula"
-   ],
-   "finalPrice": 500,
-   "regularPrice": 500,
-   "outDate": "2026-12-31T23:59:59.999Z",
-   "imageUrl": "https://cdn.fortnite-api.com/tracks/af934cc867c3b53a.jpg",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "sid_placeholder_825",
-     "name": "Big Feeling",
-     "type": "track"
     }
    ],
    "namedBundle": false
@@ -12235,6 +12429,28 @@
    "namedBundle": false
   },
   {
+   "offerId": "v2:/40b01864c4d82951d4f596830af974dec04f07f32c3638f87fd1a52b74004458",
+   "section": "alc.0",
+   "name": "End Game",
+   "devName": "[VIRTUAL]1 x End Game for 400 MtxCurrency",
+   "itemNames": [
+    "End Game"
+   ],
+   "finalPrice": 400,
+   "regularPrice": 400,
+   "outDate": "2026-12-03T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/backpack_humanbeing/featured.png",
+   "currency": "MtxCurrency",
+   "items": [
+    {
+     "id": "Backpack_HumanBeing",
+     "name": "End Game",
+     "type": "backpack"
+    }
+   ],
+   "namedBundle": false
+  },
+  {
    "offerId": "v2:/1ed2b0ac25ee8c0a3cebb2349ccbc3d3ac3e9c8fddf3f320a196e1b7bb2849fb",
    "section": "Jam Tracks",
    "name": "Kiss Me More - Doja Cat ft. SZA",
@@ -12279,28 +12495,6 @@
    "namedBundle": false
   },
   {
-   "offerId": "v2:/c436587011ba694a4f88f2c914e46c2cc42413487856b6887f3c32666666ed99",
-   "section": "Overwatch",
-   "name": "Kitsune Slippers",
-   "devName": "[VIRTUAL]1 x Kitsune Slippers for 1000 MtxCurrency",
-   "itemNames": [
-    "Kitsune Slippers"
-   ],
-   "finalPrice": 1000,
-   "regularPrice": 1000,
-   "outDate": "2026-12-04T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/6277bf81a48c0e10/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Shoes_DanderClay",
-     "name": "Kitsune Slippers",
-     "type": "shoe"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
    "offerId": "v2:/4b13cbfd54663bec0c95ee5498f34fcaf848a288cb686fb7c775647a71b93780",
    "section": "Doki Doki Literature Club! ",
    "name": "Doki Doki Literature Club! Bundle",
@@ -12312,7 +12506,7 @@
    ],
    "finalPrice": 1800,
    "regularPrice": 3600,
-   "outDate": "2026-12-04T23:59:59.999Z",
+   "outDate": "2026-12-09T23:59:59.999Z",
    "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/3e245df3335eca59/renderimage_0.png",
    "currency": "MtxCurrency",
    "items": [
@@ -12335,45 +12529,23 @@
    "namedBundle": true
   },
   {
-   "offerId": "v2:/cb56f5cc025101675e3eb7c2db80cd6ecce275c4703c1b775ae49e4fb736a5b7",
-   "section": "Main Character Energy ",
-   "name": "Slurp",
-   "devName": "[VIRTUAL]1 x Slurp for 300 MtxCurrency",
+   "offerId": "v2:/c436587011ba694a4f88f2c914e46c2cc42413487856b6887f3c32666666ed99",
+   "section": "Overwatch",
+   "name": "Kitsune Slippers",
+   "devName": "[VIRTUAL]1 x Kitsune Slippers for 1000 MtxCurrency",
    "itemNames": [
-    "Slurp"
+    "Kitsune Slippers"
    ],
-   "finalPrice": 300,
-   "regularPrice": 300,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/0aa2d84112b6b42a/renderimage_0.png",
+   "finalPrice": 1000,
+   "regularPrice": 1000,
+   "outDate": "2026-12-04T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/6277bf81a48c0e10/renderimage_0.png",
    "currency": "MtxCurrency",
    "items": [
     {
-     "id": "Wrap_175_Slurp",
-     "name": "Slurp",
-     "type": "wrap"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
-   "offerId": "v2:/da32bc80100b04f20efb7e1ee2f8907cccee9fcd6a34faab449a6cfe21b18b1a",
-   "section": "The Sidekick Squad",
-   "name": "Miso",
-   "devName": "[VIRTUAL]1 x Miso for 1200 MtxCurrency",
-   "itemNames": [
-    "Miso"
-   ],
-   "finalPrice": 1200,
-   "regularPrice": 1200,
-   "outDate": "2026-12-14T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5551c80f5d7f2ecf/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Companion_SesameWarp",
-     "name": "Miso",
-     "type": "sidekick"
+     "id": "Shoes_DanderClay",
+     "name": "Kitsune Slippers",
+     "type": "shoe"
     }
    ],
    "namedBundle": false
@@ -12407,23 +12579,23 @@
    "namedBundle": true
   },
   {
-   "offerId": "v2:/a4c8067538f6825d39b05a50dcbc88601e2d44c73f6583eeba0f94560e10b35f",
-   "section": "Daft Punk",
-   "name": "Daft Punk Future",
-   "devName": "[VIRTUAL]1 x Daft Punk Future for 500 MtxCurrency",
+   "offerId": "v2:/da32bc80100b04f20efb7e1ee2f8907cccee9fcd6a34faab449a6cfe21b18b1a",
+   "section": "The Sidekick Squad",
+   "name": "Miso",
+   "devName": "[VIRTUAL]1 x Miso for 1200 MtxCurrency",
    "itemNames": [
-    "Daft Punk Future"
+    "Miso"
    ],
-   "finalPrice": 500,
-   "regularPrice": 500,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f071515153ceabc3/renderimage_0.png",
+   "finalPrice": 1200,
+   "regularPrice": 1200,
+   "outDate": "2026-12-14T23:59:59.999Z",
+   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5551c80f5d7f2ecf/renderimage_0.png",
    "currency": "MtxCurrency",
    "items": [
     {
-     "id": "Wrap_StrideMiceGiant",
-     "name": "Daft Punk Future",
-     "type": "wrap"
+     "id": "Companion_SesameWarp",
+     "name": "Miso",
+     "type": "sidekick"
     }
    ],
    "namedBundle": false
@@ -12446,28 +12618,6 @@
      "id": "sid_placeholder_05",
      "name": "Save Your Tears",
      "type": "track"
-    }
-   ],
-   "namedBundle": false
-  },
-  {
-   "offerId": "v2:/17684b15a5a0f0d376331e5af64c98413a0a3fbc92530eda13967440ca726774",
-   "section": "Daft Punk",
-   "name": "Gold Battery",
-   "devName": "[VIRTUAL]1 x Gold Battery for 300 MtxCurrency",
-   "itemNames": [
-    "Gold Battery"
-   ],
-   "finalPrice": 300,
-   "regularPrice": 300,
-   "outDate": "2026-12-01T23:59:59.999Z",
-   "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/9c1ed44ac3ad1c9b/renderimage_0.png",
-   "currency": "MtxCurrency",
-   "items": [
-    {
-     "id": "Backpack_StrideMiceDeep",
-     "name": "Gold Battery",
-     "type": "backpack"
     }
    ],
    "namedBundle": false
@@ -12643,7 +12793,7 @@
    "itemNames": [
     "Compass"
    ],
-   "imageUrl": "https://ucs-images.fortnite.com/blobs/c0/18/e8ca-21d8-4759-b119-084356940bb3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIA2SBBZFECCYQWRK6G%2F20261201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T001050Z&X-Amz-Expires=90000&X-Amz-Signature=8dc1cd57f0893780f9996ec574916b76b20270fc3bc5be96c55cd4eccee0c9a0&X-Amz-SignedHeaders=host&response-content-disposition=inline%3Bfilename%3D%22file.png%22%3Bfilename%2A%3DUTF-8%27%27cap-512x512.png&x-id=GetObject",
+   "imageUrl": "https://ucs-images.fortnite.com/blobs/c0/18/e8ca-21d8-4759-b119-084356940bb3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIA2SBBZFECCYQWRK6G%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T001051Z&X-Amz-Expires=90000&X-Amz-Signature=f36ebcf0a2a80fbfc37962dce06865f487022323dfaba45dbb1f1cc093895faf&X-Amz-SignedHeaders=host&response-content-disposition=inline%3Bfilename%3D%22file.png%22%3Bfilename%2A%3DUTF-8%27%27cap-512x512.png&x-id=GetObject",
    "outDate": null,
    "items": [
     {
@@ -12667,7 +12817,7 @@
    "itemNames": [
     "Lightning"
    ],
-   "imageUrl": "https://ucs-images.fortnite.com/blobs/9d/bb/1b56-8f6c-44a8-be79-1f724935585b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIA2SBBZFECCYQWRK6G%2F20261201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T001050Z&X-Amz-Expires=90000&X-Amz-Signature=9a7155cc271df89249922d1633477ecbe782ce0afbefeaae647c2dfc25a5da81&X-Amz-SignedHeaders=host&response-content-disposition=inline%3Bfilename%3D%22file.png%22%3Bfilename%2A%3DUTF-8%27%27cap-512x512.png&x-id=GetObject",
+   "imageUrl": "https://ucs-images.fortnite.com/blobs/9d/bb/1b56-8f6c-44a8-be79-1f724935585b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIA2SBBZFECCYQWRK6G%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T001051Z&X-Amz-Expires=90000&X-Amz-Signature=3a8b99d04593aa2af70ef425cc87633fcda117be07a764610cf6610a5bb2425d&X-Amz-SignedHeaders=host&response-content-disposition=inline%3Bfilename%3D%22file.png%22%3Bfilename%2A%3DUTF-8%27%27cap-512x512.png&x-id=GetObject",
    "outDate": null,
    "items": [
     {
@@ -12691,7 +12841,7 @@
    "itemNames": [
     "Friction"
    ],
-   "imageUrl": "https://ucs-images.fortnite.com/blobs/72/4d/33f1-2c6e-4513-9419-8b5c38995791?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIA2SBBZFECCYQWRK6G%2F20261201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T001050Z&X-Amz-Expires=90000&X-Amz-Signature=b11420d58a0ebb3e3ba351a524f0512b6ab9236e00938c8e9898376db5e76d27&X-Amz-SignedHeaders=host&response-content-disposition=inline%3Bfilename%3D%22file.png%22%3Bfilename%2A%3DUTF-8%27%27cap-512x512.png&x-id=GetObject",
+   "imageUrl": "https://ucs-images.fortnite.com/blobs/72/4d/33f1-2c6e-4513-9419-8b5c38995791?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIA2SBBZFECCYQWRK6G%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T001051Z&X-Amz-Expires=90000&X-Amz-Signature=630383d3e403e86e2e7ca1dfe8dae9b82944a617777c18443e9269dfd4818c23&X-Amz-SignedHeaders=host&response-content-disposition=inline%3Bfilename%3D%22file.png%22%3Bfilename%2A%3DUTF-8%27%27cap-512x512.png&x-id=GetObject",
    "outDate": null,
    "items": [
     {
