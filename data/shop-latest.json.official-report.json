@@ -1,0 +1,40 @@
+{
+  "merged": [
+    "v2:/347d15c4bd2373f5fd60c42a52295429788a5fc2f7614acc00c1288a1fa33759",
+    "v2:/407fe55b12ef6a59ab35d423ee319094043dee4465bd0b0c2393c6e560766bf7",
+    "v2:/3e7d93cf37ef924d8afdfd671df0b6f85315c3011a632170879c5ef9c1a46e58"
+  ],
+  "removed_stale": [],
+  "suspected_stale": [
+    {
+      "name": "Ford Mustang GTD",
+      "offerIds": [
+        "v2:/3890271a950a4fe88742ad288caf3dbc7751ebe6a21c6cc8747121e856bb43b6",
+        "v2:/c5e4983f6cf7ea630a6226b6d6d6acd449803ef7a7ffd95334e2961a38918b57"
+      ],
+      "prices": [
+        400,
+        2800
+      ],
+      "officialConfirmedOfferIds": [
+        "v2:/3890271a950a4fe88742ad288caf3dbc7751ebe6a21c6cc8747121e856bb43b6",
+        "v2:/c5e4983f6cf7ea630a6226b6d6d6acd449803ef7a7ffd95334e2961a38918b57"
+      ]
+    }
+  ],
+  "missing_items": [],
+  "provenance": "official-web",
+  "counts": {
+    "snapshot": 373,
+    "official": 380,
+    "merged": 3,
+    "removed_stale": 0,
+    "suspected_stale": 1,
+    "missing_items": 0,
+    "skipped_non_vbucks": 4,
+    "augmented": 376,
+    "missing_from_api": 3,
+    "missing_from_official": 0,
+    "price_mismatches": 0
+  }
+}
