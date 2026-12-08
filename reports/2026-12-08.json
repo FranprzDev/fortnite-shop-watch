@@ -1,0 +1,3299 @@
+{
+  "shopDate": "08/12/2026",
+  "previousDate": "07/12/2026",
+  "changes": [
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/ebb1080e5e23766b30759088b3e1be1986d85b24b3c57d699299f9344cdd46ca",
+        "section": "Winter Legends",
+        "name": "Airlift",
+        "devName": "[VIRTUAL]1 x Airlift for 1200 MtxCurrency",
+        "itemNames": [
+          "Airlift"
+        ],
+        "finalPrice": 1200,
+        "regularPrice": 1200,
+        "outDate": "2026-12-10T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/a378e81ff41fd37c/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/ffa4274b8bd844323665b0babd8c5703ee4e6e2a98cf6c9ba7001eed9dbb0a9a",
+        "section": "South Park",
+        "name": "Kyle Broflovski",
+        "devName": "[VIRTUAL]1 x Kyle Broflovski, 1 x Kyle's Warrior Wings for -1 MtxCurrency",
+        "itemNames": [
+          "Kyle Broflovski",
+          "Kyle's Warrior Wings"
+        ],
+        "finalPrice": 1500,
+        "regularPrice": 1500,
+        "outDate": "2026-12-12T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/33b9e3eaaac45e0e/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/f4dc813bc6a2de82e7f8ad5ab934ed95e78526282e9c141357c06a0fd936b727",
+        "section": "The Incredibles",
+        "name": "Drill-Bit Destroyer",
+        "devName": "[VIRTUAL]1 x Drill-Bit Destroyer for 800 MtxCurrency",
+        "itemNames": [
+          "Drill-Bit Destroyer"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-11T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/454bcb8ba77b3256/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/9807d849a8fb02ee9d3b6969266d67db13b7e0011efc6f78d2581c620b615e7e",
+        "section": "South Park",
+        "name": "Butters Stotch",
+        "devName": "[VIRTUAL]1 x Butters Stotch, 1 x Professor Chaos' Cape for -1 MtxCurrency",
+        "itemNames": [
+          "Butters Stotch",
+          "Professor Chaos' Cape"
+        ],
+        "finalPrice": 1500,
+        "regularPrice": 1500,
+        "outDate": "2026-12-12T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f03b234d01f66df9/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/d48ed59b6850eaf7936d2444b29e2ba0cfb0823878b87284f048b30df74002c7",
+        "section": "The Sidekick Squad",
+        "name": "Meowdas Sphynx",
+        "devName": "[VIRTUAL]1 x Meowdas Sphynx for 1200 MtxCurrency",
+        "itemNames": [
+          "Meowdas Sphynx"
+        ],
+        "finalPrice": 1200,
+        "regularPrice": 1200,
+        "outDate": "2026-12-21T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/6973f073abc8825f/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/e0d1e429f857c25359011f2709507b782699cf855f594f49e643a6acbaf00209",
+        "section": "Winter Legends",
+        "name": "Payback",
+        "devName": "[VIRTUAL]1 x Payback, 1 x Spiked Shell for -1 MtxCurrency",
+        "itemNames": [
+          "Payback",
+          "Spiked Shell"
+        ],
+        "finalPrice": 1200,
+        "regularPrice": 1200,
+        "outDate": "2026-12-10T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/3734162beb49627e/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/3a01a70e385b0c165f08491fec8f64f0f5df750cd45fae17d65ccbbcbbdeca7c",
+        "section": "South Park",
+        "name": "The Bus Stop",
+        "devName": "[VIRTUAL]1 x The Bus Stop for 400 MtxCurrency",
+        "itemNames": [
+          "The Bus Stop"
+        ],
+        "finalPrice": 400,
+        "regularPrice": 400,
+        "outDate": "2026-12-12T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/bd265fe26a5f2aaa/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/acfa1a2937132eb61f7bc46e5dd92fdb89ad98f7100b98428f74096c8a411a34",
+        "section": "South Park",
+        "name": "Butters' Hammer of Chaos",
+        "devName": "[VIRTUAL]1 x Butters' Hammer of Chaos for 500 MtxCurrency",
+        "itemNames": [
+          "Butters' Hammer of Chaos"
+        ],
+        "finalPrice": 500,
+        "regularPrice": 500,
+        "outDate": "2026-12-12T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/fdd74c1fa0fc89a8/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/760f50a6602b28035291e2fb9c386b44c55a2b97da41fa4cc1cbbac3bc4e1571",
+        "section": "SypherPK",
+        "name": "SypherPK",
+        "devName": "[VIRTUAL]1 x SypherPK, 1 x Oni's Curse for -1 MtxCurrency",
+        "itemNames": [
+          "SypherPK",
+          "Oni's Curse"
+        ],
+        "finalPrice": 1800,
+        "regularPrice": 1800,
+        "outDate": "2026-12-10T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/1d71c5e0513bfcb6/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/d51af3b4ec011c019d8042c121127ce29849b8ea1732d5ea37c4f533b9f61fe4",
+        "section": "The Incredibles",
+        "name": "Omni-Claw",
+        "devName": "[VIRTUAL]1 x Omni-Claw for 800 MtxCurrency",
+        "itemNames": [
+          "Omni-Claw"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-11T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/4406e637ac299b4e/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/9fc07b90a6c2d0d091f33ac62920bc3aed588b15082752d3f7460134793e455d",
+        "section": "South Park",
+        "name": "Cartman's Frog",
+        "devName": "[VIRTUAL]1 x Cartman's Frog for 300 MtxCurrency",
+        "itemNames": [
+          "Cartman's Frog"
+        ],
+        "finalPrice": 300,
+        "regularPrice": 300,
+        "outDate": "2026-12-12T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/fa61a024ea1374fa/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/650939573e23d12fd83b1e6d3a33407dfe7ea2fedf63606abc1810c3318c566a",
+        "section": "Locker Heat",
+        "name": "High Stakes Protector",
+        "devName": "[VIRTUAL]1 x High Stakes Protector for 300 MtxCurrency",
+        "itemNames": [
+          "High Stakes Protector"
+        ],
+        "finalPrice": 300,
+        "regularPrice": 300,
+        "outDate": "2026-12-09T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/cabfac8850cb7f2c/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/bb3bd24e47c78129e581050e3281c7601db699ee94db1bf43f7148f40fba107e",
+        "section": "alc.0",
+        "name": "Electro-Crest",
+        "devName": "[VIRTUAL]1 x Electro-Crest for 400 MtxCurrency",
+        "itemNames": [
+          "Electro-Crest"
+        ],
+        "finalPrice": 400,
+        "regularPrice": 400,
+        "outDate": "2026-12-10T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/backpack_oceanbreeze/featured.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/d2baf9249f949a01d6e607b6cd7361b9a2ac0e03142df81cf1a629a59980418c",
+        "section": "alc.0",
+        "name": "Red Shield",
+        "devName": "[VIRTUAL]1 x Red Shield for 300 MtxCurrency",
+        "itemNames": [
+          "Red Shield"
+        ],
+        "finalPrice": 300,
+        "regularPrice": 300,
+        "outDate": "2026-12-14T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/bid_003_redknight/featured.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/97184c42a0ed67c9cef3ca24cc3e01a3ad5bfda13f83e63dcf9db2a5c1f4771f",
+        "section": "SypherPK",
+        "name": "Shugoki",
+        "devName": "[VIRTUAL]1 x Shugoki for 1200 MtxCurrency",
+        "itemNames": [
+          "Shugoki"
+        ],
+        "finalPrice": 1200,
+        "regularPrice": 1200,
+        "outDate": "2026-12-10T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d22764932adcba97/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/7ce6fe18be1d5f0cc5afa541a19ae99e0b9125fca9159c49b71b6ee787925e99",
+        "section": "SypherPK",
+        "name": "Sypher's Strut",
+        "devName": "[VIRTUAL]1 x Sypher's Strut for 300 MtxCurrency",
+        "itemNames": [
+          "Sypher's Strut"
+        ],
+        "finalPrice": 300,
+        "regularPrice": 300,
+        "outDate": "2026-12-10T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/a1f17751827d1a74/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/d33d12d9177a37c0abb98427dc39b2e23fe390817a02ad60a39421e8dee629c4",
+        "section": "Locker Heat",
+        "name": "Dark Shard",
+        "devName": "[VIRTUAL]1 x Dark Shard for 1200 MtxCurrency",
+        "itemNames": [
+          "Dark Shard"
+        ],
+        "finalPrice": 1200,
+        "regularPrice": 1200,
+        "outDate": "2026-12-09T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/6ff887fc2de82943/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/a2575e3c3c0ef63d630f1dc580414ca6512bd102e896720a1c3df33739414838",
+        "section": "South Park",
+        "name": "Kyle's Cardboard Sword",
+        "devName": "[VIRTUAL]1 x Kyle's Cardboard Sword for 500 MtxCurrency",
+        "itemNames": [
+          "Kyle's Cardboard Sword"
+        ],
+        "finalPrice": 500,
+        "regularPrice": 500,
+        "outDate": "2026-12-12T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/346eb2a21b0edf58/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/186c4e77c0fbe889bc4afe18ff09a3839b19042b4207dcf27c1de3ce048520f0",
+        "section": "Winter Legends",
+        "name": "Faun",
+        "devName": "[VIRTUAL]1 x Faun for 1000 MtxCurrency",
+        "itemNames": [
+          "Faun"
+        ],
+        "finalPrice": 1000,
+        "regularPrice": 1000,
+        "outDate": "2026-12-10T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ed65b5c20643e853/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/459e1f4d673e5d71bcf3bdf5b742ced713931b63856f4b4a44c59a5c8e690ecc",
+        "section": "Locker Heat",
+        "name": "Barricade Pack",
+        "devName": "[VIRTUAL]1 x Barricade Pack for 400 MtxCurrency",
+        "itemNames": [
+          "Barricade Pack"
+        ],
+        "finalPrice": 400,
+        "regularPrice": 400,
+        "outDate": "2026-12-12T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/2a4c09ff135440a6/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/3f8b7c7e982b9934ab8f09cb40d8aeaa16dc51297204d56c9889d65568d17205",
+        "section": "SypherPK",
+        "name": "Dark Dragon",
+        "devName": "[VIRTUAL]1 x Dark Dragon for 500 MtxCurrency",
+        "itemNames": [
+          "Dark Dragon"
+        ],
+        "finalPrice": 500,
+        "regularPrice": 500,
+        "outDate": "2026-12-10T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/0608bbff9bb4edbb/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/0522a27c25dcd045bae0d931594ac6a6570f4203f8e8088195e0b8fe5e3067e7",
+        "section": "South Park",
+        "name": "Princess Kenny's Royal Scepter",
+        "devName": "[VIRTUAL]1 x Princess Kenny's Royal Scepter for 500 MtxCurrency",
+        "itemNames": [
+          "Princess Kenny's Royal Scepter"
+        ],
+        "finalPrice": 500,
+        "regularPrice": 500,
+        "outDate": "2026-12-12T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ccebc06f0a4479db/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/ffe2f4cedd4b1a4e3d9064d2385bfd731b77b1875392771230815df5362c0195",
+        "section": "Winter Legends",
+        "name": "Support Squadron Bundle",
+        "devName": "[VIRTUAL]1 x Field Surgeon, 1 x Gurney Gear, 1 x Triage Trooper, 1 x Care Package, 1 x Flatliner, 1 x Airlift for -1 MtxCurrency",
+        "itemNames": [
+          "Field Surgeon",
+          "Gurney Gear",
+          "Triage Trooper",
+          "Care Package",
+          "Flatliner",
+          "Airlift"
+        ],
+        "finalPrice": 2000,
+        "regularPrice": 5000,
+        "outDate": "2026-12-10T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/71053dc975f3e8ca/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/c412f35e805047ffcb955aec492bf0849008d967015cbf0c249d7c990defe2bd",
+        "section": "South Park",
+        "name": "Stan Marsh",
+        "devName": "[VIRTUAL]1 x Stan Marsh, 1 x Stan's Derby Entry for -1 MtxCurrency",
+        "itemNames": [
+          "Stan Marsh",
+          "Stan's Derby Entry"
+        ],
+        "finalPrice": 1500,
+        "regularPrice": 1500,
+        "outDate": "2026-12-12T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/9339d70a87c7d634/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/d29a9d271bb5c9c0ae78629b5c5fe6bdf0dae2e3352d281d67b750fa8f2d872d",
+        "section": "alc.0",
+        "name": "Omni-Head",
+        "devName": "[VIRTUAL]1 x Omni-Head for 300 MtxCurrency",
+        "itemNames": [
+          "Omni-Head"
+        ],
+        "finalPrice": 300,
+        "regularPrice": 300,
+        "outDate": "2026-12-11T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/backpack_citrusspoon/featured.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/68939ed5e9ed7993261b54001a8e330ec9e79ebf88c0ab319808ea19593a83df",
+        "section": "Locker Heat",
+        "name": "Westward Star",
+        "devName": "[VIRTUAL]1 x Westward Star for 800 MtxCurrency",
+        "itemNames": [
+          "Westward Star"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-09T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/11e31b41f56953e2/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/a8f15578f0603a7a7bfeb26e40907931db00d1e92701d0be907234edbf483a57",
+        "section": "South Park",
+        "name": "Alien Experiment",
+        "devName": "[VIRTUAL]1 x Alien Experiment for 400 MtxCurrency",
+        "itemNames": [
+          "Alien Experiment"
+        ],
+        "finalPrice": 400,
+        "regularPrice": 400,
+        "outDate": "2026-12-12T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/295e4d97a78f0071/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/9b1bd4e6ebdad870e417f5515302d23c431fb228a1357115148019564daab190",
+        "section": "Flakes Power",
+        "name": "Flakes Power",
+        "devName": "[VIRTUAL]1 x Flakes Power, 1 x Electro-Crest, 1 x Electric Crescents for -1 MtxCurrency",
+        "itemNames": [
+          "Flakes Power",
+          "Electro-Crest",
+          "Electric Crescents"
+        ],
+        "finalPrice": 1800,
+        "regularPrice": 1800,
+        "outDate": "2026-12-10T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f02fb25c9b86b1b9/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/a4cdf2891995d7e4d41efa3601a51cad60be2da4c8520a8c18b30cea8e0c0eb4",
+        "section": "The Incredibles",
+        "name": "Frozone",
+        "devName": "[VIRTUAL]1 x Frozone, 1 x Frozone's Shield, 1 x Frozone's Shield for 1800 MtxCurrency",
+        "itemNames": [
+          "Frozone",
+          "Frozone's Shield",
+          "Frozone's Shield"
+        ],
+        "finalPrice": 1800,
+        "regularPrice": 1800,
+        "outDate": "2026-12-11T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/4e7a7a80d0421d81/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/6666a14dbaccc5fb04f76bfc2af2ae8cf8e130c1e3f5c7f59b44d7876d4aa2e7",
+        "section": "alc.0",
+        "name": "GMC Sierra 2500 AT4X",
+        "devName": "[VIRTUAL]1 x GMC Sierra 2500 AT4X for 400 MtxCurrency",
+        "itemNames": [
+          "GMC Sierra 2500 AT4X"
+        ],
+        "finalPrice": 400,
+        "regularPrice": 400,
+        "outDate": "2026-12-14T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/cars/wheel_condormotor01/large.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/a68abc71da4b904de8a8598bc325ec53baeb2e29f6fa85f8cb2c74b7a149c400",
+        "section": "The Sidekick Squad",
+        "name": "Rowena Rabbit",
+        "devName": "[VIRTUAL]1 x Rowena Rabbit for 1200 MtxCurrency",
+        "itemNames": [
+          "Rowena Rabbit"
+        ],
+        "finalPrice": 1200,
+        "regularPrice": 1200,
+        "outDate": "2026-12-21T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/55a308feeaafd126/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/dc8ba7453f0454bbd27c232b04485c6a7fa8d7b5d3a859e33f1694819d41bc79",
+        "section": "alc.0",
+        "name": "Incrediwheel",
+        "devName": "[VIRTUAL]1 x Incrediwheel for 400 MtxCurrency",
+        "itemNames": [
+          "Incrediwheel"
+        ],
+        "finalPrice": 400,
+        "regularPrice": 400,
+        "outDate": "2026-12-11T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/cars/wheel_161hero/large.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/e739710051cf3101b4942f63e72f8d7dcc50780878b767dcae0f0fb320f5fd65",
+        "section": "South Park",
+        "name": "Kenny McCormick",
+        "devName": "[VIRTUAL]1 x Kenny McCormick, 1 x Princess Kenny's Bearicorn for -1 MtxCurrency",
+        "itemNames": [
+          "Kenny McCormick",
+          "Princess Kenny's Bearicorn"
+        ],
+        "finalPrice": 1500,
+        "regularPrice": 1500,
+        "outDate": "2026-12-12T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f0cd3d6cf681b920/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/7d6fd4e63751559e80ecd21e4939951bd874bab736d81084c2887a893961896a",
+        "section": "The Incredibles",
+        "name": "Mr. Incredible",
+        "devName": "[VIRTUAL]1 x Mr. Incredible, 1 x Omni-Head for -1 MtxCurrency",
+        "itemNames": [
+          "Mr. Incredible",
+          "Omni-Head"
+        ],
+        "finalPrice": 1500,
+        "regularPrice": 1500,
+        "outDate": "2026-12-11T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/e92f16b9a4c0bc96/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/044f0b03257f05d23e3ad5eca98384798bd0b0c337a161bf5afbecf2cd94c23b",
+        "section": "South Park",
+        "name": "Stan's Derby Entry",
+        "devName": "[VIRTUAL]1 x Stan's Derby Entry for 300 MtxCurrency",
+        "itemNames": [
+          "Stan's Derby Entry"
+        ],
+        "finalPrice": 300,
+        "regularPrice": 300,
+        "outDate": "2026-12-12T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/0ff5bd5736e8c276/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/63fe1f8bb9686509d3f3dd0fb63a77e5714904a8f22a9b5ca2edb9225ba9f38e",
+        "section": "alc.0",
+        "name": "Electric Crescents",
+        "devName": "[VIRTUAL]1 x Electric Crescents for 800 MtxCurrency",
+        "itemNames": [
+          "Electric Crescents"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-10T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/pickaxe_oceanbreeze/featured.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/38238fb30d3704f598b549487477920433fcfaec94ee74ef10c5612ef474741e",
+        "section": "GMC Sierra 2500 AT4X",
+        "name": "GMC Sierra 2500 AT4X",
+        "devName": "[VIRTUAL]1 x GMC Sierra 2500 AT4X, 1 x Professional Gray, 1 x Off-Road, 1 x Urban Camo, 1 x GMC Sierra 2500 AT4X, 1 x GMC Sierra 2500 AT4X (Off-Road) for -1 MtxCurrency",
+        "itemNames": [
+          "GMC Sierra 2500 AT4X",
+          "Professional Gray",
+          "Off-Road",
+          "Urban Camo",
+          "GMC Sierra 2500 AT4X",
+          "GMC Sierra 2500 AT4X (Off-Road)"
+        ],
+        "finalPrice": 2400,
+        "regularPrice": 2400,
+        "outDate": "2026-12-14T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/7ec3aa4720739dca/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/b3ac5cb5ad0b5e7014bf7e43af4bd71fff4f64cff6af87fffb6f5ff5c86d4418",
+        "section": "No Sweat",
+        "name": "Vision",
+        "devName": "[VIRTUAL]1 x Vision for 800 MtxCurrency",
+        "itemNames": [
+          "Vision"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-14T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/96ec7f68da67afae/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/513fae956cd43019dbd02492b2e9678e033249f159bb558ac2d7ca579026e4cf",
+        "section": "The Incredibles",
+        "name": "Frozone's Slipstream Trail",
+        "devName": "[VIRTUAL]1 x Frozone's Slipstream for -1 MtxCurrency",
+        "itemNames": [
+          "Frozone's Slipstream"
+        ],
+        "finalPrice": 400,
+        "regularPrice": 400,
+        "outDate": "2026-12-11T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d8981c4535e9f4c2/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/272eac1e2e4d4b535307950953f572ee9271bea65da13315179494bb4d16ee6f",
+        "section": "South Park",
+        "name": "Eric Cartman",
+        "devName": "[VIRTUAL]1 x Eric Cartman, 1 x Cartman's Frog for -1 MtxCurrency",
+        "itemNames": [
+          "Eric Cartman",
+          "Cartman's Frog"
+        ],
+        "finalPrice": 1500,
+        "regularPrice": 1500,
+        "outDate": "2026-12-12T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/fff562572bae060a/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/f9dfaabb79ffe87e5e9e1df99aacb3db6b811636d84f0d538fa8aad35b6d0c35",
+        "section": "Locker Heat",
+        "name": "Deadfire",
+        "devName": "[VIRTUAL]1 x Deadfire, 1 x Shackled Stone for -1 MtxCurrency",
+        "itemNames": [
+          "Deadfire",
+          "Shackled Stone"
+        ],
+        "finalPrice": 2000,
+        "regularPrice": 2000,
+        "outDate": "2026-12-09T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/9bfeb074e48999ff/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/4f001cef0c8163b87954bff733ffba018634c4b176a83a100bd1648c3e078a47",
+        "section": "Locker Heat",
+        "name": "Barricade",
+        "devName": "[VIRTUAL]1 x Barricade for 1200 MtxCurrency",
+        "itemNames": [
+          "Barricade"
+        ],
+        "finalPrice": 1200,
+        "regularPrice": 1200,
+        "outDate": "2026-12-12T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/a5c4bb1d5bd1b826/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/362be2177ac556debf7b69176182f5a50176a3b24aaae98ea4dc5646ba108ed9",
+        "section": "South Park",
+        "name": "AWESOM-O Crowbar",
+        "devName": "[VIRTUAL]1 x AWESOM-O Crowbar for 500 MtxCurrency",
+        "itemNames": [
+          "AWESOM-O Crowbar"
+        ],
+        "finalPrice": 500,
+        "regularPrice": 500,
+        "outDate": "2026-12-12T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/7cb680ff0609152f/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/db5b0f2b064612fca10f3256683c8b3100dbd4745dbfb8813054a374c8c22e55",
+        "section": "South Park",
+        "name": "Stan's Bus Stop Sign",
+        "devName": "[VIRTUAL]1 x Stan's Bus Stop Sign for 500 MtxCurrency",
+        "itemNames": [
+          "Stan's Bus Stop Sign"
+        ],
+        "finalPrice": 500,
+        "regularPrice": 500,
+        "outDate": "2026-12-12T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/dabe41c02723bfdf/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/19a9fe0771a19ea4d162d32ca0d86cdfd4b71949cc4a22ea445027b1f38639b7",
+        "section": "No Sweat",
+        "name": "Lace",
+        "devName": "[VIRTUAL]1 x Lace, 1 x Stitches for -1 MtxCurrency",
+        "itemNames": [
+          "Lace",
+          "Stitches"
+        ],
+        "finalPrice": 1500,
+        "regularPrice": 1500,
+        "outDate": "2026-12-14T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/7e39c504f8e3a3b4/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/2dc2e0b51dbd9a06804d96e6749cd1f3586c97374518fcd1737450848727f284",
+        "section": "The Incredibles",
+        "name": "Lil' Battle Robot",
+        "devName": "[VIRTUAL]1 x Lil' Battle Robot for 500 MtxCurrency",
+        "itemNames": [
+          "Lil' Battle Robot"
+        ],
+        "finalPrice": 500,
+        "regularPrice": 500,
+        "outDate": "2026-12-11T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/a7f8328fde0c75c3/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/12cbc5c0448ea33c6986b6143ab040c8d14f355f4fd32faf85b07148b8f48c19",
+        "section": "South Park",
+        "name": "Towelie",
+        "devName": "[VIRTUAL]1 x Towelie for 1500 MtxCurrency",
+        "itemNames": [
+          "Towelie"
+        ],
+        "finalPrice": 1500,
+        "regularPrice": 1500,
+        "outDate": "2026-12-12T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/0919eb47405e8ffb/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/726b4f63c8c2b952eac97011367a86f8b4b5a5302666e6d1519bcfd6ec5b373f",
+        "section": "No Sweat",
+        "name": "Hana",
+        "devName": "[VIRTUAL]1 x Hana, 1 x Skull of Keleritas for -1 MtxCurrency",
+        "itemNames": [
+          "Hana",
+          "Skull of Keleritas"
+        ],
+        "finalPrice": 1500,
+        "regularPrice": 1500,
+        "outDate": "2026-12-14T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/508b94c6386d0d72/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/7eb9dbb5995fdb481be522cda78623f3f408399d6d6c77c4a02df14efd45cd45",
+        "section": "SypherPK",
+        "name": "SypherPK Bundle",
+        "devName": "[VIRTUAL]1 x SypherPK, 1 x Oni's Curse, 1 x Sypher's Scimitar, 1 x Sypher's Strut, 1 x Shugoki, 1 x Dark Dragon for -1 MtxCurrency",
+        "itemNames": [
+          "SypherPK",
+          "Oni's Curse",
+          "Sypher's Scimitar",
+          "Sypher's Strut",
+          "Shugoki",
+          "Dark Dragon"
+        ],
+        "finalPrice": 2800,
+        "regularPrice": 4600,
+        "outDate": "2026-12-10T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/6eb618b2550723ec/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/b4b1397ed4ddca802715da6fde9ba78aff89bc9c0adf53e2b84a2ca0dca054cf",
+        "section": "Locker Heat",
+        "name": "Moon Punk Ione",
+        "devName": "[VIRTUAL]1 x Moon Punk Ione for 800 MtxCurrency",
+        "itemNames": [
+          "Moon Punk Ione"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-09T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/fe0560d938307337/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/e4ecea93822a41b17667ec4ad3e7250e08cf6011bb7d9865245df0091a530326",
+        "section": "alc.0",
+        "name": "Stitches",
+        "devName": "[VIRTUAL]1 x Stitches for 300 MtxCurrency",
+        "itemNames": [
+          "Stitches"
+        ],
+        "finalPrice": 300,
+        "regularPrice": 300,
+        "outDate": "2026-12-14T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/bid_190_streetgothfemale/featured.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/bf997b24f703dc0e2cfc524804982fdc812fa0dd8e74cdc73b1972acd095fd87",
+        "section": "Winter Legends",
+        "name": "Field Surgeon",
+        "devName": "[VIRTUAL]1 x Field Surgeon, 1 x Gurney Gear for -1 MtxCurrency",
+        "itemNames": [
+          "Field Surgeon",
+          "Gurney Gear"
+        ],
+        "finalPrice": 1500,
+        "regularPrice": 1500,
+        "outDate": "2026-12-10T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/81a4fdcd7d901a4f/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/8a9992271d69a0798defe7a173323e3b54368230e580194b0abfe765727a4373",
+        "section": "The Incredibles",
+        "name": "Frozone's Stunt",
+        "devName": "[VIRTUAL]1 x Frozone's Stunt for 300 MtxCurrency",
+        "itemNames": [
+          "Frozone's Stunt"
+        ],
+        "finalPrice": 300,
+        "regularPrice": 300,
+        "outDate": "2026-12-11T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/3ec54f446c697772/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/275a4885202adb90563bfbec086922b6c1919fb1dc706eb25e41c332b6d0b0e5",
+        "section": "Locker Heat",
+        "name": "Lil Louie",
+        "devName": "[VIRTUAL]1 x Lil Louie for 400 MtxCurrency",
+        "itemNames": [
+          "Lil Louie"
+        ],
+        "finalPrice": 400,
+        "regularPrice": 400,
+        "outDate": "2026-12-09T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/1d932da72741897c/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/16a3fb3e0cf264f1ecd65dfd4c1d9f777fcd4fd16459e323ed78a859aca480f3",
+        "section": "Locker Heat",
+        "name": "Wolves - Selena Gomez w/ Marshmello",
+        "devName": "[VIRTUAL]1 x Wolves for 500 MtxCurrency",
+        "itemNames": [
+          "Wolves - Selena Gomez w/ Marshmello"
+        ],
+        "finalPrice": 500,
+        "regularPrice": 500,
+        "outDate": "2026-12-09T23:59:59.999Z",
+        "imageUrl": "https://cdn.fortnite-api.com/tracks/3b2d1f0ba5b25a97.jpg",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/b763f852d540899a796ee95bf200ed49b0838bdaeb06402c5fa0e10790bbb6e8",
+        "section": "Winter Legends",
+        "name": "Flatliner",
+        "devName": "[VIRTUAL]1 x Flatliner for 800 MtxCurrency",
+        "itemNames": [
+          "Flatliner"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-10T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/6f64f4d551c4c047/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/2df43144157c7dbe950807cacd0118b341081b4bef347b6061d99b20ce2839cb",
+        "section": "SypherPK",
+        "name": "Sypher's Scimitar",
+        "devName": "[VIRTUAL]1 x Sypher's Scimitar for 800 MtxCurrency",
+        "itemNames": [
+          "Sypher's Scimitar"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-10T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/06e6d0ac954aa9d9/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/8530297e625241ca1c43f2853937d1b357fbf1221902e432fca94f0e3757bf50",
+        "section": "South Park",
+        "name": "Professor Chaos' Cape",
+        "devName": "[VIRTUAL]1 x Professor Chaos' Cape for 300 MtxCurrency",
+        "itemNames": [
+          "Professor Chaos' Cape"
+        ],
+        "finalPrice": 300,
+        "regularPrice": 300,
+        "outDate": "2026-12-12T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f77f4114feeee842/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/309e47e57a9187d664b1780ce45c25023071461ce12bfb7c90fa2eb3a581fbd5",
+        "section": "No Sweat",
+        "name": "Renegade",
+        "devName": "[VIRTUAL]1 x Renegade for 800 MtxCurrency",
+        "itemNames": [
+          "Renegade"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-14T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/007e7c2b8d60db38/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/dee30dc9fc0818539360a282acbabbe031192d1816c0e56e0f0d18bc8cc70f1d",
+        "section": "The Incredibles",
+        "name": "The Incredible Bundle",
+        "devName": "[VIRTUAL]1 x Mr. Incredible, 1 x Mrs. Incredible, 1 x Frozone, 1 x Omni-Head, 1 x Drill-Bit Souvenir, 1 x Frozone's Shield, 1 x Omni-Claw, 1 x Drill-Bit Destroyer, 1 x Frozone's Shield, 1 x Lil' Battle Robot, 1 x Frozone's Stunt for -1 MtxCurrency",
+        "itemNames": [
+          "Mr. Incredible",
+          "Mrs. Incredible",
+          "Frozone",
+          "Omni-Head",
+          "Drill-Bit Souvenir",
+          "Frozone's Shield",
+          "Omni-Claw",
+          "Drill-Bit Destroyer",
+          "Frozone's Shield",
+          "Lil' Battle Robot",
+          "Frozone's Stunt"
+        ],
+        "finalPrice": 3500,
+        "regularPrice": 7200,
+        "outDate": "2026-12-11T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/6524d2524d21bdc3/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/22444a1bce6c41248085d941b7cf61e041458280798e5f3f03fb0bf560b7422d",
+        "section": "alc.0",
+        "name": "Shackled Stone",
+        "devName": "[VIRTUAL]1 x Shackled Stone for 800 MtxCurrency",
+        "itemNames": [
+          "Shackled Stone"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-09T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/bid_137_evilcowboy/featured.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/365932077660627769ecf5868912ed856e624cd516cd46a4e474c336d235a6d4",
+        "section": "alc.0",
+        "name": "Oni's Curse",
+        "devName": "[VIRTUAL]1 x Oni's Curse for 600 MtxCurrency",
+        "itemNames": [
+          "Oni's Curse"
+        ],
+        "finalPrice": 600,
+        "regularPrice": 600,
+        "outDate": "2026-12-10T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/backpack_headset/featured.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/ffa58f604cca1b71428430db2799d2df10c323ccedc60fcb589059348e32165e",
+        "section": "The Incredibles",
+        "name": "Mrs. Incredible",
+        "devName": "[VIRTUAL]1 x Mrs. Incredible, 1 x Drill-Bit Souvenir for -1 MtxCurrency",
+        "itemNames": [
+          "Mrs. Incredible",
+          "Drill-Bit Souvenir"
+        ],
+        "finalPrice": 1500,
+        "regularPrice": 1500,
+        "outDate": "2026-12-11T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/8c1ad096a1e37f32/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/658b050583796ba0eec2122023e86d7c9169e930ceb594d5354b731b514f7990",
+        "section": "The Incredibles",
+        "name": "The Incredibile",
+        "devName": "[VIRTUAL]1 x The Incredibile, 1 x Modern Super Suit, 1 x Frozone, 1 x Incrediwheel for -1 MtxCurrency",
+        "itemNames": [
+          "The Incredibile",
+          "Modern Super Suit",
+          "Frozone",
+          "Incrediwheel"
+        ],
+        "finalPrice": 1800,
+        "regularPrice": 1800,
+        "outDate": "2026-12-11T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/e03e80127a3496f2/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/0bd0969951a28d15362a320b6300a6a877b7c3e96dcf189c41b89626993c914d",
+        "section": "alc.0",
+        "name": "Care Package",
+        "devName": "[VIRTUAL]1 x Care Package for 300 MtxCurrency",
+        "itemNames": [
+          "Care Package"
+        ],
+        "finalPrice": 300,
+        "regularPrice": 300,
+        "outDate": "2026-12-10T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/bid_109_medicmale/featured.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/c8c5fc3ea810a139d1e45211a54e2ae455ed1252138ccc8263db50fd33717a84",
+        "section": "Locker Heat",
+        "name": "Lucien West Bundle",
+        "devName": "[VIRTUAL]1 x Lucien West, 1 x Lil Louie, 1 x Westward Star, 1 x High Stakes Protector, 1 x High Stakes Club Reunited for -1 MtxCurrency",
+        "itemNames": [
+          "Lucien West",
+          "Lil Louie",
+          "Westward Star",
+          "High Stakes Protector",
+          "High Stakes Club Reunited"
+        ],
+        "finalPrice": 1700,
+        "regularPrice": 2300,
+        "outDate": "2026-12-09T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/c0901943d4ec3e69/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/189b0e2066530b0a04a904278975f340de18be98987abd1a8bbe3fd345b2b49a",
+        "section": "alc.0",
+        "name": "Drill-Bit Souvenir",
+        "devName": "[VIRTUAL]1 x Drill-Bit Souvenir for 200 MtxCurrency",
+        "itemNames": [
+          "Drill-Bit Souvenir"
+        ],
+        "finalPrice": 200,
+        "regularPrice": 200,
+        "outDate": "2026-12-11T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/backpack_nutmegmayo/featured.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/96c74ba44d8bff399872e39adac044b0eb3938478fee1c0aabae470852639cee",
+        "section": "The Sidekick Squad",
+        "name": "Fox Fur Nebula",
+        "devName": "[VIRTUAL]1 x Fox Fur Nebula for 1200 MtxCurrency",
+        "itemNames": [
+          "Fox Fur Nebula"
+        ],
+        "finalPrice": 1200,
+        "regularPrice": 1200,
+        "outDate": "2026-12-21T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/19bf156d0c45fd42/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/c25216c860b6efdd843b36a9edc5348f073c34ef97dac06a95f452fd9eefe7a0",
+        "section": "Locker Heat",
+        "name": "Siege Axe",
+        "devName": "[VIRTUAL]1 x Siege Axe for 800 MtxCurrency",
+        "itemNames": [
+          "Siege Axe"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-12T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/10df690c4c6a8521/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/4ea6ba1191bc463c59baecc3ed3cfd91185b327dd15edf0eaa22288d50430fba",
+        "section": "No Sweat",
+        "name": "Surf Witch",
+        "devName": "[VIRTUAL]1 x Surf Witch, 1 x Starpower for -1 MtxCurrency",
+        "itemNames": [
+          "Surf Witch",
+          "Starpower"
+        ],
+        "finalPrice": 1200,
+        "regularPrice": 1200,
+        "outDate": "2026-12-14T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/512b67cc68533101/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/da541898159277b85602ba9ab46c5a3412dddfa0c4d975ef685ad5be8ded14de",
+        "section": "No Sweat",
+        "name": "Red Knight",
+        "devName": "[VIRTUAL]1 x Red Knight, 1 x Red Shield for -1 MtxCurrency",
+        "itemNames": [
+          "Red Knight",
+          "Red Shield"
+        ],
+        "finalPrice": 2000,
+        "regularPrice": 2000,
+        "outDate": "2026-12-14T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/e7660e625af00185/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/6a522a183efbc46f577f64827c8fc9f2adfc65080577757a2e1bc8c1a7b40b9a",
+        "section": "alc.0",
+        "name": "GMC Sierra 2500 AT4X (Off-Road)",
+        "devName": "[VIRTUAL]1 x GMC Sierra 2500 AT4X (Off-Road) for 400 MtxCurrency",
+        "itemNames": [
+          "GMC Sierra 2500 AT4X (Off-Road)"
+        ],
+        "finalPrice": 400,
+        "regularPrice": 400,
+        "outDate": "2026-12-14T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/cars/wheel_condormotor02/large.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/a82c993c14c6dd7e83a2f4efed83268a3761630195fe1814fb7199d920b9ee00",
+        "section": "Locker Heat",
+        "name": "Barricade Bundle",
+        "devName": "[VIRTUAL]1 x Barricade, 1 x Barricade Pack, 1 x Siege Axe for -1 MtxCurrency",
+        "itemNames": [
+          "Barricade",
+          "Barricade Pack",
+          "Siege Axe"
+        ],
+        "finalPrice": 1500,
+        "regularPrice": 2400,
+        "outDate": "2026-12-12T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/df45c7e8707e08d2/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/c939d85cb45fd9833c038b24ba6c577d3b42a0ff1ebfad94285c807e73d634ec",
+        "section": "No Sweat",
+        "name": "Star Wand",
+        "devName": "[VIRTUAL]1 x Star Wand for 800 MtxCurrency",
+        "itemNames": [
+          "Star Wand"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-14T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/236cdcebb3eb309c/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/0031379695baf748c1769a7a28fd9cdc9d6757442dd53f4f532b62d1f502eb05",
+        "section": "Locker Heat",
+        "name": "Wolves Bundle",
+        "devName": "[VIRTUAL]1 x Moon Punk Ione, 1 x Wolves for -1 MtxCurrency",
+        "itemNames": [
+          "Moon Punk Ione",
+          "Wolves - Selena Gomez w/ Marshmello"
+        ],
+        "finalPrice": 1100,
+        "regularPrice": 1300,
+        "outDate": "2026-12-09T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/3f6ee425191dba52/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/825b279781b37e1f437e6f28bc10908a9391870d9d2c8495d2e42ab9d7672696",
+        "section": "South Park",
+        "name": "Kyle's Warrior Wings",
+        "devName": "[VIRTUAL]1 x Kyle's Warrior Wings for 300 MtxCurrency",
+        "itemNames": [
+          "Kyle's Warrior Wings"
+        ],
+        "finalPrice": 300,
+        "regularPrice": 300,
+        "outDate": "2026-12-12T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/2730ae0a82b2baf0/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/0bc9b9395b1d83b0f308221f806cc975e31f2ac9dc9ddbb05f385db49f52e24d",
+        "section": "South Park",
+        "name": "Gonna Have Myself A Time Bundle",
+        "devName": "[VIRTUAL]1 x Eric Cartman, 1 x Cartman's Frog, 1 x Butters Stotch, 1 x Professor Chaos' Cape, 1 x Kenny McCormick, 1 x Princess Kenny's Bearicorn, 1 x Kyle Broflovski, 1 x Kyle's Warrior Wings, 1 x Stan Marsh, 1 x Stan's Derby Entry, 1 x Alien Experiment, 1 x The Bus Stop, 1 x Kyle's Cardboard Sword, 1 x AWESOM-O Crowbar, 1 x Stan's Bus Stop Sign, 1 x Butters' Hammer of Chaos, 1 x Princess Kenny's Royal Scepter for -1 MtxCurrency",
+        "itemNames": [
+          "Eric Cartman",
+          "Cartman's Frog",
+          "Butters Stotch",
+          "Professor Chaos' Cape",
+          "Kenny McCormick",
+          "Princess Kenny's Bearicorn",
+          "Kyle Broflovski",
+          "Kyle's Warrior Wings",
+          "Stan Marsh",
+          "Stan's Derby Entry",
+          "Alien Experiment",
+          "The Bus Stop",
+          "Kyle's Cardboard Sword",
+          "AWESOM-O Crowbar",
+          "Stan's Bus Stop Sign",
+          "Butters' Hammer of Chaos",
+          "Princess Kenny's Royal Scepter"
+        ],
+        "finalPrice": 4000,
+        "regularPrice": 10800,
+        "outDate": "2026-12-12T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f6d544ffe6bf8061/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/21e9bb2164af7ea0639d922837c36e5d0b03b345bc9fcbd6b2ba53d7406ec47f",
+        "section": "South Park",
+        "name": "Princess Kenny's Bearicorn",
+        "devName": "[VIRTUAL]1 x Princess Kenny's Bearicorn for 300 MtxCurrency",
+        "itemNames": [
+          "Princess Kenny's Bearicorn"
+        ],
+        "finalPrice": 300,
+        "regularPrice": 300,
+        "outDate": "2026-12-12T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/9da7dc23292b5067/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/0c5a57836b59a83c45f7bec091f9776d3732439553031a6f463a83be0c759697",
+        "section": "Locker Heat",
+        "name": "Lucien West",
+        "devName": "[VIRTUAL]1 x Lucien West, 1 x Lil Louie for -1 MtxCurrency",
+        "itemNames": [
+          "Lucien West",
+          "Lil Louie"
+        ],
+        "finalPrice": 1200,
+        "regularPrice": 1200,
+        "outDate": "2026-12-09T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/8d0cacca810e71a5/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/15e1a227411695535f8ffa388799bdb9922b288f9aaee3308d0ad0c534f233b7",
+        "section": "No Sweat",
+        "name": "Par Patroller",
+        "devName": "[VIRTUAL]1 x Par Patroller for 800 MtxCurrency",
+        "itemNames": [
+          "Par Patroller"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-14T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/c50a070dbfd63df3/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/9d1e03c79c69f7f4208151e196062c01831406400db65e0ee957e999a2099028",
+        "section": "alc.0",
+        "name": "Spiked Shell",
+        "devName": "[VIRTUAL]1 x Spiked Shell for 300 MtxCurrency",
+        "itemNames": [
+          "Spiked Shell"
+        ],
+        "finalPrice": 300,
+        "regularPrice": 300,
+        "outDate": "2026-12-10T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/bid_351_futurebikerwhite/featured.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/24211434bb96e5ea7851191e640719f66ef161f45525a82fda4900d9d31a9bd2",
+        "section": "alc.0",
+        "name": "Skull of Keleritas",
+        "devName": "[VIRTUAL]1 x Skull of Keleritas for 400 MtxCurrency",
+        "itemNames": [
+          "Skull of Keleritas"
+        ],
+        "finalPrice": 400,
+        "regularPrice": 400,
+        "outDate": "2026-12-14T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/bid_a_040_bariumfemale/featured.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/04b87d7eefe8fbc137680fd01cbcb4861931a2a024aa343687bc9d78c13edb32",
+        "section": "Winter Legends",
+        "name": "Triage Trooper",
+        "devName": "[VIRTUAL]1 x Triage Trooper, 1 x Care Package for -1 MtxCurrency",
+        "itemNames": [
+          "Triage Trooper",
+          "Care Package"
+        ],
+        "finalPrice": 1500,
+        "regularPrice": 1500,
+        "outDate": "2026-12-10T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/7facdd5ef380b8a6/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/8d0e9e1e0ab4163cb178a96a43c872986a98cd951c44786f4825ae18ec99f59e",
+        "section": "alc.0",
+        "name": "Gurney Gear",
+        "devName": "[VIRTUAL]1 x Gurney Gear for 300 MtxCurrency",
+        "itemNames": [
+          "Gurney Gear"
+        ],
+        "finalPrice": 300,
+        "regularPrice": 300,
+        "outDate": "2026-12-10T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/bid_110_medicfemale/featured.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/3749929f7e3bf28a5850626c94eeee8613bcf20b92f4148c1ea442b7db8a082d",
+        "section": "The Incredibles",
+        "name": "Frozone's Super Blast",
+        "devName": "[VIRTUAL]1 x Frozone's Super Blast for -1 MtxCurrency",
+        "itemNames": [
+          "Frozone's Super Blast"
+        ],
+        "finalPrice": 400,
+        "regularPrice": 400,
+        "outDate": "2026-12-11T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/9526952099bbbb7c/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/e3db40939ad8d7dd98d46375b563ec16a8daa97a519a05554cef4d96e9d26aa0",
+        "section": "Locker Heat",
+        "name": "Side Stride",
+        "devName": "[VIRTUAL]1 x Side Stride for 200 MtxCurrency",
+        "itemNames": [
+          "Side Stride"
+        ],
+        "finalPrice": 200,
+        "regularPrice": 200,
+        "outDate": "2026-12-09T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/e713ea5e0ffd98b6/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/13ca83a7d1acb2a425985b0c7602ff67f33a5a4230d3adaf4b67c00161925045",
+        "section": "alc.0",
+        "name": "Starpower",
+        "devName": "[VIRTUAL]1 x Starpower for 400 MtxCurrency",
+        "itemNames": [
+          "Starpower"
+        ],
+        "finalPrice": 400,
+        "regularPrice": 400,
+        "outDate": "2026-12-14T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/bid_558_punkdevilsummer/featured.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "added",
+      "offer": {
+        "offerId": "v2:/04263c6b833fa2483fc8b9b1d135df9fbf136274e20a60c4330c31a72979ef45",
+        "section": "The Sidekick Squad",
+        "name": "Phantom Guffpup",
+        "devName": "[VIRTUAL]1 x Phantom Guffpup for 1200 MtxCurrency",
+        "itemNames": [
+          "Phantom Guffpup"
+        ],
+        "finalPrice": 1200,
+        "regularPrice": 1200,
+        "outDate": "2026-12-21T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ee1b08aba191e00f/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/301b96f3da8f960ad352a3d7b3fe1c712340778c2c2e060e812a776bcfd2c7e9",
+        "section": "alc.0",
+        "name": "Rat Lantern",
+        "devName": "[VIRTUAL]1 x Rat Lantern for 300 MtxCurrency",
+        "itemNames": [
+          "Rat Lantern"
+        ],
+        "finalPrice": 300,
+        "regularPrice": 300,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/bid_463_streetrat/featured.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/d5ce4217ee40dde7cd2e701488b43b67798759a3de3c8986331e337fed475f9f",
+        "section": "Boundless",
+        "name": "Firebrand",
+        "devName": "[VIRTUAL]1 x Firebrand, 1 x Acrid for -1 MtxCurrency",
+        "itemNames": [
+          "Firebrand",
+          "Acrid"
+        ],
+        "finalPrice": 1800,
+        "regularPrice": 1800,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/7ec3da7075e3babc/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/bdb3ed6b2080e85e5d801708676446a35481ee3f7031987633becb19f21d385b",
+        "section": "alc.0",
+        "name": "Double Fang",
+        "devName": "[VIRTUAL]1 x Double Fang for 300 MtxCurrency",
+        "itemNames": [
+          "Double Fang"
+        ],
+        "finalPrice": 300,
+        "regularPrice": 300,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/bid_540_python/featured.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/0e777e36e16ac4d890765153634b31997358c8754f44528aeae56998cf47e84d",
+        "section": "Star Wars",
+        "name": "The Mandalorian (Pen & Ink) Bundle",
+        "devName": "[VIRTUAL]1 x The Mandalorian (Pen & Ink), 1 x Beskar Spear, 1 x Beskar Mythosaur, 1 x Modified Beskar Hallikset, 1 x Modified Beskar Hallikset, 1 x Modified Beskar Hallikset, 1 x TIE Fighter Tow for -1 MtxCurrency",
+        "itemNames": [
+          "The Mandalorian (Pen & Ink)",
+          "Beskar Spear",
+          "Beskar Mythosaur",
+          "Modified Beskar Hallikset",
+          "Modified Beskar Hallikset",
+          "TIE Fighter Tow",
+          "Modified Beskar Hallikset"
+        ],
+        "finalPrice": 2000,
+        "regularPrice": 3600,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d74f312d1fe7ac7a/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/cf887cbd239cad6c1fb5bc0301aadc7b8f34bdb99f5edeeb8d0754d35934b18b",
+        "section": "Locker Heat",
+        "name": "Hedron",
+        "devName": "[VIRTUAL]1 x Hedron, 1 x Edge Case for -1 MtxCurrency",
+        "itemNames": [
+          "Hedron",
+          "Edge Case"
+        ],
+        "finalPrice": 1500,
+        "regularPrice": 1500,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/16d25ec91b2af4be/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/48de06f27588e76be090ebe2ebba6edaa5666a341c8fa17d9c2e0f119803bf54",
+        "section": "Winter Legends",
+        "name": "Snow Striker",
+        "devName": "[VIRTUAL]1 x Snow Striker for 800 MtxCurrency",
+        "itemNames": [
+          "Snow Striker"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/295b477a2fee33ac/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/1c74394d47c8029b7bf1cf9481f1b479287d26becaf3c759185a3e3bdcaf02f5",
+        "section": "Star Wars",
+        "name": "Grogu",
+        "devName": "[VIRTUAL]1 x Grogu for 600 MtxCurrency",
+        "itemNames": [
+          "Grogu"
+        ],
+        "finalPrice": 600,
+        "regularPrice": 600,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/0abc1d6de153ad37/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/65ea46d019c98bff1326cb56603f0720213172b00450f34b9628b545ed6ecd39",
+        "section": "Locker Heat",
+        "name": "Pick Axis",
+        "devName": "[VIRTUAL]1 x Pick Axis for 800 MtxCurrency",
+        "itemNames": [
+          "Pick Axis"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5a330be67bf1be86/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/364cb0c708e3b865edb86d1bee601cfb03562d83a95e6aeb983972ece401276f",
+        "section": "No Sweat",
+        "name": "Headlock",
+        "devName": "[VIRTUAL]1 x Headlock, 1 x Trappy for -1 MtxCurrency",
+        "itemNames": [
+          "Headlock",
+          "Trappy"
+        ],
+        "finalPrice": 1200,
+        "regularPrice": 1200,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/7d171053a56012da/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/d5fd2d68d12c2db30e70718a31ba393fa59750246ba31362c25ee2972913f667",
+        "section": "Winter Legends",
+        "name": "Arctic Intel",
+        "devName": "[VIRTUAL]1 x Arctic Intel for 800 MtxCurrency",
+        "itemNames": [
+          "Arctic Intel"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/3fba24babf4a1753/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/1aa5c18080df5cf40ae05a9d9f24f457bda13133de48f6521ca0cc055940e2ce",
+        "section": "Eminem",
+        "name": "Marshall Never More Bundle",
+        "devName": "[VIRTUAL]1 x Marshall Never More, 1 x Raven's Stare, 1 x Axe 'Bout Me, 1 x Raven Express, 1 x Mom's Spaghetti for -1 MtxCurrency",
+        "itemNames": [
+          "Marshall Never More",
+          "Raven's Stare",
+          "Axe 'Bout Me",
+          "Raven Express",
+          "Mom's Spaghetti"
+        ],
+        "finalPrice": 2000,
+        "regularPrice": 3200,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/aa3b9daa7edff9ec/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/4e7bf4f8fd9f24e730b4707bd6046fdefd2e6d2adc5a3ac870deaa353f2bea63",
+        "section": "alc.0",
+        "name": "Road Flair",
+        "devName": "[VIRTUAL]1 x Road Flair for 200 MtxCurrency",
+        "itemNames": [
+          "Road Flair"
+        ],
+        "finalPrice": 200,
+        "regularPrice": 200,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/bid_097_bikerfemale/featured.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/6d608465588ccc87adf1506fc6a0ad45cce7ed6bfcf9c20163706ba16fbd69b9",
+        "section": "Drake",
+        "name": "Drake Bundle",
+        "devName": "[VIRTUAL]1 x Drake, 1 x Hotline Backbling, 1 x Hotline Swing, 1 x Hotline Bling, 1 x TBD (SID_Placeholder_978) for -1 MtxCurrency",
+        "itemNames": [
+          "Drake",
+          "Hotline Backbling",
+          "Hotline Swing",
+          "Hotline Bling",
+          "NOKIA - Drake"
+        ],
+        "finalPrice": 2400,
+        "regularPrice": 3600,
+        "outDate": "2026-12-26T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/75c2bb0c0d2f8dbc/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/07b1e649c96903c44f999c8c39e5881a8db62ae41b5fc896ed21a9d2e8999b86",
+        "section": "Drake",
+        "name": "The Boy & Drizzy Bundle",
+        "devName": "[VIRTUAL]1 x The Boy, 1 x SINODA, 1 x Drizzy, 1 x Daddy GOAT, 1 x Burning Bridges, 1 x Owl Chain, 1 x The 6, 1 x The 6, 1 x The 6, 1 x TBD (SID_Placeholder_979) for -1 MtxCurrency",
+        "itemNames": [
+          "The Boy",
+          "SINODA",
+          "Drizzy",
+          "Daddy GOAT",
+          "Burning Bridges",
+          "Owl Chain",
+          "The 6",
+          "The 6",
+          "Princess - Drake",
+          "The 6"
+        ],
+        "finalPrice": 2800,
+        "regularPrice": 5300,
+        "outDate": "2026-12-26T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ff09e334656bbb29/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/4380aaf4d8bcf32df76086e91b4b971084be3a7ac7fa1fcdeb242f3c25a2c5bf",
+        "section": "Locker Heat",
+        "name": "Edge Factor Bundle",
+        "devName": "[VIRTUAL]1 x Hedron, 1 x Edge Case, 1 x Iso, 1 x Exploding Axis, 1 x Pick Axis, 1 x Multipoint Edge for -1 MtxCurrency",
+        "itemNames": [
+          "Hedron",
+          "Edge Case",
+          "Iso",
+          "Exploding Axis",
+          "Pick Axis",
+          "Multipoint Edge"
+        ],
+        "finalPrice": 2300,
+        "regularPrice": 4600,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/35f906359a1c05f8/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/dc89b7434ab3eb2b7546ea80d28c74337524f216805c75b3240105909b4420e7",
+        "section": "alc.0",
+        "name": "Porsche 911 GT3 RS (Pyro Red)",
+        "devName": "[VIRTUAL]1 x Porsche 911 GT3 RS (Pyro Red) for 400 MtxCurrency",
+        "itemNames": [
+          "Porsche 911 GT3 RS (Pyro Red)"
+        ],
+        "finalPrice": 400,
+        "regularPrice": 400,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/cars/wheel_rl160red/large.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/f34f78660ea8fd4b3bebca58b926414e6e800dd64128329798a28f03937e1235",
+        "section": "Winter Legends",
+        "name": "Icy Oath",
+        "devName": "[VIRTUAL]1 x Icy Oath for 500 MtxCurrency",
+        "itemNames": [
+          "Icy Oath"
+        ],
+        "finalPrice": 500,
+        "regularPrice": 500,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/fa2e5d1bde21a22b/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/80bbad8bf78a85206c3076372e58492f3f51c83568c59ec93e5d26cd69bf8e8c",
+        "section": "Winter Legends",
+        "name": "Holiday Mace",
+        "devName": "[VIRTUAL]1 x Holiday Mace for 800 MtxCurrency",
+        "itemNames": [
+          "Holiday Mace"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/32aea2b30627da85/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/cebbbf7263e4b3917136dca3bbaaf251f9417fa3882654d9bd3354e409224e14",
+        "section": "Eminem",
+        "name": "Slim Shady",
+        "devName": "[VIRTUAL]1 x Slim Shady, 1 x Shady Boombox for -1 MtxCurrency",
+        "itemNames": [
+          "Slim Shady",
+          "Shady Boombox"
+        ],
+        "finalPrice": 1900,
+        "regularPrice": 1900,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/dfdd38674f339fb6/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/453a529980a4fb981188b3cba792b498b4129c178776f04a8e787f9469b9602a",
+        "section": "Eminem",
+        "name": "Rap Monster",
+        "devName": "[VIRTUAL]1 x Rap Monster for 500 MtxCurrency",
+        "itemNames": [
+          "Rap Monster"
+        ],
+        "finalPrice": 500,
+        "regularPrice": 500,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/878885f15745957d/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/2a0f1abc70693608e035c87432e20fcb06b148a955d99b3eb328ff0cf20fba1f",
+        "section": "Eminem",
+        "name": "Raven Express",
+        "devName": "[VIRTUAL]1 x Raven Express for 800 MtxCurrency",
+        "itemNames": [
+          "Raven Express"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/cbf91c0ea73a2274/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/18cfa0e0c0644cc122000eb1e77809938c264d0cf84f785a8e8d42d1296c4de8",
+        "section": "No Sweat",
+        "name": "Chopper",
+        "devName": "[VIRTUAL]1 x Chopper, 1 x Road Flair for -1 MtxCurrency",
+        "itemNames": [
+          "Chopper",
+          "Road Flair"
+        ],
+        "finalPrice": 1200,
+        "regularPrice": 1200,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/847a54c1ecc2a404/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/2d1c47016cca7480175dc47eb9d0f2e07a7c3e70d89ebf545caabe82535b0544",
+        "section": "Locker Heat",
+        "name": "Multipoint Edge",
+        "devName": "[VIRTUAL]1 x Multipoint Edge for 800 MtxCurrency",
+        "itemNames": [
+          "Multipoint Edge"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/8e125ed0b58c18da/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/6baf06bf07c8fc8dfa9a4145d1aadf0208c9d0f8e4ddfd9dd4952eee995ce30b",
+        "section": "alc.0",
+        "name": "Shady Boombox",
+        "devName": "[VIRTUAL]1 x Shady Boombox for 400 MtxCurrency",
+        "itemNames": [
+          "Shady Boombox"
+        ],
+        "finalPrice": 400,
+        "regularPrice": 400,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/backpack_heavyroar/featured.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/7d52fca65faf8f1f6443782aab7880630ee33d4e907aa7559d372eb30004db46",
+        "section": "Boundless",
+        "name": "Polarity",
+        "devName": "[VIRTUAL]1 x Polarity, 1 x Web for -1 MtxCurrency",
+        "itemNames": [
+          "Polarity",
+          "Web"
+        ],
+        "finalPrice": 1800,
+        "regularPrice": 1800,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/cfd9da378073f441/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/0115f05d1611a1666b8485e2d8f16d7394ccd883674428dbe22e75bd29aedfd3",
+        "section": "Star Wars",
+        "name": "Beskar Spear",
+        "devName": "[VIRTUAL]1 x Beskar Spear for 800 MtxCurrency",
+        "itemNames": [
+          "Beskar Spear"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/9f4771bdc084b568/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/b3432c8157a49e3ae10f19937599b88ccd38682d5613e88dbb1040c9d3f981e2",
+        "section": "Winter Legends",
+        "name": "Hidden Hail Bundle",
+        "devName": "[VIRTUAL]1 x Chillout, 1 x Arctic Intel, 1 x Ice Stalker, 1 x Snow Striker for -1 MtxCurrency",
+        "itemNames": [
+          "Chillout",
+          "Arctic Intel",
+          "Ice Stalker",
+          "Snow Striker"
+        ],
+        "finalPrice": 2000,
+        "regularPrice": 3200,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/48e627afdddce1a5/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/93a5653780eb9717aeec1049bc7ffc3ab5b3f1522a416a9cd855e31b630123c6",
+        "section": "Star Wars",
+        "name": "Anakin Skywalker (Clone Wars)",
+        "devName": "[VIRTUAL]1 x Anakin Skywalker (Clone Wars), 1 x Model Delta-7B Aethersprite for -1 MtxCurrency",
+        "itemNames": [
+          "Anakin Skywalker (Clone Wars)",
+          "Model Delta-7B Aethersprite"
+        ],
+        "finalPrice": 1500,
+        "regularPrice": 1500,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/c846ed5ae55bff56/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/af542c845d7507f9ad9129c4cc267b51e8e524034e07af9099c329daada880ce",
+        "section": "Boundless",
+        "name": "Wanderlust",
+        "devName": "[VIRTUAL]1 x Wanderlust, 1 x Super Ducky for -1 MtxCurrency",
+        "itemNames": [
+          "Wanderlust",
+          "Super Ducky"
+        ],
+        "finalPrice": 1800,
+        "regularPrice": 1800,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/f3243c77d640d525/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/b72f30d95f85e8767489fab9ddd51a92e38d4d708ec5ebd33167c2ce5f5df9b5",
+        "section": "Winter Legends",
+        "name": "Ice Stalker",
+        "devName": "[VIRTUAL]1 x Ice Stalker for 800 MtxCurrency",
+        "itemNames": [
+          "Ice Stalker"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/aa58146ee53b6985/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/35487873c28c173f92de8cafd9630f9abcd1a187cc9504dbdb7f17e94c1bec0f",
+        "section": "Boundless",
+        "name": "The Mighty Volt",
+        "devName": "[VIRTUAL]1 x The Mighty Volt, 1 x Red Cyclo for -1 MtxCurrency",
+        "itemNames": [
+          "The Mighty Volt",
+          "Red Cyclo"
+        ],
+        "finalPrice": 1800,
+        "regularPrice": 1800,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/9a2a4135ee594f1e/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/220a933b1bf1156c0f353c6c01171adf39c32a2a00b98b89f087946838a6f656",
+        "section": "Star Wars",
+        "name": "Beskar Mythosaur",
+        "devName": "[VIRTUAL]1 x Beskar Mythosaur for 300 MtxCurrency",
+        "itemNames": [
+          "Beskar Mythosaur"
+        ],
+        "finalPrice": 300,
+        "regularPrice": 300,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/177ac376659bb601/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/256d93624556b6bc9ba6332441bec717159c56e0742b21ef1faf063173ef5057",
+        "section": "Winter Legends",
+        "name": "Icepick Snow Pack",
+        "devName": "[VIRTUAL]1 x Icepick Snow Pack for 200 MtxCurrency",
+        "itemNames": [
+          "Icepick Snow Pack"
+        ],
+        "finalPrice": 200,
+        "regularPrice": 200,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/fd184a8dd1249692/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/cb9c4263ea2ba160df926654d2d0f2a123d2af77ed375386119873eec2ea3ea0",
+        "section": "No Sweat",
+        "name": "Swift",
+        "devName": "[VIRTUAL]1 x Swift, 1 x Rat Lantern for -1 MtxCurrency",
+        "itemNames": [
+          "Swift",
+          "Rat Lantern"
+        ],
+        "finalPrice": 1200,
+        "regularPrice": 1200,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/6ca124a65b4b82d6/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/af053c2cda58fba8a9e8cfd2f657da32da19267d3b39331bd643625a7e53830f",
+        "section": "alc.0",
+        "name": "Trappy",
+        "devName": "[VIRTUAL]1 x Trappy for 200 MtxCurrency",
+        "itemNames": [
+          "Trappy"
+        ],
+        "finalPrice": 200,
+        "regularPrice": 200,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/bid_630_famine/featured.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/da04d80e2478a81161e34e6ee6248aaec32fd3349986adf1e31b5061ca25f26d",
+        "section": "alc.0",
+        "name": "Heart Grid",
+        "devName": "[VIRTUAL]1 x Heart Grid for 400 MtxCurrency",
+        "itemNames": [
+          "Heart Grid"
+        ],
+        "finalPrice": 400,
+        "regularPrice": 400,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/bid_434_neonanimalfemale/featured.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/dcc65539e9937ed9d6ff5ea02a0a5dacf5aafe5f8844b1292b6c5f360967a07d",
+        "section": "The Sidekick Squad",
+        "name": "Bobomi",
+        "devName": "[VIRTUAL]1 x Bobomi for 1200 MtxCurrency",
+        "itemNames": [
+          "Bobomi"
+        ],
+        "finalPrice": 1200,
+        "regularPrice": 1200,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/7b609ffdc6a33a21/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/2f989a2852071632b30b379184501461084ae6cb537cf676166da20305a6ec1a",
+        "section": "Eminem",
+        "name": "Mom's Spaghetti",
+        "devName": "[VIRTUAL]1 x Mom's Spaghetti for 400 MtxCurrency",
+        "itemNames": [
+          "Mom's Spaghetti"
+        ],
+        "finalPrice": 400,
+        "regularPrice": 400,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/9023df1bbbed3b2e/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/17c64742f4198adc0a1304137acc13e48d0fe5a25ceed6e5774256d476394998",
+        "section": "Star Wars",
+        "name": "Modified Beskar Hallikset",
+        "devName": "[VIRTUAL]1 x Modified Beskar Hallikset, 1 x Modified Beskar Hallikset, 1 x Modified Beskar Hallikset for 800 MtxCurrency",
+        "itemNames": [
+          "Modified Beskar Hallikset",
+          "Modified Beskar Hallikset",
+          "Modified Beskar Hallikset"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/e780b9e6f16ff091/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/fd20184ec76d7a072b82068088500a703aafbe3f202afcffba37606c5bfa71c0",
+        "section": "Star Wars",
+        "name": "TIE Fighter Tow",
+        "devName": "[VIRTUAL]1 x TIE Fighter Tow for 500 MtxCurrency",
+        "itemNames": [
+          "TIE Fighter Tow"
+        ],
+        "finalPrice": 500,
+        "regularPrice": 500,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/b621e460e7cfdbe9/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/fb0908eafb5c54c3d38b88972e58528a720d63f51f4794cc23f4a47f2468a15a",
+        "section": "Winter Legends",
+        "name": "Hailstorm",
+        "devName": "[VIRTUAL]1 x Hailstorm for 800 MtxCurrency",
+        "itemNames": [
+          "Hailstorm"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/48b6ce380f0e5776/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/03d5ba780d19fc413a8b6c27d165356f0360fc86629efb611f5f191c7ab463d3",
+        "section": "alc.0",
+        "name": "Porsche 911 GT3 RS",
+        "devName": "[VIRTUAL]1 x Porsche 911 GT3 RS for 400 MtxCurrency",
+        "itemNames": [
+          "Porsche 911 GT3 RS"
+        ],
+        "finalPrice": 400,
+        "regularPrice": 400,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/cars/wheel_rl160/large.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/d9684a1d869fbd4c904f48570b4bdde19719d07eaf7b7a9878851dd9ea27c9b5",
+        "section": "Eminem",
+        "name": "Rap Boy",
+        "devName": "[VIRTUAL]1 x Rap Boy for 1500 MtxCurrency",
+        "itemNames": [
+          "Rap Boy"
+        ],
+        "finalPrice": 1500,
+        "regularPrice": 1500,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ba2284178b634d80/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/61c09c5845d20718a96f5f64b17c1edd878e73bb732aafa1e6392b6ef38e3b94",
+        "section": "Star Wars",
+        "name": "Porsche 911 GT3 RS + Star Wars",
+        "devName": "[VIRTUAL]1 x Porsche 911 GT3 RS, 1 x Darth Vader, 1 x Darth Maul, 1 x Captain Phasma, 1 x Flames, 1 x Lightning, 1 x RL Grid, 1 x Speedsketch, 1 x Team Switcher, 1 x GT3 RS Signature, 1 x Stripes, 1 x Wings, 1 x Porsche 911 GT3 RS, 1 x Porsche 911 GT3 RS (Pyro Red) for -1 MtxCurrency",
+        "itemNames": [
+          "Porsche 911 GT3 RS",
+          "Darth Vader",
+          "Darth Maul",
+          "Captain Phasma",
+          "Flames",
+          "Lightning",
+          "RL Grid",
+          "Speedsketch",
+          "Team Switcher",
+          "GT3 RS Signature",
+          "Stripes",
+          "Wings",
+          "Porsche 911 GT3 RS",
+          "Porsche 911 GT3 RS (Pyro Red)"
+        ],
+        "finalPrice": 2800,
+        "regularPrice": 2800,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d46f7bb96b1d4b00/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/5b0e134963cc4780ca5e2ffc039e3e7c8b689977b58cf1934b3f17ccaa5b0ec2",
+        "section": "Star Wars",
+        "name": "Mortis Dagger",
+        "devName": "[VIRTUAL]1 x Mortis Dagger for 800 MtxCurrency",
+        "itemNames": [
+          "Mortis Dagger"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/1d19be2102dfe21b/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/a0b0b679f04c11a341d4be12e0c2bfff1c2d14c8c8a14f4eb0f783607e12fa68",
+        "section": "No Sweat",
+        "name": "Folly",
+        "devName": "[VIRTUAL]1 x Folly, 1 x Folly's Heartcase for -1 MtxCurrency",
+        "itemNames": [
+          "Folly",
+          "Folly's Heartcase"
+        ],
+        "finalPrice": 1200,
+        "regularPrice": 1200,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/3cd06b31df32667e/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/0b07272060a0aa655be1459ced69e6bcaf6413ca686560e7a5b24fba4b2dbb5b",
+        "section": "The Sidekick Squad",
+        "name": "Mothman Jr.",
+        "devName": "[VIRTUAL]1 x Mothman Jr. for 1200 MtxCurrency",
+        "itemNames": [
+          "Mothman Jr."
+        ],
+        "finalPrice": 1200,
+        "regularPrice": 1200,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/fb1e008deb625994/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/3b140558f0185ab0110527b574c30d04e4a1c69b905d91b6e14cfe1ef7e5cf78",
+        "section": "No Sweat",
+        "name": "NITE Unit Sniper",
+        "devName": "[VIRTUAL]1 x NITE Unit Sniper for 800 MtxCurrency",
+        "itemNames": [
+          "NITE Unit Sniper"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/9cc6e84ed7f04341/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/11aca57df3be3b8b40c229b8183855b24e9876580542c8d9dc2080be3ae5e69e",
+        "section": "Winter Legends",
+        "name": "Chill Count",
+        "devName": "[VIRTUAL]1 x Chill Count for 800 MtxCurrency",
+        "itemNames": [
+          "Chill Count"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d95b940863d31097/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/8cce1ba0b4d4da1f7a9ad82152fc695edd33fb0d42900336e33352700cfe054f",
+        "section": "Boundless",
+        "name": "Hypersonic",
+        "devName": "[VIRTUAL]1 x Hypersonic, 1 x Bonedog for -1 MtxCurrency",
+        "itemNames": [
+          "Hypersonic",
+          "Bonedog"
+        ],
+        "finalPrice": 1800,
+        "regularPrice": 1800,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/725b12e7c2b23044/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/9db9172f040099f631c6cdb6d630132b50b2b56613bbbe0685136645841c44ab",
+        "section": "Star Wars",
+        "name": "Improvised Battle Staff",
+        "devName": "[VIRTUAL]1 x Improvised Battle Staff for 500 MtxCurrency",
+        "itemNames": [
+          "Improvised Battle Staff"
+        ],
+        "finalPrice": 500,
+        "regularPrice": 500,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/3910b18f909ac17b/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/4ef5536f9066e7874dab955af823a210f181403b73eb925d9a1914a42507ec7e",
+        "section": "Star Wars",
+        "name": "Rotta the Huttlet",
+        "devName": "[VIRTUAL]1 x Rotta the Huttlet for 600 MtxCurrency",
+        "itemNames": [
+          "Rotta the Huttlet"
+        ],
+        "finalPrice": 600,
+        "regularPrice": 600,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/9aee074ac6b3954b/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/dc0af5e82dd187e6df23359ba99bbaa0c32ede9c778402cb18016915265e7b83",
+        "section": "Eminem",
+        "name": "Shady Double Saw",
+        "devName": "[VIRTUAL]1 x Shady Double Saw for 800 MtxCurrency",
+        "itemNames": [
+          "Shady Double Saw"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/926590bd150e5f03/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/24558aa09012a9f1d62524fbcb7c9e8a6e9ac9759210f51ee0c8408860269e2a",
+        "section": "No Sweat",
+        "name": "Scarlet Serpent",
+        "devName": "[VIRTUAL]1 x Scarlet Serpent, 1 x Double Fang for -1 MtxCurrency",
+        "itemNames": [
+          "Scarlet Serpent",
+          "Double Fang"
+        ],
+        "finalPrice": 1200,
+        "regularPrice": 1200,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/6fa59316cfdf0ccb/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/96058a2a1b7e166fc5fa6e5accf4e989c26903fe06546ae84eda17b546e33605",
+        "section": "No Sweat",
+        "name": "SHADOW Enforcer",
+        "devName": "[VIRTUAL]1 x SHADOW Enforcer for 800 MtxCurrency",
+        "itemNames": [
+          "SHADOW Enforcer"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/917428a493f21d02/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/cd0464a57396b4bb6fb55acd89d625ed76b42006deaaafe37448f2b45e927182",
+        "section": "Drake",
+        "name": "Drake",
+        "devName": "[VIRTUAL]1 x Drake, 1 x Hotline Backbling for -1 MtxCurrency",
+        "itemNames": [
+          "Drake",
+          "Hotline Backbling"
+        ],
+        "finalPrice": 1800,
+        "regularPrice": 1800,
+        "outDate": "2026-12-26T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5099c2ea53963bd3/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/338a275e542db274983f1986cd93e44c609e6341a29e53596450689f44e00435",
+        "section": "Boundless",
+        "name": "Hunter",
+        "devName": "[VIRTUAL]1 x Hunter, 1 x Mighty Spider for -1 MtxCurrency",
+        "itemNames": [
+          "Hunter",
+          "Mighty Spider"
+        ],
+        "finalPrice": 1800,
+        "regularPrice": 1800,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/e559edafc1be6a22/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/a980614b9a193ffdebad9f51a372cae2f97b06b9823299e324b3c31876d8324a",
+        "section": "Locker Heat",
+        "name": "Bunnywolf",
+        "devName": "[VIRTUAL]1 x Bunnywolf, 1 x Heart Grid for -1 MtxCurrency",
+        "itemNames": [
+          "Bunnywolf",
+          "Heart Grid"
+        ],
+        "finalPrice": 1500,
+        "regularPrice": 1500,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/0f1910b341f3d940/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/51e468abc5d86db5199b508d2257f88ec5f97f3dff4a474a0b5b5a446340d90d",
+        "section": "alc.0",
+        "name": "Folly's Heartcase",
+        "devName": "[VIRTUAL]1 x Folly's Heartcase for 200 MtxCurrency",
+        "itemNames": [
+          "Folly's Heartcase"
+        ],
+        "finalPrice": 200,
+        "regularPrice": 200,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/backpack_amour/featured.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/3c0e47aad1b147cef12908876e9c4cde60f98f9b271b02c61b8744562d7f1e8a",
+        "section": "alc.0",
+        "name": "Raven's Stare",
+        "devName": "[VIRTUAL]1 x Raven's Stare for 300 MtxCurrency",
+        "itemNames": [
+          "Raven's Stare"
+        ],
+        "finalPrice": 300,
+        "regularPrice": 300,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/backpack_bravebuild/featured.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/61ad3dfe01af732dfbb996a02b39147320bcc9da0424c39aaaa3d09664470c5c",
+        "section": "Boundless",
+        "name": "Backlash",
+        "devName": "[VIRTUAL]1 x Backlash, 1 x Nightmare for -1 MtxCurrency",
+        "itemNames": [
+          "Backlash",
+          "Nightmare"
+        ],
+        "finalPrice": 1800,
+        "regularPrice": 1800,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/225d29b269de6b8b/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/cb946669798e6bf2860a43e7998d60d2b7e8b90ebf9c0827c7fec1d677a27ced",
+        "section": "Star Wars",
+        "name": "Darth Maul Wheels",
+        "devName": "[VIRTUAL]1 x Darth Maul for -1 MtxCurrency",
+        "itemNames": [
+          "Darth Maul"
+        ],
+        "finalPrice": 400,
+        "regularPrice": 400,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/322010fc8397ec27/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/340fed9b6159bb6886e07b28d3d7ade95c4db20a2b5bcda527d6176966845ee0",
+        "section": "Winter Legends",
+        "name": "Snow Sniper",
+        "devName": "[VIRTUAL]1 x Snow Sniper for 800 MtxCurrency",
+        "itemNames": [
+          "Snow Sniper"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ccad0434890ba018/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/fe4280f88c12a6652228fb332ba3ccf2b80b799c1553ea22baa557d4046cbcf7",
+        "section": "Winter Legends",
+        "name": "Alpine Lexa & Chilly Bundle",
+        "devName": "[VIRTUAL]1 x Alpine Lexa, 1 x Icepick Snow Pack, 1 x Frozen Oath Picks, 1 x Icy Oath, 1 x Chilly, 1 x Emergency Carrot, 1 x Holiday Mace for -1 MtxCurrency",
+        "itemNames": [
+          "Alpine Lexa",
+          "Icepick Snow Pack",
+          "Frozen Oath Picks",
+          "Icy Oath",
+          "Chilly",
+          "Emergency Carrot",
+          "Holiday Mace"
+        ],
+        "finalPrice": 2200,
+        "regularPrice": 4500,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/b211d84547321878/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/3ce73a071e9fef169cb3b7dec7b31ab9b1139adf4a4e1ed629ffe4ebf0a1a3c5",
+        "section": "Winter Legends",
+        "name": "Alpine Lexa",
+        "devName": "[VIRTUAL]1 x Alpine Lexa, 1 x Icepick Snow Pack for -1 MtxCurrency",
+        "itemNames": [
+          "Alpine Lexa",
+          "Icepick Snow Pack"
+        ],
+        "finalPrice": 1200,
+        "regularPrice": 1200,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/3d0414f9e44e544e/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/58038449e83a1e7f294a28fade60610ac0a11a88db782a231c6bded6c2fd952d",
+        "section": "Boundless",
+        "name": "Super Charged",
+        "devName": "[VIRTUAL]1 x Super Charged for 500 MtxCurrency",
+        "itemNames": [
+          "Super Charged"
+        ],
+        "finalPrice": 500,
+        "regularPrice": 500,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/2b1752b6cdb3c7f1/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/a9e39fbc5d8547eb486c3c3b179dde709a362fbe26dbea8ac2883c80e26d4df3",
+        "section": "Star Wars",
+        "name": "Model Delta-7B Aethersprite",
+        "devName": "[VIRTUAL]1 x Model Delta-7B Aethersprite for 400 MtxCurrency",
+        "itemNames": [
+          "Model Delta-7B Aethersprite"
+        ],
+        "finalPrice": 400,
+        "regularPrice": 400,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/3d6a925dc85cefcb/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/e9177a1d9b6ce234034bf6b5ec2a837087f496826f4350b14f3df0f9096ecad1",
+        "section": "Star Wars",
+        "name": "The Mandalorian (Pen & Ink)",
+        "devName": "[VIRTUAL]1 x The Mandalorian (Pen & Ink), 1 x Beskar Mythosaur for -1 MtxCurrency",
+        "itemNames": [
+          "The Mandalorian (Pen & Ink)",
+          "Beskar Mythosaur"
+        ],
+        "finalPrice": 1500,
+        "regularPrice": 1500,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/0c54c3ad6bb395d5/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/829dccb1f6bff5f281ac1b78eb5a3a4c874414e2b4cdff38d49533f51cc9ae5c",
+        "section": "Winter Legends",
+        "name": "Emergency Carrot",
+        "devName": "[VIRTUAL]1 x Emergency Carrot for 200 MtxCurrency",
+        "itemNames": [
+          "Emergency Carrot"
+        ],
+        "finalPrice": 200,
+        "regularPrice": 200,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/c7169424585eb993/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/97418afc11d7fec459ee228ecc276546c0d1fae70083fca7aa61ef7eac749761",
+        "section": "Winter Legends",
+        "name": "Snowy Stealth Bundle",
+        "devName": "[VIRTUAL]1 x Chill Count, 1 x Ice Intercept, 1 x Hailstorm, 1 x Snow Sniper for -1 MtxCurrency",
+        "itemNames": [
+          "Chill Count",
+          "Ice Intercept",
+          "Hailstorm",
+          "Snow Sniper"
+        ],
+        "finalPrice": 2000,
+        "regularPrice": 3200,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/446ba0ae0ed867e7/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/13b5387e06aa592ed4e3bf39e368a260418ea5cfdd194130f641261304c6447c",
+        "section": "Locker Heat",
+        "name": "LLion",
+        "devName": "[VIRTUAL]1 x LLion, 1 x Diamond Grid for -1 MtxCurrency",
+        "itemNames": [
+          "LLion",
+          "Diamond Grid"
+        ],
+        "finalPrice": 1500,
+        "regularPrice": 1500,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/2e3a52b3985934b9/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/05eb0fd70c8230d1ceb31b738a98083c5433734cb246653a56b9c92581c001a7",
+        "section": "Drake",
+        "name": "The Boy",
+        "devName": "[VIRTUAL]1 x The Boy, 1 x SINODA for -1 MtxCurrency",
+        "itemNames": [
+          "The Boy",
+          "SINODA"
+        ],
+        "finalPrice": 1500,
+        "regularPrice": 1500,
+        "outDate": "2026-12-26T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/3c4e42cdc5ad9192/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/134fabf4952b6f61cfb8cefdd47d5561f19aa7b4f7be73b381b43ee672c19aa6",
+        "section": "alc.0",
+        "name": "Edge Case",
+        "devName": "[VIRTUAL]1 x Edge Case for 400 MtxCurrency",
+        "itemNames": [
+          "Edge Case"
+        ],
+        "finalPrice": 400,
+        "regularPrice": 400,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/bid_667_starsmale/featured.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/32a7fc80a8b5b5b3f3f77c052d06d4aff91b020788fd84bf7249e5cfaed679c0",
+        "section": "alc.0",
+        "name": "Diamond Grid",
+        "devName": "[VIRTUAL]1 x Diamond Grid for 400 MtxCurrency",
+        "itemNames": [
+          "Diamond Grid"
+        ],
+        "finalPrice": 400,
+        "regularPrice": 400,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/bid_433_neonanimal/featured.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/4b2109f0d397921eb902c565f0cc10cecfdb90552cc7d571ae61346ab3cd0020",
+        "section": "Star Wars",
+        "name": "Death Star Wheels",
+        "devName": "[VIRTUAL]1 x Death Star for -1 MtxCurrency",
+        "itemNames": [
+          "Death Star"
+        ],
+        "finalPrice": 400,
+        "regularPrice": 400,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/43e582ca86657274/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/43b7d5d445ad0f71132deb0e98bebec3319c7562a7a1c19e8feb461f27495ecc",
+        "section": "Winter Legends",
+        "name": "Ice Intercept",
+        "devName": "[VIRTUAL]1 x Ice Intercept for 800 MtxCurrency",
+        "itemNames": [
+          "Ice Intercept"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/13ccbc3dc29ed1c7/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/e0224b2fe7f3a676aafee53332aa842bdeba2b639b401fd375fac806ec07e88c",
+        "section": "Locker Heat",
+        "name": "Iso",
+        "devName": "[VIRTUAL]1 x Iso, 1 x Exploding Axis for -1 MtxCurrency",
+        "itemNames": [
+          "Iso",
+          "Exploding Axis"
+        ],
+        "finalPrice": 1500,
+        "regularPrice": 1500,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/6e3eaacb3393b9ad/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/9b6cb10d18e3d7d3b749b42f0047951da96747404d6927ace76a1f249c089821",
+        "section": "Eminem",
+        "name": "Real Slim Shady",
+        "devName": "[VIRTUAL]1 x Real Slim Shady for 500 MtxCurrency",
+        "itemNames": [
+          "Real Slim Shady"
+        ],
+        "finalPrice": 500,
+        "regularPrice": 500,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/20e5c7363e4d4eb4/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/f0dcc6c4b281cdf641ce4aa036c3fae09c3713becd3026fc10a7d2c1eac4995c",
+        "section": "Eminem",
+        "name": "Axe 'Bout Me",
+        "devName": "[VIRTUAL]1 x Axe 'Bout Me for 500 MtxCurrency",
+        "itemNames": [
+          "Axe 'Bout Me"
+        ],
+        "finalPrice": 500,
+        "regularPrice": 500,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/413e67cf9ea1720b/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/d7a7835dfabc4fd948f1dbd02c597a562d0415557023e7c66f3284345a398bce",
+        "section": "Boundless",
+        "name": "Blastoff",
+        "devName": "[VIRTUAL]1 x Blastoff, 1 x Subatomic for -1 MtxCurrency",
+        "itemNames": [
+          "Blastoff",
+          "Subatomic"
+        ],
+        "finalPrice": 1800,
+        "regularPrice": 1800,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/e1378b2cd3bc9ce0/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/09215b42db674b4c3b06593a1f0d1cb7dce2ef35f34e7c982d2dc9a02ee57e0f",
+        "section": "Winter Legends",
+        "name": "Chilly",
+        "devName": "[VIRTUAL]1 x Chilly, 1 x Emergency Carrot for -1 MtxCurrency",
+        "itemNames": [
+          "Chilly",
+          "Emergency Carrot"
+        ],
+        "finalPrice": 1200,
+        "regularPrice": 1200,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/3cd71732648bed18/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/7a56a692b0d7bdd519068c85e835113d16d658ff8e134aa9d6a8d1b464918feb",
+        "section": "Eminem",
+        "name": "Lil' Shady Mobile",
+        "devName": "[VIRTUAL]1 x Lil' Shady Mobile for 800 MtxCurrency",
+        "itemNames": [
+          "Lil' Shady Mobile"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/2f4140f92bdd8dbd/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/18da130dd9727b5be2cb35ac13f393f455a371fd9af9cab90165fda78e9560d4",
+        "section": "Winter Legends",
+        "name": "Frozen Oath Picks",
+        "devName": "[VIRTUAL]1 x Frozen Oath Picks for 800 MtxCurrency",
+        "itemNames": [
+          "Frozen Oath Picks"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/820d357cef909378/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/67367a30c562639e5133fc4021deff168ed2836ff45695f0221408cb454aa409",
+        "section": "Eminem",
+        "name": "Slim Shady Bundle",
+        "devName": "[VIRTUAL]1 x Rap Boy, 1 x Slim Shady, 1 x Shady Boombox, 1 x Shady Double Saw for -1 MtxCurrency",
+        "itemNames": [
+          "Rap Boy",
+          "Slim Shady",
+          "Shady Boombox",
+          "Shady Double Saw"
+        ],
+        "finalPrice": 2500,
+        "regularPrice": 4200,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/cb63bca6edbaf51f/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/8029ad6094b775cf63456b3384feccb51110c8c4f782330f9f719b5d718c6e77",
+        "section": "The Sidekick Squad",
+        "name": "Teacup Chi-Pup",
+        "devName": "[VIRTUAL]1 x Teacup Chi-Pup for 1200 MtxCurrency",
+        "itemNames": [
+          "Teacup Chi-Pup"
+        ],
+        "finalPrice": 1200,
+        "regularPrice": 1200,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/2fba023ce8b7ddb9/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/2608cd64d658da9d692f85735a76c43e2ba2a06cf0267b47063973864dc14a09",
+        "section": "Star Wars",
+        "name": "BDX Droid",
+        "devName": "[VIRTUAL]1 x BDX Droid for 1500 MtxCurrency",
+        "itemNames": [
+          "BDX Droid"
+        ],
+        "finalPrice": 1500,
+        "regularPrice": 1500,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/25b24325411bca7f/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/08eac204f8b877f5bf5990e64d69df663ef64f7db9aeea30a2ffa7a31bfb73da",
+        "section": "The Sidekick Squad",
+        "name": "Beebo",
+        "devName": "[VIRTUAL]1 x Beebo for 1200 MtxCurrency",
+        "itemNames": [
+          "Beebo"
+        ],
+        "finalPrice": 1200,
+        "regularPrice": 1200,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/faceb9902b0e0a2b/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/fe5fb2e8ac7333329b6465f718a6ca7e849a8ac918a597ab447356358dec01b4",
+        "section": "alc.0",
+        "name": "Exploding Axis",
+        "devName": "[VIRTUAL]1 x Exploding Axis for 400 MtxCurrency",
+        "itemNames": [
+          "Exploding Axis"
+        ],
+        "finalPrice": 400,
+        "regularPrice": 400,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/bid_668_starsfemale/featured.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/b519609155ca0981399815fa177d8bd48caf4bbc62b6d2a5a9069933741680b6",
+        "section": "Star Wars",
+        "name": "Ahsoka Tano (Clone Wars)",
+        "devName": "[VIRTUAL]1 x Ahsoka Tano (Clone Wars), 1 x Rotta the Huttlet for -1 MtxCurrency",
+        "itemNames": [
+          "Ahsoka Tano (Clone Wars)",
+          "Rotta the Huttlet"
+        ],
+        "finalPrice": 1500,
+        "regularPrice": 1500,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/2d032db7aa8e0160/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/a2f0e90fa8f888ddf16e181127b2ff4d93f7849056721d30794571ca5e9768c3",
+        "section": "Drake",
+        "name": "Drizzy",
+        "devName": "[VIRTUAL]1 x Drizzy, 1 x Daddy GOAT for -1 MtxCurrency",
+        "itemNames": [
+          "Drizzy",
+          "Daddy GOAT"
+        ],
+        "finalPrice": 1500,
+        "regularPrice": 1500,
+        "outDate": "2026-12-26T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/de218b308b7bea47/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/7d41986ab5a245f0fa3c6493e068b683e547ba8fb6d076bfa5332d9f6d38a189",
+        "section": "Winter Legends",
+        "name": "Chillout",
+        "devName": "[VIRTUAL]1 x Chillout for 800 MtxCurrency",
+        "itemNames": [
+          "Chillout"
+        ],
+        "finalPrice": 800,
+        "regularPrice": 800,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/5ac1a7d71b82cba7/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/a84b4051bfe6aedf2af4f0cfc3c0a72ef7ac5d79304332d31d82b05337f90290",
+        "section": "No Sweat",
+        "name": "Mercenary Kor",
+        "devName": "[VIRTUAL]1 x Mercenary Kor for 1200 MtxCurrency",
+        "itemNames": [
+          "Mercenary Kor"
+        ],
+        "finalPrice": 1200,
+        "regularPrice": 1200,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ebb25a5931d1348d/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/80e2df47d6f110a06c39814acdc5ce7f3a1e9e722f72888fe94ecc580158fa3f",
+        "section": "Eminem",
+        "name": "Marshall Never More",
+        "devName": "[VIRTUAL]1 x Marshall Never More, 1 x Raven's Stare for -1 MtxCurrency",
+        "itemNames": [
+          "Marshall Never More",
+          "Raven's Stare"
+        ],
+        "finalPrice": 1500,
+        "regularPrice": 1500,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/900a155cc5141321/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/cc3f6de98ffcabbc39751c01c2e4f606d32456e16a71afe3bd64a6c455265627",
+        "section": "Boundless",
+        "name": "Joltara",
+        "devName": "[VIRTUAL]1 x Joltara, 1 x Disguise for -1 MtxCurrency",
+        "itemNames": [
+          "Joltara",
+          "Disguise"
+        ],
+        "finalPrice": 1800,
+        "regularPrice": 1800,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/885a1276c2079174/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/bd94d0be5c636c882db2fe6048138bb06fa6f0b2acc19476bfe2eff00b6bc707",
+        "section": "Eminem",
+        "name": "Houdini",
+        "devName": "[VIRTUAL]1 x Houdini for 500 MtxCurrency",
+        "itemNames": [
+          "Houdini"
+        ],
+        "finalPrice": 500,
+        "regularPrice": 500,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/690920bf2e946297/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    },
+    {
+      "kind": "removed",
+      "offer": {
+        "offerId": "v2:/9ed1184efdb437578a19221780115be26aee419e0e0fe30ec074e1e7908d07b2",
+        "section": "Star Wars",
+        "name": "The Clone Wars Bundle",
+        "devName": "[VIRTUAL]1 x Anakin Skywalker (Clone Wars), 1 x Model Delta-7B Aethersprite, 1 x Ahsoka Tano (Clone Wars), 1 x Rotta the Huttlet, 1 x Mortis Dagger, 1 x Improvised Battle Staff for -1 MtxCurrency",
+        "itemNames": [
+          "Anakin Skywalker (Clone Wars)",
+          "Model Delta-7B Aethersprite",
+          "Ahsoka Tano (Clone Wars)",
+          "Rotta the Huttlet",
+          "Mortis Dagger",
+          "Improvised Battle Staff"
+        ],
+        "finalPrice": 2700,
+        "regularPrice": 4300,
+        "outDate": "2026-12-07T23:59:59.999Z",
+        "imageUrl": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/87884b33c8cc93a2/renderimage_0.png",
+        "currency": "MtxCurrency"
+      }
+    }
+  ],
+  "excludedNonVbucks": [],
+  "excludedUnverified": []
+}
