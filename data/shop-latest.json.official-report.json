@@ -1,0 +1,55 @@
+{
+  "merged": [
+    "v2:/347d15c4bd2373f5fd60c42a52295429788a5fc2f7614acc00c1288a1fa33759",
+    "v2:/407fe55b12ef6a59ab35d423ee319094043dee4465bd0b0c2393c6e560766bf7",
+    "v2:/3e7d93cf37ef924d8afdfd671df0b6f85315c3011a632170879c5ef9c1a46e58"
+  ],
+  "removed_stale": [],
+  "suspected_stale": [
+    {
+      "name": "GMC Sierra 2500 AT4X",
+      "offerIds": [
+        "v2:/38238fb30d3704f598b549487477920433fcfaec94ee74ef10c5612ef474741e",
+        "v2:/6666a14dbaccc5fb04f76bfc2af2ae8cf8e130c1e3f5c7f59b44d7876d4aa2e7"
+      ],
+      "prices": [
+        400,
+        2400
+      ],
+      "officialConfirmedOfferIds": [
+        "v2:/38238fb30d3704f598b549487477920433fcfaec94ee74ef10c5612ef474741e",
+        "v2:/6666a14dbaccc5fb04f76bfc2af2ae8cf8e130c1e3f5c7f59b44d7876d4aa2e7"
+      ]
+    },
+    {
+      "name": "Ford Mustang GTD",
+      "offerIds": [
+        "v2:/3890271a950a4fe88742ad288caf3dbc7751ebe6a21c6cc8747121e856bb43b6",
+        "v2:/c5e4983f6cf7ea630a6226b6d6d6acd449803ef7a7ffd95334e2961a38918b57"
+      ],
+      "prices": [
+        400,
+        2800
+      ],
+      "officialConfirmedOfferIds": [
+        "v2:/3890271a950a4fe88742ad288caf3dbc7751ebe6a21c6cc8747121e856bb43b6",
+        "v2:/c5e4983f6cf7ea630a6226b6d6d6acd449803ef7a7ffd95334e2961a38918b57"
+      ]
+    }
+  ],
+  "missing_items": [],
+  "provenance": "official-web",
+  "counts": {
+    "snapshot": 370,
+    "official": 372,
+    "merged": 3,
+    "removed_stale": 0,
+    "suspected_stale": 2,
+    "missing_items": 0,
+    "skipped_non_vbucks": 4,
+    "augmented": 373,
+    "missing_from_api": 3,
+    "missing_from_official": 5,
+    "price_mismatches": 0
+  }
+}
