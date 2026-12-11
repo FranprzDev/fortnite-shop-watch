@@ -1,0 +1,55 @@
+{
+  "merged": [
+    "v2:/347d15c4bd2373f5fd60c42a52295429788a5fc2f7614acc00c1288a1fa33759",
+    "v2:/407fe55b12ef6a59ab35d423ee319094043dee4465bd0b0c2393c6e560766bf7",
+    "v2:/3e7d93cf37ef924d8afdfd671df0b6f85315c3011a632170879c5ef9c1a46e58"
+  ],
+  "removed_stale": [],
+  "suspected_stale": [
+    {
+      "name": "GMC Sierra 2500 AT4X",
+      "offerIds": [
+        "v2:/38238fb30d3704f598b549487477920433fcfaec94ee74ef10c5612ef474741e",
+        "v2:/6666a14dbaccc5fb04f76bfc2af2ae8cf8e130c1e3f5c7f59b44d7876d4aa2e7"
+      ],
+      "prices": [
+        400,
+        2400
+      ],
+      "officialConfirmedOfferIds": [
+        "v2:/38238fb30d3704f598b549487477920433fcfaec94ee74ef10c5612ef474741e",
+        "v2:/6666a14dbaccc5fb04f76bfc2af2ae8cf8e130c1e3f5c7f59b44d7876d4aa2e7"
+      ]
+    },
+    {
+      "name": "Mercedes-AMG GT 63 S",
+      "offerIds": [
+        "v2:/24db037bc34ab0b4be696a28fd372a175df826a0ee9daced5c7ab7cbc087533e",
+        "v2:/6900f53c74c2f71504be35d34d6c42c4f61446ef45a86ef9a27ef4818a3be65d"
+      ],
+      "prices": [
+        700,
+        2500
+      ],
+      "officialConfirmedOfferIds": [
+        "v2:/24db037bc34ab0b4be696a28fd372a175df826a0ee9daced5c7ab7cbc087533e",
+        "v2:/6900f53c74c2f71504be35d34d6c42c4f61446ef45a86ef9a27ef4818a3be65d"
+      ]
+    }
+  ],
+  "missing_items": [],
+  "provenance": "official-web",
+  "counts": {
+    "snapshot": 425,
+    "official": 432,
+    "merged": 3,
+    "removed_stale": 0,
+    "suspected_stale": 2,
+    "missing_items": 0,
+    "skipped_non_vbucks": 4,
+    "augmented": 428,
+    "missing_from_api": 3,
+    "missing_from_official": 0,
+    "price_mismatches": 0
+  }
+}
