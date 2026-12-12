@@ -173,6 +173,8 @@ THUMB_QUALITY = 70
 DARK_TILE = (26, 26, 46)
 VISIBILITY_SIZE = 48
 VISIBILITY_MIN_STDDEV = 6.0
+VISIBILITY_COVERAGE_DELTA = 8
+VISIBILITY_MIN_COVERAGE = 0.02
 
 
 def shrink_thumbnail(image):
@@ -189,6 +191,23 @@ def shrink_thumbnail(image):
     return buffer
 
 
+def coverage(pixels):
+    """Fraction of pixels that differ from the dominant tone of the sample.
+
+    A dark, thin render (a katana, a staff) has little luminance spread, so
+    its standard deviation stays low even though the art is clearly there.
+    Measuring how much of the tile departs from its own background keeps
+    those renders visible, while a blank or single-tone tile still has no
+    departing pixels at all.
+    """
+    if not pixels:
+        return 0.0
+    ordered = sorted(pixels)
+    baseline = ordered[len(ordered) // 2]
+    differing = sum(1 for value in pixels if abs(value - baseline) >= VISIBILITY_COVERAGE_DELTA)
+    return differing / len(pixels)
+
+
 def is_visible(image, bbox=None):
     sample = image.convert("L")
     if bbox is None:
@@ -201,7 +220,9 @@ def is_visible(image, bbox=None):
         return False
     mean = sum(pixels) / len(pixels)
     variance = sum((value - mean) ** 2 for value in pixels) / len(pixels)
-    return variance ** 0.5 >= VISIBILITY_MIN_STDDEV
+    if variance ** 0.5 >= VISIBILITY_MIN_STDDEV:
+        return True
+    return coverage(pixels) >= VISIBILITY_MIN_COVERAGE
 
 
 def composite_rgba(rgba, background):
