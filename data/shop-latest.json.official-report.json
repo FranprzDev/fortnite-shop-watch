@@ -1,0 +1,56 @@
+{
+  "merged": [
+    "v2:/6ca886732a4f09aa165a4ce5366ed0b7dd355c1ea9ff82a62e03891129a0b17a",
+    "v2:/a3d4dc7d77714f304a9c63b9e53ee661002a99200f96e74a88633e661d6edbd1",
+    "v2:/bb560da70de26efbe5064d8b6debf201cd65120fff4dfeb6551bc98f69706eb6",
+    "v2:/06bcfc549d70e4329f542ba5b65e69cef294c08040b97d6b470aeb1bca3aee8e"
+  ],
+  "removed_stale": [],
+  "suspected_stale": [
+    {
+      "name": "GMC Sierra 2500 AT4X",
+      "offerIds": [
+        "v2:/38238fb30d3704f598b549487477920433fcfaec94ee74ef10c5612ef474741e",
+        "v2:/6666a14dbaccc5fb04f76bfc2af2ae8cf8e130c1e3f5c7f59b44d7876d4aa2e7"
+      ],
+      "prices": [
+        400,
+        2400
+      ],
+      "officialConfirmedOfferIds": [
+        "v2:/38238fb30d3704f598b549487477920433fcfaec94ee74ef10c5612ef474741e",
+        "v2:/6666a14dbaccc5fb04f76bfc2af2ae8cf8e130c1e3f5c7f59b44d7876d4aa2e7"
+      ]
+    },
+    {
+      "name": "Estampida",
+      "offerIds": [
+        "v2:/304409eafe7c84862862c275049d1509e199f366fcbcf7b9a4a1f58e37447d19",
+        "v2:/a3e24c4776cd71145eafe982dcb5907d5941adde4d43fdcc77a92b4eb0d3378c"
+      ],
+      "prices": [
+        400,
+        1500
+      ],
+      "officialConfirmedOfferIds": [
+        "v2:/304409eafe7c84862862c275049d1509e199f366fcbcf7b9a4a1f58e37447d19",
+        "v2:/a3e24c4776cd71145eafe982dcb5907d5941adde4d43fdcc77a92b4eb0d3378c"
+      ]
+    }
+  ],
+  "missing_items": [],
+  "provenance": "official-web",
+  "counts": {
+    "snapshot": 432,
+    "official": 439,
+    "merged": 4,
+    "removed_stale": 0,
+    "suspected_stale": 2,
+    "missing_items": 0,
+    "skipped_non_vbucks": 4,
+    "augmented": 436,
+    "missing_from_api": 4,
+    "missing_from_official": 1,
+    "price_mismatches": 0
+  }
+}
