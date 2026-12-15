@@ -1,0 +1,40 @@
+{
+  "merged": [
+    "v2:/a3d4dc7d77714f304a9c63b9e53ee661002a99200f96e74a88633e661d6edbd1",
+    "v2:/bb560da70de26efbe5064d8b6debf201cd65120fff4dfeb6551bc98f69706eb6",
+    "v2:/06bcfc549d70e4329f542ba5b65e69cef294c08040b97d6b470aeb1bca3aee8e"
+  ],
+  "removed_stale": [],
+  "suspected_stale": [
+    {
+      "name": "Estampida",
+      "offerIds": [
+        "v2:/304409eafe7c84862862c275049d1509e199f366fcbcf7b9a4a1f58e37447d19",
+        "v2:/a3e24c4776cd71145eafe982dcb5907d5941adde4d43fdcc77a92b4eb0d3378c"
+      ],
+      "prices": [
+        400,
+        1500
+      ],
+      "officialConfirmedOfferIds": [
+        "v2:/304409eafe7c84862862c275049d1509e199f366fcbcf7b9a4a1f58e37447d19",
+        "v2:/a3e24c4776cd71145eafe982dcb5907d5941adde4d43fdcc77a92b4eb0d3378c"
+      ]
+    }
+  ],
+  "missing_items": [],
+  "provenance": "official-web",
+  "counts": {
+    "snapshot": 465,
+    "official": 472,
+    "merged": 3,
+    "removed_stale": 0,
+    "suspected_stale": 1,
+    "missing_items": 0,
+    "skipped_non_vbucks": 4,
+    "augmented": 468,
+    "missing_from_api": 3,
+    "missing_from_official": 0,
+    "price_mismatches": 0
+  }
+}
