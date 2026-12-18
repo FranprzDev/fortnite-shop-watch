@@ -1793,8 +1793,54 @@
         "other": 39
       },
       "overlapItems": 0
+    },
+    "2026-12-18": {
+      "snapshotHash": "077e57d07be73919",
+      "totalMinPaVos": 184150,
+      "purchases": 227,
+      "categories": {
+        "songs": {
+          "paVos": 61500,
+          "purchases": 123
+        },
+        "bundles": {
+          "paVos": 51400,
+          "purchases": 24
+        },
+        "skins": {
+          "paVos": 25800,
+          "purchases": 20
+        },
+        "accessories": {
+          "paVos": 35000,
+          "purchases": 41
+        },
+        "emotes": {
+          "paVos": 8000,
+          "purchases": 17
+        },
+        "other": {
+          "paVos": 2450,
+          "purchases": 2
+        }
+      },
+      "namedBundlesInCatalog": 27,
+      "chosenNamedBundles": 22,
+      "chosenComboOffers": 11,
+      "chosenSingles": 194,
+      "skinsSingles": 10,
+      "skinsComboOffers": 10,
+      "itemsCovered": 409,
+      "itemsObtained": {
+        "songs": 135,
+        "skins": 45,
+        "emotes": 32,
+        "accessories": 159,
+        "other": 38
+      },
+      "overlapItems": 0
     }
   },
   "method": "setcover-min-list-price-v2",
-  "updatedAt": "2026-12-17T00:28:04Z"
+  "updatedAt": "2026-12-18T00:29:16Z"
 }
