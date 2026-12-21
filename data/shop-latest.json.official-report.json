@@ -1,0 +1,40 @@
+{
+  "merged": [
+    "v2:/479828c5a69ada80c75152015c082fe29d3d17a7fc50a3fcabe564b925042240",
+    "v2:/9c4fe090f0fd8a155d05e53a5ea2c4b6e157708c85b458597830228fc4ad0c0b",
+    "v2:/9169702daccb2b140442e609bc9ee3ab05762589d39870480ed1aa6432c22821"
+  ],
+  "removed_stale": [],
+  "suspected_stale": [
+    {
+      "name": "McLaren Senna",
+      "offerIds": [
+        "v2:/35f4eb35ff5ad119c8d75d3290d7061796dee4535203912aee70e4949d1b6383",
+        "v2:/401f64f1a875408abf96e4939c9ef753201661d79195b2bf5f771cfca6a4968c"
+      ],
+      "prices": [
+        400,
+        2800
+      ],
+      "officialConfirmedOfferIds": [
+        "v2:/35f4eb35ff5ad119c8d75d3290d7061796dee4535203912aee70e4949d1b6383",
+        "v2:/401f64f1a875408abf96e4939c9ef753201661d79195b2bf5f771cfca6a4968c"
+      ]
+    }
+  ],
+  "missing_items": [],
+  "provenance": "official-web",
+  "counts": {
+    "snapshot": 375,
+    "official": 382,
+    "merged": 3,
+    "removed_stale": 0,
+    "suspected_stale": 1,
+    "missing_items": 0,
+    "skipped_non_vbucks": 4,
+    "augmented": 378,
+    "missing_from_api": 3,
+    "missing_from_official": 0,
+    "price_mismatches": 0
+  }
+}
