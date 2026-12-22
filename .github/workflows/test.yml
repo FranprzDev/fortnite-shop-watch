@@ -22,7 +22,18 @@ jobs:
       - name: Dependency vulnerability audit
         run: |
           pip install pip-audit
-          pip-audit -r requirements.txt
+          # CVE-2026-137940: SIGFPE in Pillow's ImageMath DIV_I/MOD_I on a crafted
+          # mode-I TIFF, fixed only in Pillow 13.1.0, which PyPI does not publish
+          # yet. This project never calls ImageMath and only downloads thumbnails
+          # from allowlisted hosts, so the affected path is not reachable here.
+          # Remove this single-CVE ignore as soon as pillow 13.1.0 is available;
+          # the next step flags the day it stops being needed.
+          pip-audit -r requirements.txt --ignore-vuln CVE-2026-137940
+      - name: Flag the CVE ignore once it is no longer needed
+        run: |
+          if pip-audit -r requirements.txt >/dev/null 2>&1; then
+            echo "::warning::CVE-2026-137940 is no longer reported; remove --ignore-vuln from the audit step"
+          fi
 
   pdf-render:
     runs-on: ubuntu-latest
